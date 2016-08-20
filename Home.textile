@@ -23,7 +23,7 @@ h2. Capítulo 2: Estructura del sitio
 ** 2.3.1 [[Esquemas]]
 ** 2.3.2 [[Regiones]]
 
-* 2.4 [[Vistas]]
+* *2.4 [[Vistas]]*
 
 h2. Capítulo 3: Configuración Global
 
