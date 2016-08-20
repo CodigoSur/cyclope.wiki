@@ -1,4 +1,4 @@
-# Manual de Uso de CyclopeCMS
+# Manual de Uso
 
 ## I - Introducción
 
