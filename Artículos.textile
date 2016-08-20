@@ -98,6 +98,6 @@ Finalmente, para guardar el artículo Ud. dispone de tres opciones. En la parte 
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 
-
+!images/cap-4/img-Cap-4.1.12.png(Guardar)!
 
 Video Relacionado: https://youtu.be/gSBF0rd4Sqo
