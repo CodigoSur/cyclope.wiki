@@ -1,0 +1,41 @@
+A diferencia de las “Colecciones”, las “Categorías” permiten la clasificación o categorización de “Contenidos”. Cuando creamos una “Colección” decidimos qué tipo de contenidos permite, y cuando creamos una “Categoría”, decidimos a qué “Colección” corresponde.
+
+Por ejemplo, si nuestra “Colección” fuera Galería Multimedia (que permite imágenes, audios y videos) podríamos crear las “Categorías” Actividades y Proyectos y así clasificar cada contenido que subamos a esa “Colección”. Las posibilidades de arquitectura con CyclopeCMS son amplias. Pueden crearse tantas “Categorías” como “SubCategorías” se necesite y con la jerarquía y anidación que se requiera.
+
+Además, las categorías, aparecen como etiquetas en el sitio al final de los contenidos.
+
+Crear/Editar una Categoría
+
+Para crear una Categoría o Editar una existente, debe ingresar al Panel de Control de CyclopeCMS en la caja Estructura del Sitio, dónde dice Categorías.
+
+IMG-Cap2-Categorias-1.png
+
+Todas las Categorías deben estar asociadas a una Colección para poder crearse. Seleccione la Colección a dónde guardará su Categoría.
+
+IMG-Cap2-Categorias-2.png
+
+A continuación escriba el nombre que desea darle a la Categoría. 
+
+Si desea anidar la Categoría dentro de otra ya creada, puede utilizar la opción Padre.
+
+En el campo dónde dice Información Extra (mostrar) puedes hacer clic para acceder a opciones avanzadas. 
+
+Slug: todas las direcciones web (URL) de los contenidos que se publican en CyclopeCMS se forman con el título del contenido. Por ejemplo, el título en un artículo podría ser Manual básico de CyclopeCMS y su enlace sería: http://www.codigosur.org/article/manual-basico-de-cyclope/. El texto en negrita sería el slug que como verás es el título sin acentos, símbolos o espacios. Si quieres puedes poner uno a tu gusto, pero lo mejor es dejar en blanco ese casillero y Cyclope se encargará de rellenarlo automaticamente.
+
+Activo:  Si Activo está seleccionado, el contenido será visible en el sitio web. 
+
+Descripción: Es la descripción de la categoría.
+
+Imagen: Una imagen para ilustra la categoría.
+
+Permisos de la Categoría
+
+IMG-Cap2-Categorias-2.png
+
+Si deseas que el contenido de esa categoría pueda ser editado o creado por otras personas usuarias del sitio, puedes darles permisos específicos a personas sin que sean admines del sitio. 
+
+
+Video-tutorial
+
+Recomendamos como siempre verlo en “Pantalla Completa” y en 720 de resolución.
+URL para ver el video-tutorial: http://youtu.be/THc8pIvpQYU
