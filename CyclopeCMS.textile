@@ -59,20 +59,20 @@ h2. Capítulo 4: Contenidos
 * *4.4 Comentarios*
 ** 4.4.1 [[Comentarios]]
 
-h2. V - Complementos
+h2. Capítulo 5: Complementos
 
-* "Boletín":https://cyclope.codigosur.org/article/boletines/
-* Formularios
-* "Encuestas":https://cyclope.codigosur.org/article/encuestas/
-* "Foros":https://cyclope.codigosur.org/article/foros/
-* "Sindicación":https://cyclope.codigosur.org/article/sindicacion/
-* "Contactos":https://cyclope.codigosur.org/article/contactos/
-* Denuncias
+* 5.1 [[Boletín]]
+* 5.2 [[Formularios]]
+* 5.3 [[Encuestas]]
+* 5.4 [[Foros]]
+* 5.5 [[Sindicación]]
+* 5.6 [[Contactos]]
 
-h2. VI - Avanzado
+h2. Capítulo 6: Avanzado
 
-* "Permisos":https://cyclope.codigosur.org/article/permisos/
-** Grupos
-** Personas
-* Registro
-* "Sitio":https://cyclope.codigosur.org/article/sitios/
+* 6.1 Permisos
+** 6.1.1 [[Grupos]]
+** 6.1.2 [[Personas]]
+
+* 6.2 Registro
+* 6.2.1 [[Sitio]]
