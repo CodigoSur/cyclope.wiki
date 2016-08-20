@@ -1,16 +1,16 @@
 h1. Guía de Contenidos
 
-h2. I - Introducción
+h2. Capítulo 1: Introducción
 
-* 1.1 Qué es CyclopeCMS
-* 1.2 Cómo usar esta Guía Rápida
-* 1.3 "Área pública y área administrativa":https://cyclope.codigosur.org/article/area-publica-y-area-administrativa/
-* 1.4 "Cómo acceder al área de administración del sitio":https://cyclope.codigosur.org/article/como-acceder-al-area-de-administracion-del-sitio/
+* 1.1 [[Qué es CyclopeCMS]]
+* 1.2 [[Cómo usar esta Guía Rápida]]
+* 1.3 [[Área pública y área administrativa]]
+* 1.4 [[Cómo acceder al área de administración del sitio]]
 
-h2. II - Estructura del sitio
+h2. Capítulo 2: Estructura del sitio
 
-*2.1 Colecciones y Categorías*
-* 2.1.1 "Colecciones":https://cyclope.codigosur.org/article/colecciones/ | [[Colecciones]]
+* *2.1 Colecciones y Categorías*
+** 2.1.1 "Colecciones":https://cyclope.codigosur.org/article/colecciones/ | [[Colecciones]]
 * 2.1.2 "Colecciones Especiales":https://cyclope.codigosur.org/article/colecciones-especiales/
 * 2.1.3 "Categorías":https://cyclope.codigosur.org/article/categorias/
 * 2.1.4 "Cómo categorizar contenidos":https://cyclope.codigosur.org/article/como-categorizar-mis-contenidos/
