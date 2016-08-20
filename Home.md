@@ -7,27 +7,21 @@
 1. Área pública y área administrativa
 1. Cómo acceder al área de administración del sitio
 
-## ## II - Estructura del sitio
+## II - Estructura del sitio
 2.1 Colecciones y Categorías
-
     2.1.1 Colecciones | Colecciones
     2.1.2 Colecciones Especiales
     2.1.3 Categorías
     2.1.4 Cómo categorizar contenidos
-
 2.2 Menús e ítems de Menú
-
     2.2.1 Menús e ítems de Menú
     2.2.2 Ítem de menú inicio
-
 2.3 Esquemas
-
     2.3.1 Esquemas
     2.3.2 Regiones
     2.3.3 Vistas
 
-Edit
-III - Configuración Global
+## III - Configuración Global
 
     3.1 Configuración general
     3.2 Diseño
