@@ -1,6 +1,6 @@
-# # Manual de Uso de CyclopeCMS
+# Manual de Uso de CyclopeCMS
 
-## ## I - Introducción
+## I - Introducción
 
 1. 1. 1. Qué es CyclopeCMS
 1. 1. 1. Cómo usar esta Guía Rápida
