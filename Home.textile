@@ -1,0 +1,78 @@
+h1. Guía de Contenidos
+
+h2. Capítulo 1: Introducción
+
+* 1.1 [[Qué es CyclopeCMS]]
+* 1.2 [[Cómo usar esta Guía Rápida]]
+* 1.3 [[Área pública y área administrativa]]
+* 1.4 [[Cómo acceder al área de administración del sitio]]
+
+h2. Capítulo 2: Estructura del sitio
+
+* *2.1 Colecciones y Categorías*
+** 2.1.1 [[Colecciones]]
+** 2.1.2 [[Colecciones Especiales]]
+** 2.1.3 [[Categorías]]
+** 2.1.4 [[Cómo categorizar contenidos]]
+
+* *2.2 Menús e ítems de Menú*
+** 2.2.1 [[Menús e ítems de Menú]]
+** 2.2.2 [[Ítem de menú inicio]]
+
+* *2.3 Esquemas*
+** 2.3.1 [[Esquemas]]
+** 2.3.2 [[Regiones]]
+** 2.3.3 [[Vistas]]
+
+h2. Capítulo 3: Configuración Global
+
+* 3.1 [[Configuración general]]
+* 3.2 [[Diseño]]
+* 3.3 [[Formulario de Contacto"]]
+
+h2. Capítulo 4: Contenidos
+
+* *4.1 Principal*
+** 4.1.1 [[Artículos]]
+** 4.1.2 [[Páginas Estáticas]]
+** 4.1.3 [[BloqueHTML]]
+** 4.1.4 [[Diferencias entre artículos y páginas estáticas]]
+** 4.1.5 [[El lenguaje de marcado Textile]]
+** 4.1.6 [[Cómo agregar imágenes a un artículo]]
+** 4.1.7 [[Widget Multimedia]]
+
+* *4.2 Biblioteca Multimedia*
+** 4.2.1 [[Biblioteca Multimedia]]
+** 4.2.2 [[Imágenes]]
+** 4.2.3 [[Videos]]
+** 4.2.4 [[Documentos]]
+** 4.2.5 [[Pistas de sonido]]
+** 4.2.6 [[Archivos]]
+** 4.2.7 [[Contenido Externo]]
+** 4.2.8 [[Flash]]
+** 4.2.9 [[Explorados de archivos]]
+
+* *4.3 Autorías y Fuentes*
+** 4.3.1 [[Autorías]]
+** 4.3.2 [[Fuentes]]
+
+* *4.4 Comentarios*
+** 4.4.1 [[Comentarios]]
+
+h2. Capítulo 5: Complementos
+
+* 5.1 [[Boletín]]
+* 5.2 [[Formularios]]
+* 5.3 [[Encuestas]]
+* 5.4 [[Foros]]
+* 5.5 [[Sindicación]]
+* 5.6 [[Contactos]]
+
+h2. Capítulo 6: Avanzado
+
+* 6.1 Permisos
+** 6.1.1 [[Grupos]]
+** 6.1.2 [[Personas]]
+
+* 6.2 Registro
+** 6.2.1 [[Sitio]]
