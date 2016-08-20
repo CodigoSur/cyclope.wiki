@@ -2,10 +2,10 @@
 
 ## I - Introducción
 
-1. 1. 1. Qué es CyclopeCMS
-1. 1. 1. Cómo usar esta Guía Rápida
-1. 1. 1. Área pública y área administrativa
-1. 1. 1. Cómo acceder al área de administración del sitio
+1. Qué es CyclopeCMS
+1. Cómo usar esta Guía Rápida
+1. Área pública y área administrativa
+1. Cómo acceder al área de administración del sitio
 
 ## ## II - Estructura del sitio
 2.1 Colecciones y Categorías
