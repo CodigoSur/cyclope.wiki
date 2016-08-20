@@ -26,7 +26,7 @@ h2. Capítulo 2: Estructura del sitio
 
 h2. Capítulo 3: Configuración Global
 
-* 3.1 [[Configuración general]]
+* 3.1 [[Configuración del sitio]]
 * 3.2 [[Diseño]]
 * 3.3 [[Formulario de Contacto"]]
 
