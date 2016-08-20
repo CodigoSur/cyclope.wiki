@@ -1,5 +1,3 @@
-h1. Configuración del sitio
-
 *Palabras clave:*
 Son las palabras claves que estarán disponibles para los buscadores. 
 
