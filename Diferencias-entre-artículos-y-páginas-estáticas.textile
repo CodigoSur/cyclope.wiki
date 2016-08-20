@@ -1,0 +1,15 @@
+Un “Artículo” muestra más tipos de información que una “Página Estática”.
+
+Iconos de Artículos y Paginas estáticas.
+
+Los dos pueden cumplir funciones similares, sin embargo, una “Página Estática” servirá para poner un texto de bienvenida en nuestra web, o poner información institucional que actualizaremos muy esporádicamente.
+
+Img-Cap-4.4.1
+
+Los “Artículos” permiten ingresar pretítulo, título, descripción, autorías, fuentes, fecha y el texto propio del artículo, mientras que en las “Páginas Estáticas”, los únicos dos campos que se muestran son descripción y texto, dentro del cual se especifica el título, resaltándolo al ponerle la etiqueta H1.
+
+Adicionalmente los “Artículos” permiten que al relacionar una imagen ésta se muestre insertada al costado del texto, mientras que en una página estática no lo hará.
+
+Las “Páginas Estáticas”, a diferencia de los “Artículos”, pueden ser vinculadas a un ítem de menú, siempre que éste haya sido creado previamente. Por lo general, los sitios usan páginas estáticas para la información básica. En CyclopeCMS, si el ítem ya está creado, se puede seleccionar al momento de la creación de la “Página Estática”.
+
+Para los contenidos estáticos están las páginas estáticas. Dentro de esa sección se suelen crear las páginas de Quiénes somos y sus subpáginas. Para el resto de contenidos del sitio, como son las noticias, alianzas, publicaciones u otro tipo de contenidos dinámicos, utilizamos artículos u otros tipos de contenido con sus respectivas categorías. 
