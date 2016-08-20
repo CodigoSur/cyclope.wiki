@@ -10,54 +10,54 @@ h2. Capítulo 1: Introducción
 h2. Capítulo 2: Estructura del sitio
 
 * *2.1 Colecciones y Categorías*
-** 2.1.1 "Colecciones":https://cyclope.codigosur.org/article/colecciones/ | [[Colecciones]]
-* 2.1.2 "Colecciones Especiales":https://cyclope.codigosur.org/article/colecciones-especiales/
-* 2.1.3 "Categorías":https://cyclope.codigosur.org/article/categorias/
-* 2.1.4 "Cómo categorizar contenidos":https://cyclope.codigosur.org/article/como-categorizar-mis-contenidos/
+** 2.1.1 [[Colecciones]]
+** 2.1.2 [[Colecciones Especiales]]
+** 2.1.3 [[Categorías]]
+** 2.1.4 [[Cómo categorizar contenidos]]
 
-*2.2 Menús e ítems de Menú*
-* 2.2.1 "Menús e ítems de Menú":https://cyclope.codigosur.org/article/menus-e-items-de-menu/
-* 2.2.2 "Ítem de menú inicio":https://cyclope.codigosur.org/article/item-de-menu-inicio/
+* *2.2 Menús e ítems de Menú*
+** 2.2.1 [[Menús e ítems de Menú]]
+** 2.2.2 [[Ítem de menú inicio]]
 
-*2.3 Esquemas*
-* 2.3.1 "Esquemas":https://cyclope.codigosur.org/article/esquemas/
-* 2.3.2 "Regiones":https://cyclope.codigosur.org/article/regiones/
-* 2.3.3 "Vistas":https://cyclope.codigosur.org/article/vistas/
+* *2.3 Esquemas*
+** 2.3.1 [[Esquemas]]
+** 2.3.2 [[Regiones]]
+** 2.3.3 [[Vistas]]
 
-h2. III - Configuración Global
+h2. Capítulo 3: Configuración Global
 
 * 3.1 "Configuración general":https://cyclope.codigosur.org/article/configuracion-global/
 * 3.2 Diseño
 * 3.3 "Formulario de Contacto":https://cyclope.codigosur.org/article/formulario-de-contacto/
 
-h2. IV - Contenidos
+h2. Capítulo 4: Contenidos
 
-*4.1 Principal*
-* "Artículos":https://cyclope.codigosur.org/article/como-publicar-un-articulo/
-* "Páginas Estáticas":https://cyclope.codigosur.org/article/como-publicar-una-pagina-estatica/ | [[Páginas Estáticas]]
-* "BloqueHTML":https://cyclope.codigosur.org/article/bloques-html/
-* "Diferencias entre artículos y páginas estáticas":https://cyclope.codigosur.org/article/diferencias-entre-articulos-y-paginas-estaticas/
-* "El lenguaje de marcado Textile":https://cyclope.codigosur.org/article/el-lenguaje-de-marcado-textile/
-* "Cómo agregar imágenes a un artículo":https://cyclope.codigosur.org/article/como-agregar-imagenes-a-un-articulo/
-* Widget Multimedia
+* *4.1 Principal*
+** 4.1.1 [[Artículos]]
+** 4.1.2 [[Páginas Estáticas]]
+** 4.1.3 [[BloqueHTML]]
+** 4.1.4 [Diferencias entre artículos y páginas estáticas]]
+** 4.1.5 [[El lenguaje de marcado Textile]]
+** 4.1.6 [[Cómo agregar imágenes a un artículo]]
+** 4.1.7 [[Widget Multimedia]]
 
-*4.2 Biblioteca Multimedia*
-* "Biblioteca Multimedia":https://cyclope.codigosur.org/article/como-usar-la-biblioteca-multimedia/
-** Imágenes
-** Videos
-** Documentos
-** Pistas de sonido
-** Archivos
-** Contenido Externo
-** Flash
-* "Explorados de archivos":https://cyclope.codigosur.org/article/explorador-de-archivos/
+* *4.2 Biblioteca Multimedia*
+** 4.2.1 [[Biblioteca Multimedia]]
+** 4.2.2 [[Imágenes]]
+** 4.2.3 [[Videos]]
+** 4.2.4 [[Documentos]]
+** 4.2.5 [[Pistas de sonido]]
+** 4.2.6 [[Archivos]]
+** 4.2.7 [[Contenido Externo]]
+** 4.2.8 [[Flash]]
+** 4.2.9 [[Explorados de archivos]]
 
-*4.3 Autorías y Fuentes*
-* "Autorías":https://cyclope.codigosur.org/article/autorias-fuentes-y-comentarios/
-* "Fuentes":https://cyclope.codigosur.org/article/autorias-fuentes-y-comentarios/
+* *4.3 Autorías y Fuentes*
+** 4.3.1 [[Autorías]]
+** 4.3.2 [[Fuentes]]
 
-*4.4 Comentarios*
-* "Comentarios":https://cyclope.codigosur.org/article/autorias-fuentes-y-comentarios/
+* *4.4 Comentarios*
+** 4.4.1 [[Comentarios]]
 
 h2. V - Complementos
 
