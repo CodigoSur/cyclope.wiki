@@ -7,9 +7,8 @@ El Manual de Uso CyclopeCMS está basado en las diferentes paneles presentes en 
 h2. Capítulo 1: Introducción
 
 * 1.1 [[Qué es CyclopeCMS]]
-* 1.2 [[Cómo usar esta Guía Rápida]]
-* 1.3 [[Área pública y área administrativa]]
-* 1.4 [[Cómo acceder al área de administración del sitio]]
+* 1.2 [[Área pública y área administrativa]]
+* 1.3 [[Cómo acceder al área de administración del sitio]]
 
 h2. Capítulo 2: Estructura del sitio
 
