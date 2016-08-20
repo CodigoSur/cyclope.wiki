@@ -1,4 +1,4 @@
-h1. Guía de Contenidos
+h1. Manual de Uso CyclopeCMS
 
 h2. Capítulo 1: Introducción
 
