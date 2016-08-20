@@ -26,9 +26,9 @@ h2. Capítulo 2: Estructura del sitio
 
 h2. Capítulo 3: Configuración Global
 
-* 3.1 "Configuración general":https://cyclope.codigosur.org/article/configuracion-global/
-* 3.2 Diseño
-* 3.3 "Formulario de Contacto":https://cyclope.codigosur.org/article/formulario-de-contacto/
+* 3.1 [[Configuración general]]
+* 3.2 [[Diseño]]
+* 3.3 [[Formulario de Contacto"]]
 
 h2. Capítulo 4: Contenidos
 
@@ -36,7 +36,7 @@ h2. Capítulo 4: Contenidos
 ** 4.1.1 [[Artículos]]
 ** 4.1.2 [[Páginas Estáticas]]
 ** 4.1.3 [[BloqueHTML]]
-** 4.1.4 [Diferencias entre artículos y páginas estáticas]]
+** 4.1.4 [[Diferencias entre artículos y páginas estáticas]]
 ** 4.1.5 [[El lenguaje de marcado Textile]]
 ** 4.1.6 [[Cómo agregar imágenes a un artículo]]
 ** 4.1.7 [[Widget Multimedia]]
@@ -75,4 +75,4 @@ h2. Capítulo 6: Avanzado
 ** 6.1.2 [[Personas]]
 
 * 6.2 Registro
-* 6.2.1 [[Sitio]]
+** 6.2.1 [[Sitio]]
