@@ -1,0 +1,45 @@
+*Titulo global:*
+Es el título global de las páginas html. Es muy importante para los buscadores. Aquí debe poner el nombre de su organización, o si es muy largo, su sigla. 
+
+*Mostrar título del encabezado:*
+Muestra el título y la url del sitio en el cablezal. La imágen del cabezal enlaza al inicio.
+
+*Imágen del encabezado:*
+Es la imagen para el cabezal del sitio. elige una imagen para el cabezal de 960px por 170px
+Titulo global: Es el título global de las páginas html. Es muy importante para los buscadores. Aquí debe poner el nombre de su organización, o si es muy largo, su sigla. 
+
+*Mostrar título del encabezado:*
+Muestra el título y la url del sitio en el cablezal. La imágen del cabezal enlaza al inicio.
+
+*Favicon:*
+Es el ícono de la página, aparecerá en los navegadores. Seleccionar una imágen para el ícono favicon. Formato .ico o .png de 16px.
+
+*Tema:*
+El tema de tu sitio, es el diseño. 
+
+*Home layout:*
+Es el esquema que utilizará tu página principal.
+
+*Esquema por defecto:*
+Es el esquema que se utilizará en las páginas internas del sitio. 
+
+*Tipografias:*
+Tamaño de la tipografía: Puedes sobre-escribir el tamaño de la tipografía para que se vea más grande o más chica en general. 
+
+*Tipografía general:*
+Cambia la tipografía general del sitio.
+
+*Tipografía personalizada:*
+Upload a custom font for the body. Allowed formats: .otf, .tff
+
+*Tipografía de los títulos:*
+Cambia la tipografía del cabezal y los títulos
+
+*Tipografía personalizada de los títulos:*
+Upload a custom font for head and titles. Allowed formats: .otf, .tff
+
+*Colores:*
+Puedes seleccionar alguno de los skins predefinidos de CyclopeCMS y tu sitio cambiará su apariencia. Sólo funciona si usas el Tema Cyclope-Bootstrap.
+
+*Otros:*
+Ocultar iconos de contenido: Los íconos de contenido son los que se muestran al costado del título del contenido
