@@ -79,5 +79,4 @@ h2. Capítulo 6: Avanzado
 ** 6.1.1 [[Grupos]]
 ** 6.1.2 [[Personas]]
 
-* 6.2 Registro
-** 6.2.1 [[Sitio]]
+* 6.2 [[Sitio]]
