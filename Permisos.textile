@@ -4,14 +4,14 @@ Por medio de los Permisos podemos definir diferentes accesos a las personas, o d
 ¿Qué son los Grupos?
 Los grupos son roles predefinidos que puedes crear con CyclopeCMS para luego asignarle ese grupo de permisos a diferentes personas. Un grupo define ciertos privilegios administrativos que luego puedes asignar a cada persona. Entre los ejemplos de los Grupos están: manager, translator y editor que ya vienen creados por defecto. 
 
-h4. Agregar grupos
+h3. Agregar grupos
 
 Nombre: el nombre para tu conjunto de permisos.
 
 Permisos: El tipo de permisos que asignarás a ese grupo. Te recomendamos leer la documentación de Django y si tienes alguna duda específica puedes escribir a la lista de correo. 
 
 
-h4. Agregar personas:
+h3. Agregar personas:
 
 Cuando crear una persona nueva, la primer información que debes completar es el nombre de usuaria y la contraseña. Una vez guardados estos datos, entonces te permitirá configurar más opciones. 
 
