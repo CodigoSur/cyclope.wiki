@@ -1,5 +1,3 @@
-Formulario de Contacto
-
 *Destinatarios:*
 Puede seleccionar aquí las personas que desea que reciban copia de los correos por medio del formulario. Si la persona no tiene configurada una cuenta de correo en su perfil, entonces no funcionará. 
 
