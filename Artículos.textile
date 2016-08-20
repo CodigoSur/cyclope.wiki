@@ -1,0 +1,96 @@
+h1. Cómo publicar un artículo
+
+Los “Artículos” permiten ingresar mucha metadata relacionada al contenido publicado, como pretítulo, título, descripción, autorías, fuentes, fecha y el texto propio del artículo. Adicionalmente los “Artículos” permiten que al relacionar una imagen, ésta se muestre insertada al costado del texto y sea también la imagen de los teaser (listados).
+
+!/images/img-Cap-4.1.1.png(Artículos)!
+
+Al acceder al área de administración de CyclopeCMS debemos hacer clic en Artículos / Agregar. Aparecerá un formulario con campos para rellenar.
+
+Formulario “Agregar Artículo”
+
+img-Cap-4.1.2
+
+
+Nombre: es título de la nota. 
+Es aconsejable unificarlos o poner todos los títulos en mayúsculas o en minúsculas.
+No queda bien estéticamente que unos estén de una forma y otros de otra.
+
+Autoría: se refiere a quién creó la nota. Podemos tener ya creados algunos autores para
+sólo seleccionarlos o crearlos al momento de ingresar el artículo con el símbolo +.
+
+Publicar:  Se refiere a la opción que permite publicar tu artículo, si no esta seleccionado este ítem se guardara tu artículo pero no será publicado en tu sitio. 
+
+Pre-titulo: antecede al título con letra más pequeña. Pueden ser dos o tres palabras que
+indiquen el lugar de la noticia, el tipo de contenido, etc.
+
+Pictures: Son las imágenes en nuestro articulo para esto hacemos clic en administrar.
+	Img-Cap-4.1.3
+
+Clic en examinar para seleccionar el archivo
+Ingresar nombre y descripción de la imagen
+Clic en el boton subir
+
+Cabe resaltar que si seleccionas más de una fotografía en tu articulo se visualizaran todas en forma de un carousel.  
+	
+	
+
+También podemos buscar en la biblioteca imágenes que ya subimos
+	img-Cap-4.1.4
+	
+Clic en el botón Buscar en biblioteca, navegamos entre las opciones y luego clic en seleccionar.
+
+	Clic en el botón volver para continuar  
+	img-Cap-4.1.5
+
+Resumen: es la bajada de la noticia o artículo, cinco o seis líneas que lo resuman. 
+Este se muestra en el listado de noticias y nos adelantan de qué trata el artículo. En caso de no poner nada (no es un campo obligatorio) en el resumen se verán los primeros renglones del campo Texto.
+
+Texto: es el cuerpo de la nota. Es un campo obligatorio. El campo texto se ve en la parte
+interna (detalle) del artículo pero no en el listado de noticias, a no ser que dejemos vacío el campo resumen.
+
+
+En el subpanel datos de publicación podemos agregar la fecha de creación del articulo, si permitiremos comentarios,  entre otros veamos en detalle.
+
+Img-Cap-4.1.6
+
+Slug: hace referencia al título de un artículo en el que seran sustituidos los espacios en blanco por guiones y así se identifica tu articulo por ejemplo si el nombre del articulo es Como Publicar en CyclopeCMS este será su slug: https://www.misitio.org/como-publicar-en-cyclopecms.
+Lo que te recomendamos es que dejes este espacio en blanco y CyclopeCMS lo creara automáticamente.
+
+Mostrar autoría: permite tres opciones 
+img-Cap-4.1.7 
+
+Autoría: Muestra el nombre del autor (a) del articulo. 	
+Mostrar user si el campo autoría esta vacío: Aparecerá creado el articulo por el usuario que esta registrado.
+Por defecto: Este campo selecciona una de las dos opciones anteriores dependiendo la configuración global del sitio si mostrar autoría o mostrar user.
+
+
+
+Fuente: Es recomendado cuando tomamos un articulo de otro sitio y queremos mostrar el nombre y el vinculo del sitio para mostrar su fuente.
+img-Cap-4.1.8
+
+Fecha y hora: Podemos ingresar estos datos de forma manual o hacer clic en la opción hoy y ahora. También puede hacer clic en el icono del calendario para la fecha o en el icono del reloj para la hora. Esta fecha no se muestra en tu artículo.
+img-Cap-4.1.9
+img-Cap-4.1.10
+
+Permitir comentarios: Los lectores de tu sitio pueden comentar tus artículos si tu lo permites, aquí tienes tres opciones. 
+img-Cap-4.1.11
+Por defecto: Esto dependerá de la configuración global de tu sitio, si esta activa la opción habilitado tomara por  defecto para todos tus artículos esa configuración.
+Habilitado: Permitirás comentarios en tus artículos.
+Deshabilitado: No podrán comentar tus artículos.
+
+Fecha de creación: Recoge el día en que se creó el artículo. Esta se muestra en el artículo junto al pre-titulo.
+
+Para asignarle categorías a su artículo haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
+
+El subpanel “Categorizaciones” se explica en detalle en la sección ¿Cómo determinar en qué lugar del sitio aparecerá mi artículo? y el panel “Contenidos Relacionados” en ¿Cómo agregar una imagen a mi artículo u otro contendio?.
+
+Finalmente, para guardar el artículo Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
+    Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
+    Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
+    Guardar Guarda el contenido y vuelve a la sección artículos para modificar.
+
+Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
+
+Img-Cap-4.1.12
+
+Video Relacionado: https://youtu.be/gSBF0rd4Sqo
