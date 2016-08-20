@@ -1,6 +1,6 @@
-# Manual de Uso
+h1. Manual de Uso
 
-## I - Introducción
+h2. I - Introducción
 
 1. Qué es CyclopeCMS
 1. Cómo usar esta Guía Rápida
