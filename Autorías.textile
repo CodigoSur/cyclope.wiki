@@ -1,0 +1,42 @@
+Desde la configuración de autorías podemos agregar a diferentes usuarios(as) que tienen acceso a nuestro sitio para poder publicar tipos de contenidos artículos, documentos,  pistas de sonido o vídeos.
+
+Primero nos ubicamos Autorías y Fuentes, luego hacemos click en agregar dentro de Autorías.
+!images/cap-4/img-Cap-4.3.1.1(autorías y fuentes)!
+
+
+Nos despliega el siguiente formulario
+
+!images/cap-4/img-Cap-4.3.1.2(formulario)!
+
+
+Nombre: Es el nombre del autor (a).
+
+Slug: Hace referencia al título de un autor en el que serán sustituidos los espacios en blanco por guiones. Explicado en como publicar un articulo. Se  recomienda dejar este campo en blanco
+
+Imagen: Ingresamos una pequeña imagen del autor(a).
+
+Origen: Se refiere al origen territorial del autor, país o ciudad.
+
+Notas: Es una pequeña descripción del autor(a).
+
+Tipos de contenido: Son los tipos de contenido que se le puede permitir publicar al autor(a). Puede seleccionar varios tipos de contenido haciendo click en el cada item manteniendo presionado la tecla shift.
+
+!images/cap-4/img-Cap-4.3.1.3(tipos)!
+
+
+Finalmente, para guardar el autor Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
+    Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
+    Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
+    Guardar Guarda el contenido y vuelve a la sección artículos para modificar.
+
+Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
+
+!images/cap-4/img-Cap-4.2.4.4(guardar)!
+
+
+
+Aquí tiene ud una visualización de un autor creado.
+
+!images/cap-4/Img-Cap-4.3.1.4(visualización)!
+
+
