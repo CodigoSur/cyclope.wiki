@@ -24,10 +24,5 @@ Define la la configuración global para mostrar las autorías de los contenidos.
 Muestra el campo autor si existe
 mostrar user si el campo autoría está vacío: muestra el user que creó el contenido
 
-Habilitar rating (like/dislike) de contenido NO VENDRÍA INCLUIDO POR DEFAULT, BORRAR
-Habilitar botones para compartir en redes sociales (facebook, twitter, etc) BORRAR
-Habilitar botones follow de redes sociales (facebook, twitter, etc) DEPRECADO BORRAR
-
-Social follow services: DEPRECADO BORRAR
-
-Habilitar búsqueda por fechas: permite incluir en la búsqueda avanzada del sitio un filtro para buscar en un rango de fechas determinada.
+*Habilitar búsqueda por fechas:*
+Permite incluir en la búsqueda avanzada del sitio un filtro para buscar en un rango de fechas determinada.
