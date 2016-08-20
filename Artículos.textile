@@ -2,7 +2,7 @@ h1. Cómo publicar un artículo
 
 Los “Artículos” permiten ingresar mucha metadata relacionada al contenido publicado, como pretítulo, título, descripción, autorías, fuentes, fecha y el texto propio del artículo. Adicionalmente los “Artículos” permiten que al relacionar una imagen, ésta se muestre insertada al costado del texto y sea también la imagen de los teaser (listados).
 
-!/images/cap-4/img-Cap-4.1.1.png(Artículos)!
+!images/cap-4/img-Cap-4.1.1.png(Artículos)!
 
 Al acceder al área de administración de CyclopeCMS debemos hacer clic en Artículos / Agregar. Aparecerá un formulario con campos para rellenar.
 
