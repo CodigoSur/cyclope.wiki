@@ -1,4 +1,4 @@
-Para subir un vídeo a tu sitio haz clic en agregar dentro de la opción Documentos
+Para subir un documento a tu sitio haz clic en agregar dentro de la opción Documentos
 
 img-Cap-4.2.4.1
 
