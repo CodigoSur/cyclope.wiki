@@ -1,4 +1,4 @@
-h1. Cómo publicar un artículo
+h2. Cómo publicar un artículo
 
 Los “Artículos” permiten ingresar mucha metadata relacionada al contenido publicado, como pretítulo, título, descripción, autorías, fuentes, fecha y el texto propio del artículo. Adicionalmente los “Artículos” permiten que al relacionar una imagen, ésta se muestre insertada al costado del texto y sea también la imagen de los teaser (listados).
 
