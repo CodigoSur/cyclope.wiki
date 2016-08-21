@@ -78,22 +78,22 @@ Lo que te recomendamos es que dejes este espacio en blanco y CyclopeCMS lo crear
 
 !images/cap-4/img-Cap-4.1.11.png(Comentarios)!
 
-*Por defecto:* Esto dependerá de la configuración global de tu sitio, si esta activa la opción habilitado tomara por  defecto para todos tus artículos esa configuración.
-
-*Habilitado:* Permitirás comentarios en tus artículos.
-
-*Deshabilitado:* No podrán comentar tus artículos.
+* *Por defecto:* Esto dependerá de la configuración global de tu sitio, si esta activa la opción habilitado tomara por  defecto para todos tus artículos esa configuración.
+* *Habilitado:* Permitirás comentarios en tus artículos.
+* *Deshabilitado:* No podrán comentar tus artículos.
 
 *Fecha de creación:* Recoge el día en que se creó el artículo. Esta se muestra en el artículo junto al pre-titulo.
+
+h2. Categorizaciones
 
 Para asignarle categorías a su artículo haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
 
 El subpanel “Categorizaciones” se explica en detalle en la sección ¿Cómo determinar en qué lugar del sitio aparecerá mi artículo? y el panel “Contenidos Relacionados” en ¿Cómo agregar una imagen a mi artículo u otro contendio?.
 
 Finalmente, para guardar el artículo Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
-    # Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
-    # Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
-    # Guardar Guarda el contenido y vuelve a la sección artículos para modificar.
+* Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
+* Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
+* Guardar Guarda el contenido y vuelve a la sección artículos para modificar.
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 
