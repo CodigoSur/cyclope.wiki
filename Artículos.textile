@@ -86,7 +86,7 @@ Lo que te recomendamos es que dejes este espacio en blanco y CyclopeCMS lo crear
 
 h2. Categorizaciones
 
-Para asignarle categorías a su artículo haga click en “Agregar otra categorización“:Cómo-categorizar-contenidos en el subpanel “Categorizaciones“.
+Para asignarle categorías a su artículo haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“. Puede ver aquí un detalle de [[Cómo categorizar contenidos]].
 
 El subpanel “Categorizaciones” se explica en detalle en la sección ¿Cómo determinar en qué lugar del sitio aparecerá mi artículo? y el panel “Contenidos Relacionados” en ¿Cómo agregar una imagen a mi artículo u otro contendio?.
 
