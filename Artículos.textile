@@ -60,10 +60,9 @@ Lo que te recomendamos es que dejes este espacio en blanco y CyclopeCMS lo crear
 
 !images/cap-4/img-Cap-4.1.7.png(Autoría)!
 
-*Autoría:* Muestra el nombre del autor (a) del articulo. 	
-
-*Mostrar user si el campo autoría esta vacío:* Aparecerá creado el articulo por el usuario que esta registrado.
-*Por defecto:* Este campo selecciona una de las dos opciones anteriores dependiendo la configuración global del sitio si mostrar autoría o mostrar user.
+* *Autoría:* Muestra el nombre del autor (a) del articulo. 	
+* *Mostrar user si el campo autoría esta vacío:* Aparecerá creado el articulo por el usuario que esta registrado.
+* *Por defecto:* Este campo selecciona una de las dos opciones anteriores dependiendo la configuración global del sitio si mostrar autoría o mostrar user.
 
 *Fuente:* Es recomendado cuando tomamos un articulo de otro sitio y queremos mostrar el nombre y el vinculo del sitio para mostrar su fuente.
 
