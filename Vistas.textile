@@ -16,7 +16,7 @@ Este tipo de contenido comprende objetos de tipo media Library y solo pueden ser
 # Pista de Sonido
 # Video
 # Archivo
-
+2.4.2 Vistas de Bloque HTML
 
 h2. 2.4.1 Vistas de Media Library
 
@@ -243,3 +243,36 @@ De acá en adelante se muestran los contenidos que tenga asignado  o habilitados
 Por ejemplo se muestra a una vista de un Archivo.
 
 !images/cap-2/157_1.png(Vista de un Archivo)! 
+
+---
+---
+
+h2. 2.4.2 Vistas de Bloque HTML
+
+
+Estos contenidos están diseñados para que los usuarios puedan insertar código html en el lugar de su preferencia, ya sea en los esquemas o en ítem de menú, el usuario debe ser cuidadoso con la inclusión de dicho código ya que esto afecta directamente la visualizacion del la pagina, es decir, si hay unas etiquetas de html que quedan sin su respectiva etiqueta de cierre por ejemplo, esto afectara el resto del sitio. para conocer mas la configuracion de este tipo de contenido vaya a sección *4.1.3 Bloque HTML*.
+
+Para seleccionar la vista el usuario puede ir a menu item o esquemas, luego escoge: 
+* Tipo de contenido html
+* Vista: Detalle / Detalle de bloque seleccionado
+* Objecto : __El bloque html deseado__
+
+!images/cap-2/158.png(Configurar Bloque Externo)! 
+
+
+Este contenido sera entonces desplegado en la zona que el usuario elija. Por ejemplo el siguiente imagen tiene un bloque __html 1__ en el área de contenido y un bloque __html 2__ en el área derecha del esquema “Two columns right” ambos bloques de contenido constan únicamente de un titulo y una imagen.
+
+!images/cap-2/159.png(Bloques de html en dos columnas)! 
+
+Dado que es un bloque de contenido que toma e inserta código html cualquier tipo de contenido embebido puede ir en esta sección, incluyendo widgets de redes sociales, videos, etc. Por ejemplo si en vez de mostrar la imagen anterior quisiéramos mostrar un vídeo embebido solo tendríamos que modificar el bloque html.
+
+!images/cap-2/160.png(!images/cap-2/158.png(Bloque html modificado)! )! 
+
+y de igual manera se interpretaria el contenido por parte del navegador.
+
+!images/cap-2/161.png(Vista bloque html)! 
+
+Es importante resaltar que esta categoría debe ser utilizada con precaución ya que es un punto final que puede incidir en la seguridad de tu sitio.
+
+---
+
