@@ -1,7 +1,5 @@
 Los “Esquemas” nos ayudan a organizar la información que queremos mostrar. Definen qué información se ve en qué parte del sitio, asignando "vistas" dentro de las "regiones".Las regiones son las sub-divisiones visuales de la página web y las vistas definen cómo visualizar la información en las diferentes regiones. 
 
-!images/cap-2/default-layouts.png(default layouts)!
-
 Por defecto, el tema Cyclope-Bootstrap trae los siguientes Esquemas creados.
 
 * Una columna
@@ -10,6 +8,8 @@ Por defecto, el tema Cyclope-Bootstrap trae los siguientes Esquemas creados.
 * Tres columnas
 * Newsletter
 * Vacío
+
+!images/cap-2/default-layouts.png(default layouts)!
 
 Puedes ver el documento [[Regiones]] para ver en detalle cómo funcionan las regiones del sitio. Así mismo puedes ver los diferentes tipos de [[Vistas]] existentes en CyclopeCMS.
 
