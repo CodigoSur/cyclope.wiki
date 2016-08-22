@@ -208,7 +208,7 @@ Finalmente se podrá observar que en la vista se muestra:
 
 Por ejemplo se muestra a una vista de un objeto de tipo Vídeo, con varios atributos configurados
 
-!images/cap-2/Sele72.png(Vista de un detalle de video)! 
+!images/cap-2/Sele172.png(Vista de un detalle de video)! 
 
 ---
 
