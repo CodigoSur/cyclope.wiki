@@ -16,15 +16,16 @@ Puedes ver el documento [[Regiones]] para ver en detalle cómo funcionan las reg
 h2. Crear o modificar Esquemas
 
 Para configurar un esquema tenemos que ubicarnos en estructura del sitio y clic en esquemas.
-Img-Cap-7.1.1
+
+!images/layouts.1.1.png(layouts)!
 
 Luego hacemos click en cambiar y seleccionamos el esquema que queremos modificar o creamos uno nuevo. Como ejemplo usaremos ThreeColumns.
 
-Img-Cap-7.1.2
+!images/layouts.1.2.png(layouts)!
 
 Se nos desplegará el siguiente formulario:
 
-img-Cap-7.1.2
+!images/layouts.1.2.png(layouts)!
 
 Aquí lo importante es indicarle a CyclopeCMS en que región queremos ubicar la vista. 
 
@@ -45,13 +46,12 @@ Pie de página: Es el footer de nuestro sitio web, donde normalmente va informac
 Cada una de estas opciones tiene el simbolo + el cual nos permite seleccionar directamente la región donde queremos agregar el tipo de vista con su contenido.
 
 En nuestro caso seleccionaremos la región arriba
-img-Cap-7.1.4
 
-
-
+!images/layouts.1.4.png(layouts)!
 
 Tipo: Selecciona el  tipo de contenidos a mostrar en la región.
-Img-Cap-7.1.5
+
+!images/layouts.1.5.png(layouts)!
 
 Vista: Selecciona entre las vistas disponibles para este tipo de contenido.
 
