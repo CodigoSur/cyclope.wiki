@@ -1,0 +1,69 @@
+El Contenido Externo nos permite catalogar dentro de nuestro sitio información externa. Por ejemplo podemos crear un listado de sitios recomendados para ponerle logo, título y descripción con el link al respectivo sitio.
+
+Para subir un contenido externo a tu sitio debes hacer click en agregar dentro de la opción contenidos externos
+
+img-Cap-4.2.7.1
+
+Se despliega el formulario para las diferentes opciones de tu contenido externo.
+
+img-Cap-4.2.7.2
+
+Nombre: Es el titulo del contenido.
+
+Slug: Hace referencia al título de un contenido  en el que serán sustituidos los espacios en blanco por guiones. Explicado en como publicar un articulo.
+
+Publicar: Debe estar seleccionados si quieres visualizar tu contenido externo en tu sitio.
+
+Fecha de creación: Recoge la fecha y hora en que se crea el contenido de tu contenido externo en el sitio web. Esta se muestra después de la descripción. Si modificas el formulario esta fecha cambiara como ultima modificación.
+Se puede ingresar la fecha de tres formas:
+Manualmente 
+Haciendo clic en el botón hoy.
+Clic en el icono calendario y seleccionar la fecha.
+img-Cap-4.2.2.3
+Ingresar la hora:
+Manualmente 
+Haciendo clic en el botón ahora.
+Clic en el icono del reloj  y seleccionar entre las diferentes opciones.
+	img-Cap-4.2.2.4
+
+
+
+
+Permitir comentarios: Pueden comentar tus contenidos si tu lo permites, aquí tienes tres opciones. 
+img-Cap-4.2.2.5
+Por defecto: Esto dependerá de la configuración global de tu sitio, si esta activa la opción habilitado tomara por  defecto para todos tus animaciones flash en esa configuración.
+Habilitado: Permitirás comentarios.
+Deshabilitado: No podrán comentar.
+
+Mostrar Autoría: permite tres opciones 
+img-Cap-4.2.2.6
+Autoría: Muestra el nombre del autor (a) del contenido. 	
+Mostrar user si el campo autoría esta vacío: Aparecerá como autor del contenido por el usuario que esta registrado en ese momento en el sitio web.
+Por defecto: Este campo selecciona una de las dos opciones anteriores dependiendo la configuración global del sitio si mostrar autoría o mostrar user.
+
+Fuente: Es recomendado cuando tomamos un contenido externo y queremos mostrar el nombre y el vinculo del sitio para mostrar su fuente, para agregar la fuente clic en el símbolo +.
+Ingresamos el nombre y el enlace, luego clic en botón guardar.
+img-Cap-4.2.2.7
+
+Descripción: Es una pequeña descripción acerca de tu contenido externo o si deseas poner una nota que contenga mayor información lo puedes también hacer.
+
+Imagen: Aquí se puede incluir una imagen que acompañe a tu animación. 
+Clic en la lupa y luego seleccionar o subir la imagen con el visor de archivos.
+
+URL del Contenido: Aquí directamente es el campo donde copias y pegas la url del sitio con el contenido externo. 
+
+Aquí además tienes la opcion de Abrir en ventana nueva; Permite desplegar el vinculo del contenido externo en otra ventana sin cerrarnos nuestro sitio web.
+
+Para asignarle categorías a su contenido externo haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
+El subpanel “Categorizaciones” se explica en detalle en la sección ¿Cómo determinar en qué lugar del sitio aparecerá mi artículo?.
+
+Finalmente, para guardar el contenido externo Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
+    Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
+    Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
+    Guardar Guarda el contenido y vuelve a la sección artículos para modificar.
+
+Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
+
+Img-Cap-4.2.2.12
+
+Video relacionado: https://youtu.be/fNxmLcQdwQA

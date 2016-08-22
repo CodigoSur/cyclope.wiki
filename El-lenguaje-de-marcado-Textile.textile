@@ -1,0 +1,239 @@
+h4. El HTML
+
+Antes de comprender qué es Textile, *se debe tener cierta noción del lenguaje HTML*. HTML no es un lenguaje de programación, es un _lenguaje de marcado_ con el que están escritas *todas las páginas de la WEB*. Cuando Ud. ingresa a una página, su navegador recibe de la misma un archivo HTML. Lo que hace el navegador es interpretar ese código HTML, añadirle los estilos y acciones indicadas, y mostrarlo en pantalla. 
+
+Sin embargo el código HTML no es un lenguaje complejo. Fue hecho con la intención de que sea fácilmente leído y escrito por cualquiera, sin ser programador ni especialista, por lo cual no es difícil escribir una pagina Web completa directamente en lenguaje HTML. 
+
+Pero que no sea _difícil_ no significa que sea la manera mas _práctica_, por eso existen otras herramientas, como los lenguajes de marcado liviano (Textile), o los _editores de texto WYSIWYG_ que facilitan esa tarea. Cyclope dispone de ambas herramientas.
+
+h4. Textile
+
+_Textile_ es un *lenguaje de marcado ligero* que puede utilizar Cyclope (depende de la configuración) para ingresar textos en artículos, páginas estáticas y otros campos de ingreso de texto.
+
+Un *lenguaje de marcado ligero* es un conjunto de convenciones de escritura en formato de texto plano (como el que se utiliza en un editor de texto sencillo, como ''notepad'') para que luego de procesado, generen en el texto a mostrarse ciertas características de estilos y formato, por ejemplo, resaltar una palabra en negrita o definir si determinada frase es un título o un párrafo.
+
+Cyclope utiliza _Textile_ de tal forma que lo que Ud. escribe en los campos de texto del cuerpo principal de artículos o páginas estáticas en lenguaje _Textile_, y luego este procesado cuando se muestra en la página web. El marcado de Textile es muy sencillo y fácil de recordar, por ejemplo:
+
+notextile.. <textarea class="textile-text" style="display: block;">
+Un ejemplo de *resaltado en negrita*
+
+</textarea>
+
+p. se mostrará en pantalla asi:
+
+notextile.. <div class="textile-show" style="display: block;">
+Un ejemplo de <strong>resaltado en negrita</strong>
+</div>
+
+h4. ¿Por qué no utilizar un editor WYSIWYG?
+
+Los editores "WYSIWYG":http://es.wikipedia.org/wiki/WYSIWYG son aquellos en los que no se percibe diferencia en el aspecto del texto entre el cuadro de edición y el resultado como se muestra en el sitio. Se edita generalmente con una barra de botones semejante a ésta:
+
+!/media/uploads/wys_medium.png!
+
+Tienen la desventaja de generar luego un código HTML no siempre adecuado, que *no favorece la forma en que su página se indexa o es interpretada por los buscadores*. Por ejemplo, una frase encerrada entre etiquetas HTML que indican ''negrita'', puede verse igual que otra con etiquetas que indican que se trata de un ''subtitulo''. Sin embargo para los buscadores (o para los navegadores que utilizan los no videntes) ambas etiquetas producen un resultado muy distinto. Los editores WYSIWYG no ayudan al usuario a darse cuenta de estos detalles al momento de editar un texto. Si el texto se ve como un subtítulo entonces todo el mundo interpretará que es un subtitulo, pero como vimos, esto no siempre es así. 
+
+Por otro lado Textile --al no filtrar HTML-- facilita el embebido de codigo HTML (para embeber audio o video de terceros en su página) y la edicion de HTML en casos donde hace falta precisión.
+
+A continuación detallamos algunos de los marcados más comunes usados en _Textile_. Se muestra primero el texto con el marcado Textile y luego la forma en que se visualizará en la página web.
+
+h2. Guía de referencia Textile
+
+Esta guía no pretende explicar todas las marcaciones de Textile. Nos centramos sólo en aquellas que son *simples y útiles* y que le servirán al usuario de Cyclope 3 para dar formato en forma rápida y sencilla a sus textos en la interfaz de configuración.
+
+h4. Atributos del texto
+
+Se utiliza el asterisco @*@, y el guión bajo @_@ para dar los resaltados básicos del texto, itálica para un resaltado suave y negrita para un resaltado fuerte.
+
+notextile.. <textarea class="textile-text">
+Esta frase tiene palabras marcadas *en negrita*, otras marcadas en _itálicas_, y por último un ejemplo de _*itálicas y negrita*_
+
+</textarea>
+
+<div class="textile-show">
+Esta frase tiene palabras marcadas <strong>en negrita</strong>, otras marcadas en <em>itálicas</em>, y por último un ejemplo de <strong><em>itálicas y negrita</em></strong>
+</div>
+
+h4. Títulos y subtítulos
+
+Se debe anteponer, para los subtítulos @h4.@ y para títulos mas importantes @h2.@. Esta marcación se origina en el HTML, que tiene 6 etiquetas para jerarquías de titulos o encabezados (<i>Headers</i> en inglés) y cada etiqueta se corresponde con el número después de la @h@.
+
+Para títulares importantes: 
+
+notextile.. <textarea class="textile-text">h2. Título
+&nbsp;
+Párrafo de texto. Nótese que luego del título debe haber una línea vacía para indicarle a textile que comienza un nuevo párrafo. Si no se incluye una línea vacia abajo del titulo, el texto que siga será tomado como parte del título.
+</textarea>
+
+<div class="textile-show">
+<h2>Título</h2>
+<p>Párrafo de texto. Nótese que luego del título debe haber una línea vacía para indicarle a textile que comienza un nuevo párrafo. Si no se incluye, el texto que siga será tomado como parte del título.</p>
+</div>
+
+p. Para subtítulos
+
+notextile.. <textarea class="textile-text">h4. Subtítulo
+&nbsp;
+Párrafo de texto. Nótese que luego del subtítulo debe haber una línea vacía para indicarle a textile que comienza un nuevo párrafo. Si no se incluye, el texto que siga será tomado como parte del subtítulo.
+</textarea >
+
+<div class="textile-show">
+<h4>Subtítulo</h4>
+<p>Párrafo de texto. Nótese que luego del subtítulo debe haber una línea vacía para indicarle a textile que comienza un nuevo párrafo. Si no se incluye, el texto que siga será tomado como parte del subtítulo.
+</div>
+
+h4. Enlaces
+
+El marcado para los enlaces es muy simple:
+
+notextile.. <textarea class="textile-text">"palabras a enlazar":http://direccion-url.com</textarea>
+
+<div class="textile-show">
+<a href="http://direccion-url.com/">palabras a enlazar</a>
+</div>
+
+p. Puede agregarse un @title@ (el texto emergente que aparece cuando uno desliza el ratón sobre los elementos activos de la página, como los enlaces).
+
+notextile.. <textarea class="textile-text">"palabras a enlazar, pase el mouse por encima(aparece este texto emergente)":http://direccion-url.com</textarea>
+
+<div class="textile-show">
+<a href="http://direccion-url.com/" title="aparece este texto emergente">palabras a enlazar, pase el mouse por encima</a>
+</div>
+
+h4. Párrafos
+
+p. Para generar un párrafo sólo hay que separar un bloque de texto de otro con una línea vacía:
+
+notextile.. <textarea class="textile-text">Primer párrafo de texto.
+Se puede cortar una línea, pero debe dejarse una línea de texto vacío para indicar que un párrafo terminó y comienza uno nuevo.&nbsp;
+&nbsp;
+Luego de una línea vacía, el siguiente texto será tomado automáticamente como un nuevo párrafo.
+</textarea>
+
+<div class="textile-show">
+<p>Primer párrafo de texto.<br>Se puede cortar una línea, pero debe dejarse una línea vacía para indicar que un párrafo terminó y comienza uno nuevo.
+<p>Luego de una línea vacía, el siguiente texto será tomado automáticamente como un nuevo párrafo.
+</div>
+
+h4. Alineamiento de párrafo
+
+Otra opción para indicar párrafos es usando @p.@, de esta forma pueden agregarse los simbolos de alineación. A continuacián un párrafo sin indicar alineado:
+
+notextile.. <textarea class="textile-text">p. Esto es un párrafo de prueba que no tiene indicada ninguna alineación. Es un párrafo común.
+
+</textarea>
+
+<div class="textile-show">
+<p>Éste es un párrafo de prueba que no tiene indicada ninguna alineación. Es un párrafo común.</p>
+</div>
+
+p. Se puede alinear a la derecha usando @>@
+
+notextile.. <textarea class="textile-text">p>. Éste es un párrafo de prueba que está marginado hacia la derecha. Todo el texto será alineado de esta forma dentro del párrafo.
+
+</textarea>
+
+<div class="textile-show">
+<p style="text-align: right;">Éste es un párrafo de prueba que está marginado hacia la derecha. Todo el texto será alineado de esta forma dentro del párrafo.</p>
+</div>
+
+p. se puede centrar usando @=@
+
+notextile.. <textarea class="textile-text">p=. Éste es un párrafo de prueba que está centrado. Todo el texto del párrafo aparecerá entonces centrado.
+
+</textarea>
+
+<div class="textile-show">
+<p style="text-align: center;">Éste es un párrafo de prueba que está centrado. Todo el texto del párrafo aparecerá entonces centrado.
+</div>
+
+p. Se puede agregar tabulado usando @(@
+
+notextile.. <textarea class="textile-text">
+p(. Este párrafo tiene un tabulado a la izquierda de una unidad. Si se agregan más signos '(' luego de la 'p', el espacio aumentará proporcionalmente.
+
+</textarea>
+
+<div class="textile-show">
+<p style="padding-left: 1em;">Este párrafo tiene un tabulado a la izquierda de una unidad. Si se agregan más signos '(' luego de la 'p', el espacio aumentará proporcionalmente.
+</div>
+
+p. Para mayor marginado
+
+notextile.. <textarea class="textile-text">
+p((. Este párrafo tiene un tabulado de dos unidades a la izquierda. Si se agregan más signos '(' luego de la 'p', el espacio aumentará.
+</textarea>
+
+<div class="textile-show">
+<p style="padding-left: 2em;">Este párrafo tiene un tabulado de dos unidades a la izquierda. Si se agregan más signos '(' luego de la 'p', el espacio aumentará.</p>
+</div>
+
+h4. Listas simples
+
+Se debe usar un asterisco para cada ítem.
+
+notextile.. <textarea class="textile-text">
+A continuación, una lista de ítems sin ordenar:
+&nbsp;
+* Ítem número uno
+* Ítem número dos
+* Ítem número tres
+
+</textarea>
+
+<div class="textile-show">
+<p>A continuación, una lista de ítems sin ordenar:</p>
+<ul style="margin-top: 0;">
+<li> Ítem número uno
+<li> Ítem número dos
+<li> Ítem número tres
+</ul>
+</div>
+
+h4. Listas numeradas
+
+Se debe usar un símbolo numeral @#@
+
+notextile.. <textarea class="textile-text">A continuación, una lista de ítems ordenados:
+&nbsp;
+# Ítem número uno
+# Ítem número dos
+# Ítem número tres
+
+</textarea>
+
+<div class="textile-show">
+<p>A continuación, una lista de ítems ordenados:</p>
+<ol style="list-style-type: decimal; margin: 0 0 0.3em 0">
+<li>Ítem número uno</li>
+<li>Ítem número dos</li>
+<li>Ítem número tres</li>
+</ol>
+</div>
+
+h4. Listas y sublistas
+
+Un ejemplo más complejo de listas.
+
+notextile.. <textarea class="textile-text">
+A continuación, un ejemplo más complejo:
+&nbsp;
+* Ítem número uno
+* Ítem número dos
+ # sublista numerada uno
+ # sublista numerada dos
+* Ítem número tres
+</textarea>
+
+<div class="textile-show">
+<p>A continuación, un ejemplo más complejo:</p>
+<ul>
+<li>Ítem número uno</li>
+<li>Ítem número dos</li>
+  <ol style="list-style-type: decimal;">
+    <li> sublista numerada uno
+    <li> sublista numerada dos
+  </ol></li>
+<li>Ítem número tres</li>
+</ul>
+</div>

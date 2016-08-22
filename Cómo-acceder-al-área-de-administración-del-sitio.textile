@@ -1,0 +1,29 @@
+Cómo identificarse y acceder al área de administración del sitio (backend). Un repaso general por las distintas funciones generales acompañado por video-tutoriales.
+
+h4. 1.1 - Identificarse
+
+!(left)/media/uploads/documentacion/iniciacion/login.png(login)!
+
+Para ingresar a la interfaz de administración de su sitio, deberá poner en la barra de direcciones de su navegador de preferencia:
+
+@http://midominio.org/admin@
+
+__(reemplace "midominio.org" por el dominio de su sitio y pegue la dirección en su navegador)__
+
+p(tip). Puede añadir esta dirección como un marcador en su navegador para facilitar el acceso futuro. Generalmente esto se consigue apretando la combinación de teclas: @CONTROL@ + @D@.
+
+Luego de identificarse, ingresará al "Panel de Control" de su sitio.
+
+h4. 1.2 - Panel de Control
+
+!(left)/media/uploads/documentacion/iniciacion/panel_editor.png(panel)!
+
+Este panel le permite acceder a la configuración de Cyclope. Si recorre las pestañas verá los diferentes tipos de contenido que pueden agregarse o modificarse.
+
+Aquí un video-tutorial que da un recorrido general por el panel de Cyclope:
+
+<iframe width="560" height="315" src="//www.youtube.com/embed/8YRbHUC0lk0" frameborder="0" allowfullscreen></iframe>
+
+URL: "http://youtu.be/8YRbHUC0lk0(http://youtu.be/8YRbHUC0lk0)":http://youtu.be/8YRbHUC0lk0
+
+p(tip). Para Cyclope 3 un "Contenido" es un objeto que tiene al menos un título, una fecha de publicación y un contenido principal. Según qué tipo de contenido hayamos elegido, puede contener un texto, un video, una pista de audio, una imagen, etc. Cada contenido puede relacionarse a una categoría o a otros contenidos. Es importante escoger correctamente el tipo de contenido adecuado según el material que estemos por agregar al sitio.

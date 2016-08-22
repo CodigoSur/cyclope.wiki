@@ -1,0 +1,44 @@
+El Plugin Contacto te permite guardar un directorio con la información de usuarios o personas que desees tener en tu sitio.
+
+selección_136.jpg
+
+Para crear contactos siga el siguiente algoritmo
+
+1. Ir a Contacts
+Para guardar sus contactos seleccione en el menú de administrador “Contacts” esto le llevara al menú de contactos y podra seleccionar “Add contact”
+
+ selección_137.jpg
+
+2. Seleccionar Crear Contacto
+Esto lo llevara a un formulario donde podrá crear el perfil del usuario que quiere agregar 
+selección_137_1.jpg
+A. La parte superior brinda un espacio para incluir la información básica del contacto
+seleccion_138.jpg
+
+B. Luego puede elegir la categorización de este contacto, para saber mas sobre categorizaciones vaya a la sección X
+selección_140.jpg
+
+C. Contenidos relacionados
+En esta seccion puede relacionar contenidos extra tales como artículos, imágenes, paginas, etc. que desee que estén tomadas en cuenta en a información del usuario.
+Seleccion_142.jpg
+
+D. Direcciones del contacto
+En esta sección puede agregar las direcciones físicas del contacto, tales como su dirección de trabajo, de casa, etc. incluyendo país, región, ciudad, código postal, numero de teléfono etc.
+
+seleccion_143.jpg
+
+Por ejemplo, la imagen anterior muestra como agregar un pais y asignarlo a un contacto. Luego los paises, regiones y ciudades que se hayan creado quedaran disponibles para ser asignados a otros usuarios tambien.
+
+Mostrar contactos
+Tiene dos opciones para mostrar el contenido de un contacto:
+1. Vista detallada del contacto seleccionado
+selección_144.png
+
+Una vez asignado dentro de la vista del menu o el layout la plantilla mostrara la información del contacto de la siguiente manera
+
+Seleccion_147.
+
+2. Lista de resúmenes de contactos
+Si selecciona este tipo de vista entonces se listaran todos los contactos que están disponibles en la base de datos de su sitio con la información básica (apartado 2.A) del contacto
+
+seleccion_148.png

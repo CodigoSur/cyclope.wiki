@@ -1,0 +1,24 @@
+CyclopeCMS es un CMS o editor de contenidos web y comunidades en línea pensada para apoyar en el empoderamiento de las organizaciones y movimientos sociales en la construcción de conocimientos y tecnología propia y libre.
+
+CyclopeCMS está totalmente desarrollado en América Latina, con nuestros conocimientos y capacidades. Es totalmente libre, se puede instalar, usar y compartir con otras personas gratuitamente.
+
+CyclopeCMS está escrito en Python y usa Django como framework de desarrollo.
+
+Cuenta con algunas ventajas que lo hacen diferentes a las soluciones tradicionales de CMS. 
+
+Ventajas:
+
+Es software libre
+Enfocado a organizaciones sociales
+Escrito en Python
+Desarrollado sobre Django
+Colecciones y Categorías anidadas
+Completo sistema de Layouts
+Diseño frontend responsive (Basado en Bootstrap)
+Completo sistema de boletines
+Creación de formularios complejos
+Crea encuestas múltiples y dinámicas
+Puedes seleccionar entre X skines de Bootstrap diferentes o crear un tema propio
+URL's amigables
+Traducido a Español, Portugués e Inglés
+Flexible para programadorxs
