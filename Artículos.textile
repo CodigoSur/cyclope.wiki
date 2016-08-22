@@ -27,7 +27,9 @@ indiquen el lugar de la noticia, el tipo de contenido, etc.
 !images/cap-4/img-Cap-4.1.3.png(imágenes)!	
 
 # Clic en examinar para seleccionar el archivo
-# Ingresar nombre y descripción de la imagen
+# Opcionalmemte, puede ingresar un nombre y una descripción de la imágen.
+  Si no especifica un nombre, se usará el nombre del archivo. 
+  La descricpión es el contenido alternativo en caso que no se pueda desplegar la imágen.
 # Clic en el boton subir
 
 Cabe resaltar que si seleccionas más de una fotografía en tu articulo se visualizaran todas en forma de un carousel.  
