@@ -17,9 +17,11 @@ Este tipo de contenido comprende objetos de tipo media Library y solo pueden ser
 # Video
 # Archivo
 
-h2. Vistas de Media Library
+
+h2. 2.4.1 Vistas de Media Library
 
 h3. Contenido Externo 
+
 Esta pensado para realizar una muestra de información proveniente de una fuente externa y mostrarla de forma local indicando la fuente original. Para saber mas de Contenido externo vaya a la seccion 4.2.7
 
 Configuración
@@ -27,7 +29,7 @@ Para esto en la página de configuración del ítem de menú donde se desea que 
 
 * Tipo: Contenido Externo
 * Vista: Vista detallada del contenido externo
-* Objeto: “Contenido seleccionado”
+* Objeto: __Contenido seleccionado__
 
 !images/cap-2/Sele162.png(Configuración Vista Contenido Externo)!
 
@@ -49,3 +51,195 @@ De acá en adelante se muestran los contenidos que tenga asignado  o habilitados
 Por ejemplo se muestra una vista con un contenido externo a continuación
 
 !images/cap-2/Captura.png(Vista de un Contenido Externo)! 
+
+---
+
+h3. Documentos
+Esta pensado para colocar un documento especifico que se quiere brindar al usuario, al subir este documento a la plataforma también se puede crear su descripción y otros atributos, para saber mas sobre la creación de documentos vaya a la sección *4.2.4 Documentos* 
+
+*Tipo: Documento
+*Vista: Vista detallada del documento
+*Objeto: __Contenido que quiere seleccionar__
+
+!images/cap-2/Sele163.png(Configuración Documento)!
+
+Finalmente se podrá observar que en la vista se muestra:
+# Titulo del contenido
+# Herramientas (Imprimir o modificar en caso de estar autenticado)
+# Botón de acción principal con respecto al contenido.
+
+De acá en adelante se muestran los contenidos que tenga asignado  o habilitados el contenido en su configuración  
+* Autor 
+* Imagen 
+* Resumen
+* Texto
+* Fuente
+* Categorización
+* Descripción del autor
+* Comentarios
+
+Por ejemplo se muestra a una vista de un documento que solo tiene en su configuración: nombre, el documento en cuestión, descripción y  categoría.
+
+!images/cap-2/Sele164.png(Vista de un Documento)! 
+
+---
+
+h3. Flash
+
+Esta pensado para colocar archivos de tipo flash dentro de la pagina, para conocer mas la configuracion de este tipo de contenido vaya a sección *4.2.8 Flash*. Para seleccionar esta vista en la pagina de configuración del ítem de menú donde se desea que aparezca el contenido se selecciona:
+
+*Tipo: Película Flash
+*Vista: Vista detallada de la película flash seleccionada
+*Objeto: __Contenido que quiere seleccionar__
+
+!images/cap-2/Sele163.png(Configuración Flash)!
+
+Finalmente se podrá observar que en la vista se muestra:
+# Titulo del contenido
+# Herramientas (Imprimir o modificar en caso de estar autenticado)
+# Botón de acción principal con respecto al contenido.
+
+De acá en adelante se muestran los contenidos que tenga asignado  o habilitados el contenido en su configuración 
+ 
+* Autor 
+* Imagen 
+* Resumen
+* Texto
+* Fuente
+* Categorización
+* Descripción del autor
+* Comentarios
+
+Por ejemplo se muestra a una vista de un objeto de tipo flash que tiene configurados todos sus atributos disponibles e incluso tiene comentarios
+
+!images/cap-2/Sele166.png(Vista de un Flash)! 
+
+---
+
+h3. Imagen
+
+Esta pensado para colocar el contenido completo asociado a una imagen en función de destacar alguna característica o contenido con respecto a la misma, para conocer mas la configuracion de este tipo de contenido vaya a sección *4.2.2 Imágenes*. Para seleccionar esta vista en la pagina de configuración del ítem de menú donde se desea que aparezca el contenido se selecciona:
+
+* Tipo: Imagen
+* Vista: Vista detallada de la imagen
+* Objeto: “Contenido que quiere seleccionar”
+
+!images/cap-2/Sele167.png(Configuración Imagen)!
+
+En este opción es posible, en caso de no estar previamente configurada la imagen, adjuntar una mediante el menú que aparece en el área derecha “Crear nueva imagen” donde se puede agregar de manera inmediata la misma
+
+Finalmente se podrá observar que en la vista se muestra:
+# Titulo del contenido
+# Herramientas (Imprimir o modificar en caso de estar autenticado)
+# Botón de acción principal con respecto al contenido.
+# Autor * 
+# Imagen 
+# Resumen *
+# Texto *
+# Fuente *
+# Categorización *
+# Descripción del autor *
+# Comentarios *
+
+
+`*` Si están asignados o habilitados el contenido en su configuración 
+
+Por ejemplo se muestra a una vista de un objeto de tipo Imagen
+
+!images/cap-2/Sele168.png(Vista de una Imagen)! 
+
+---
+
+h3. Pista de Sonido 
+
+Esta pensado para colocar el contenido completo asociado a una pista de sonido en función de destacar alguna característica o contenido con respecto a la misma. Para conocer mas la configuracion de este tipo de contenido vaya a sección *4.2.5 Pista de Sonido*. Para seleccionar esta vista en la pagina de configuración del ítem de menú donde se desea que aparezca el contenido se selecciona:
+
+* Tipo: Pista de Audio
+* Vista: Vista detallada de la pista de audio
+* Objeto: “Contenido que quiere seleccionar”
+
+!images/cap-2/Sele170.png(Configuración Soundtrack)!
+
+Finalmente se podrá observar que en la vista se muestra:
+# Titulo del contenido
+# Herramientas (Imprimir o modificar en caso de estar autenticado)
+# Botón de acción principal con respecto al contenido.
+
+De acá en adelante se muestran los contenidos que tenga asignado  o habilitados el contenido en su configuración 
+ 
+* Autor 
+* Imagen 
+* Resumen
+* Texto
+* Fuente
+* Categorización
+* Descripción del autor
+* Comentarios
+
+Por ejemplo se muestra a una vista de un objeto de tipo Imagen
+
+!images/cap-2/Sele169.png(Vista de una pista de sonido)! 
+
+---
+
+h3. Video
+
+Esta pensado para colocar el contenido completo asociado a una pista de vídeo en función de destacar alguna característica o contenido con respecto a la misma, para conocer mas la configuracion de este tipo de contenido vaya a sección *4.2.3 Vídeo*. Para seleccionar esta vista en la pagina de configuración del ítem de menú donde se desea que aparezca el contenido se selecciona:
+
+* Tipo: Vídeo 
+* Vista: Vista detallada del vídeo
+* Objeto: __Contenido que quiere seleccionar_
+
+!images/cap-2/Sele171.png(Configuración de Video)!
+
+Finalmente se podrá observar que en la vista se muestra:
+# Titulo del contenido
+# Herramientas (Imprimir o modificar en caso de estar autenticado)
+# Botón de acción principal con respecto al contenido. 
+# Autor *
+# Reproductor de Vídeo
+# Imagen  * 
+# Resumen *
+# Texto *
+# Fuente *
+# Categorización *
+# Descripción del autor * 
+# Comentarios *
+
+`*` En caso de tenerlo habilitado en la configuración de dicho contenido
+
+Por ejemplo se muestra a una vista de un objeto de tipo Vídeo, con varios atributos configurados
+
+!images/cap-2/Sele72.png(Vista de un detalle de video)! 
+
+---
+
+h3. Archivo
+
+Esta hecha para mostrar una descripción de un archivo que se ha subido al sistema dándole algún tipo de descripción e introducción para el usuario, para conocer mas la configuracion de este tipo de contenido vaya a sección *4.2.6 Archivo*. Para seleccionar esta vista en la pagina de configuración del ítem de menú donde se desea que aparezca el contenido se selecciona:
+
+
+*Tipo: Archivo
+*Vista: Vista detallada del Archivo
+*Objeto: __Contenido que quiere seleccionar__
+
+!images/cap-2/Sele157.png(Configuración Archivo)!
+
+Finalmente se podrá observar que en la vista se muestra:
+# Titulo del contenido
+# Herramientas (Imprimir o modificar en caso de estar autenticado)
+# Botón de acción principal con respecto al contenido.
+
+De acá en adelante se muestran los contenidos que tenga asignado  o habilitados el contenido en su configuración  
+* Autor 
+* Imagen 
+* Resumen
+* Texto
+* Fuente
+* Categorización
+* Descripción del autor
+* Comentarios
+
+Por ejemplo se muestra a una vista de un Archivo.
+
+!images/cap-2/157_1.png(Vista de un Archivo)! 
