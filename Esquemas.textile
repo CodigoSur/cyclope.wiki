@@ -1,6 +1,6 @@
 Los “Esquemas” nos ayudan a organizar la información que queremos mostrar. Definen qué información se ve en qué parte del sitio, asignando "vistas" dentro de las "regiones".Las regiones son las sub-divisiones visuales de la página web y las vistas definen cómo visualizar la información en las diferentes regiones. 
 
-!cyclopecms-dashboard-panels.png(default layouts)!
+!images/cap-2/cyclopecms-dashboard-panels.png(default layouts)!
 
 Por defecto, el tema Cyclope-Bootstrap trae los siguientes Esquemas creados.
 
