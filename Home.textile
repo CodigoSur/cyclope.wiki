@@ -24,6 +24,14 @@ h2. Capítulo 2: Estructura del sitio
 ** 2.3.2 [[Regiones]]
 
 * 2.4 [[Vistas]]
+** 2.4.1 [[ Contenido Externo ]]
+** 2.4.2 [[ Documento ]]
+** 2.4.3 [[ Flash ]]
+** 2.4.4 [[ Imagen ]]
+** 2.4.5 [[ Pista de Sonido ]]
+** 2.4.6 [[ Video ]]
+** 2.4.7 [[ Archivo ]]
+
 
 h2. Capítulo 3: Configuración Global
 
