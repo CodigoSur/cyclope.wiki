@@ -1,0 +1,51 @@
+h1. Vistas
+
+CyclopeCMS puede decidir cómo mostrar una información en el frontend con el concepto de “Vistas” qué es justamente la forma de ver el detalle de un contenido o varios, agrupados de distintas formas.
+
+Cada contenido en CyclopeCMS tiene su propia “Vista” (en la mayoría de los casos hay más de una). Por ejemplo podemos mostrar los “Contenidos” de una “Categoría” como una “Lista de íconos” o “Lista jerarquizada” o “Lista de resúmenes” y cada una mostrará el mismo contenido presentado de una forma visual diferente. 
+
+
+h2. Índice 
+
+2.4.1. Vistas de Media Library
+Este tipo de contenido comprende objetos de tipo media Library y solo pueden ser seleccionadas en una vista como ítem de menú, estas vistas pueden ser:
+# Contenido Externo
+# Documento
+# Flash
+# Imagen
+# Pista de Sonido
+# Video
+# Archivo
+
+h2. Vistas de Media Library
+
+h3. Contenido Externo 
+Esta pensado para realizar una muestra de información proveniente de una fuente externa y mostrarla de forma local indicando la fuente original. Para saber mas de Contenido externo vaya a la seccion 4.2.7
+
+Configuración
+Para esto en la página de configuración del ítem de menú donde se desea que aparezca el contenido se selecciona:
+
+* Tipo: Contenido Externo
+* Vista: Vista detallada del contenido externo
+* Objeto: “Contenido seleccionado”
+
+!images/cap-2/Sele162.png(Configuración Vista Contenido Externo)!
+
+Finalmente se podrá observar que en la vista se muestra:
+# Titulo del contenido
+# Herramientas (Imprimir o modificar en caso de estar autenticado)
+# Botón de acción principal con respecto al contenido.
+
+De acá en adelante se muestran los contenidos que tenga asignado  o habilitados el contenido en su configuración  
+* Autor 
+* Imagen 
+* Resumen
+* Texto
+* Fuente
+* Categorización
+* Descripción del autor
+* Comentarios
+
+Por ejemplo se muestra una vista con un contenido externo a continuación
+
+!images/cap-2/Captura.png(Vista de un Contenido Externo)! 
