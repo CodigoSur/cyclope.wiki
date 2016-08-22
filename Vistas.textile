@@ -264,7 +264,7 @@ Este contenido sera entonces desplegado en la zona que el usuario elija. Por eje
 
 Dado que es un bloque de contenido que toma e inserta código html cualquier tipo de contenido embebido puede ir en esta sección, incluyendo widgets de redes sociales, videos, etc. Por ejemplo si en vez de mostrar la imagen anterior quisiéramos mostrar un vídeo embebido solo tendríamos que modificar el bloque html.
 
-!images/cap-2/160.png(!images/cap-2/158.png(Bloque html modificado)! )! 
+!images/cap-2/160.png(!images/cap-2/158.png(Bloque html modificado)!  
 
 y de igual manera se interpretaria el contenido por parte del navegador.
 
