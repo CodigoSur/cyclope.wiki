@@ -9,6 +9,10 @@ Por defecto, el tema Cyclope-Bootstrap trae los siguientes Esquemas creados.
 * Newsletter
 * Vacío
 
+Puedes ver el documento [[Regiones]] para ver en detalle cómo funcionan las regiones del sitio. Así mismo puedes ver los diferentes tipos de [[Vistas]] existentes en CyclopeCMS.
+
+h2. Crear o modificar Esquemas
+
 Para configurar un esquema tenemos que ubicarnos en estructura del sitio y clic en esquemas.
 Img-Cap-7.1.1
 
