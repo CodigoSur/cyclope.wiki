@@ -18,3 +18,4 @@ Primero que todo seleccionaremos el *Tipo de Contenido* que queremos insertar.
 Luego tenemos dos opciones: *Subir* un archivo nuevo desde nuestra máquina, o *Buscar en la biblioteca* archivos ya subidos al sitio.
 
 h2. Subir archivos
+!images/cap-4/4.1.6/subir-archivo-widget.png(Selecciona el archivo para subir como en cualquier navegador)!
