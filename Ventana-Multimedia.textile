@@ -1,4 +1,4 @@
-La *Ventana Multimedia* permite subir o seleccionar archivos de tu _Biblioteca Multimedia_ (como imágenes, pistas de audio, etc.) para insertarlo dentro de tus contenidos.
+La *Ventana Multimedia* permite subir o seleccionar archivos de tu _Biblioteca Multimedia_ (como imágenes, pistas de audio, etc.) para insertarlos dentro de tus contenidos.
 
 Se accede desde el *ícono de Imágen* de cualquier campo de _Texto enriquecido_, en los que puedas resaltar texto, hacer vínculos, títulos, etc.
 
@@ -25,5 +25,5 @@ Seleccionamos una imágen explorando los archivos de nuestra PC con el navegador
 
 * *Archivo*: Selecciona el archivo a Subir. Este campo es el único *obligatorio*.
 * *Nombre*: Nombre del archivo en el sistema. Podemos dejarlo en blanco, entonces se usará el mismo nombre del archivo, en _minúsculas_ y separado por _plecas_.
-* *Descripción*: Descripción del archivo. Este campo tambiénes es opcional. Pero es recomendado usarlo, pues es lo que se mostrará en caso que no se pueda cargar el contenido multimedia.
+* *Descripción*: Descripción del archivo. Este campo también es opcional. Pero es recomendado usarlo, pues es lo que se mostrará en caso que no se pueda cargar el contenido multimedia.
 Por ej. contexto de una imágen o información de un sonido. 
