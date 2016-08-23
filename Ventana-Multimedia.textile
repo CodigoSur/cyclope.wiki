@@ -34,12 +34,12 @@ Enviamos el archivo con el *botón rojo*.
 
 El formato en el que se encuentra el enlace insertado está usando la sintaxis Textile, la misma que usa el editor de textos por defecto. En este caso muestra una imágen (con el signo *!*) junto con un texto alternativo.
 
+Aquí está el resultado de nuestra inserción:
+!images/cap-4/4.1.6/insert-result.png(Artículo con imágen insertada)!
+
 Los códigos con que marcará el link dependen del tipo de contenido, y así como una imágen se inserta dentro del texto, también se pueden añadir audios y videos, los cuales se desplegarán con reproductores ad-hoc, usando las virtudes de *HTML5*.
 
 Si bien recomendamos aprender a usar el lenguaje Textile para escribir - presentamos esta ventana Multimedia que se enlaza con la creación de contenido como una forma de simplificar su uso.
-
-Aquí está el resultado de nuestra inserción:
-IMAGEN
 
 h2. Seleccionar de la Biblioteca Multimedia
 
