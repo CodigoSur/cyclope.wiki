@@ -47,9 +47,14 @@ La otra opción es navegar la Biblioteca y seleccionar un archivo subido previam
 
 Entonces volvemos a posicionarnos en donde queremos insertar el audio dentro del texto. Por mayor claridad, es recomendable que sea en una nueva línea.
 
-Apretamos el _ícono de Imágen_ y se abre la _ventana Multimedia_.  Hacemos click en la pestaña que dice *Buscar en la biblioteca*.
+Apretamos el _ícono de Imágen_ y se abre la _ventana Multimedia_.  
+Hacemos click en la pestaña que dice *Buscar en la biblioteca*.
 
-Ésta vez seleccionaremos arriba el *Tipo de Contenido* Audio. Vemos que la ventana Multimedia se actualiza y lista ahora nuestras pistas de sonido. Sólo tenemos que navegar hasta encontrar la que buscamos, y la elegimos con *Seleccionar*.
+Ésta vez seleccionaremos arriba el *Tipo de Contenido* Audio. 
+
+!images/cap-4/4.1.6/buscar-audios.png(Ir a Buscar en la biblioteca y seleccionar Tipo de Contenido Audio)!
+
+Vemos que la ventana Multimedia se actualiza y lista ahora nuestras pistas de sonido. Sólo tenemos que navegar hasta encontrar la que buscamos, y la elegimos con *Seleccionar*.
 
 Entonces en nuestro contenido obtendremos una etiqueta como ésta:
 
@@ -59,9 +64,15 @@ h3. HTML5
 ==<audio controls><source src='/media/sound_tracks/2016/08/09- Latino.mp3'></audio>==
 </code></pre>
 
-Ésta es una etiqueta de audio HTML5. Está rodeada por dos signos *igual* (*==*) porque es la sintaxis de *no*-Textile.
+Ésta es una etiqueta de audio HTML5. 
+
+Está rodeada por dos signos *igual* (*==*) porque es la sintaxis de *no*-Textile.
 Es decir, es la forma que tiene _Textile_ para indicar que lo que hay dentro no está en su mismo lenguaje.
+
 Está en *HTML* simple, el lenguaje de marcado de hipertexto, en que está hecho cualquier página web.
+
 En este caso es *HTML5*, la última versión de este lenguaje web. Como una de sus grandes novedades, incluye etiquetas como *<audio>* o *<video>* que permiten reproducir contenido multimedia en el mismo navegador, sin necesidad de cargar largas y dudosas librerías externas como era necesesario antes.
 
 Así es como se ve esta etiqueta de Audio una vez que la visualizamos en la página: 
+!images/cap-4/4.1.6/etiqueta-audio.png(Reproductor de Audio de HTML5)!
+
