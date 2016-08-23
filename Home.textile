@@ -45,7 +45,7 @@ h2. Capítulo 4: Contenidos
 ** 4.1.3 [[BloqueHTML]]
 ** 4.1.4 [[Diferencias entre artículos y páginas estáticas]]
 ** 4.1.5 [[El lenguaje de marcado Textile]]
-** 4.1.6 [[Widget Multimedia]]
+** 4.1.6 [[Ventana Multimedia]]
 
 * 4.2 Biblioteca Multimedia
 ** 4.2.1 [[Biblioteca Multimedia]]

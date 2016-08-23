@@ -1,4 +1,4 @@
-La *Ventana Multimedia* permite subir o seleccionar archivos de tu _Biblioteca Multimedia_ (como imágenes, pistas de audio, etc.) para insertarlo dentro de tus contenidos.
+La *Ventana Multimedia* permite subir o seleccionar archivos de tu _Biblioteca Multimedia_ (como imágenes, pistas de audio, etc.) para insertarlos dentro de tus contenidos.
 
 Se accede desde el *ícono de Imágen* de cualquier campo de _Texto enriquecido_, en los que puedas resaltar texto, hacer vínculos, títulos, etc.
 
@@ -18,4 +18,30 @@ Primero que todo seleccionaremos el *Tipo de Contenido* que queremos insertar.
 Luego tenemos dos opciones: *Subir* un archivo nuevo desde nuestra máquina, o *Buscar en la biblioteca* archivos ya subidos al sitio.
 
 h2. Subir archivos
-!images/cap-4/4.1.6/subir-archivo-widget.png(Selecciona el archivo para subir como en cualquier navegador)!
+
+Esta es la primera opción que se nos presenta. 
+Seleccionamos una imágen explorando los archivos de nuestra PC con el navegador.
+!images/cap-4/4.1.6/subir-archivo-widget.png(Selecciona el archivo para subir)!
+
+* *Archivo*: Selecciona el archivo a Subir. Este campo es el único *obligatorio*.
+* *Nombre*: Nombre del archivo en el sistema. Podemos dejarlo en blanco, entonces se usará el mismo nombre del archivo, en _minúsculas_ y separado por _plecas_.
+* *Descripción*: Descripción del archivo. Este campo también es opcional. Pero es recomendado usarlo, pues es lo que se mostrará en caso que no se pueda cargar el contenido multimedia. Por ej. contexto de una imágen o información de un sonido.
+
+Enviamos el archivo con el *botón rojo*.
+
+Éste *sube* el fichero a nuestro servidor y luego *inserta* un enlace a éste en nuestro texto:
+!images/cap-4/4.1.6/inserted-textile.png(Close-up del enlace insertado en el texto)!
+
+El formato en el que se encuentra el enlace insertado está usando la sintaxis Textile, la misma que usa el editor de textos por defecto. En este caso muestra una imágen (con el signo *!*) junto con un texto alternativo.
+
+Los códigos con que marcará el link dependen del tipo de contenido, y así como una imágen se inserta dentro del texto, también se pueden añadir audios y videos, los cuales se desplegarán con reproductores ad-hoc, usando las virtudes de *HTML5*.
+
+Si bien recomendamos aprender a usar el lenguaje Textile para escribir - presentamos esta ventana Multimedia que se enlaza con la creación de contenido como una forma de simplificar su uso.
+
+Aquí está el resultado de nuestra inserción:
+IMAGEN
+
+h2. Seleccionar de la Biblioteca Multimedia
+
+La otra opción es navegar la Biblioteca y seleccionar un archivo subido previamente para insertarlo en nuestro contenido. Para divertirnos, esta vez seleccionaremos un Audio.
+
