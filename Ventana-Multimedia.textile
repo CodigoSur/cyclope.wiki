@@ -1,0 +1,20 @@
+La *Ventana Multimedia* permite subir o seleccionar archivos de tu _Biblioteca Multimedia_ (como imágenes, pistas de audio, etc.) para insertarlo dentro de tus contenidos.
+
+Se accede desde el *ícono de Imágen* de cualquier campo de _Texto enriquecido_, en los que puedas resaltar texto, hacer vínculos, títulos, etc.
+
+Por ejemplo, desde el Texto de tu *Artículo*:
+!images/cap-4/4.1.6/Icono-de-imagen-art.png(Hacer clic en el ícono de imágen)!
+
+Haciendo clic en el ícono de Imágen se abre la *ventana Multimedia*:
+!images/cap-4/4.1.6/media-widget-embed.png(Primera vista de la ventana Multimedia)!
+
+Primero que todo seleccionaremos el *Tipo de Contenido* que queremos insertar.
+* Imágen
+* Audio
+* Video
+* PDF
+* Flash
+
+Luego tenemos dos opciones: *Subir* un archivo nuevo desde nuestra máquina, o *Buscar en la biblioteca* archivos ya subidos al sitio.
+
+h2. Subir archivos
