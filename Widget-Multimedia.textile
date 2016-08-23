@@ -1,6 +1,0 @@
-El *Widget Multimedia* permite seleccionar archivos de tu _Biblioteca Multimedia_ (como imágenes, pistas de audio, etc.) para insertarlo dentro de tus contenidos.
-
-Se accede desde el *ícono de Imágen* de cualquier campo de _Texto enriquecido_, en los que puedas resaltar texto, hacer vínculos, títulos, etc.
-
-Por ejemplo, desde el Texto de tu *Artículo*:
-!images/cap-4/4.1.6/Icono-de-imagen-art.png(Hacer clic en el ícono de imágen)!
