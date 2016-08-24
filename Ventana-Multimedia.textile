@@ -76,3 +76,6 @@ En este caso es *HTML5*, la última versión de este lenguaje web. Como una de s
 Así es como se ve esta etiqueta de Audio una vez que la visualizamos en la página: 
 !images/cap-4/4.1.6/etiqueta-audio.png(Reproductor de Audio de HTML5)!
 
+h2. Validación
+
+Obviamente que si tenemos Audio seleccionado, no podemos subir un video. En ese caso, la ventana te mostrará un error como éste:
