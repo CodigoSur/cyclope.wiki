@@ -1,15 +1,11 @@
 *Titulo global:*
-Es el título global de las páginas html. Es muy importante para los buscadores. Aquí debe poner el nombre de su organización, o si es muy largo, su sigla. 
+Es el título global de las páginas html. Es muy importante para los buscadores. Aquí debes poner el nombre de tu organización, o si es muy largo, su sigla. 
 
 *Mostrar título del encabezado:*
-Muestra el título y la url del sitio en el cablezal. La imágen del cabezal enlaza al inicio.
+Muestra el título y la url del sitio en el cabezal. La imágen del cabezal enlaza al inicio.
 
 *Imágen del encabezado:*
-Es la imagen para el cabezal del sitio. elige una imagen para el cabezal de 960px por 170px
-Titulo global: Es el título global de las páginas html. Es muy importante para los buscadores. Aquí debe poner el nombre de su organización, o si es muy largo, su sigla. 
-
-*Mostrar título del encabezado:*
-Muestra el título y la url del sitio en el cablezal. La imágen del cabezal enlaza al inicio.
+Es la imagen para el cabezal del sitio. Elige una imagen para el cabezal de 1200px de ancho por el alto que quieras, siempre y cuando no supere los 350px. 
 
 *Favicon:*
 Es el ícono de la página, aparecerá en los navegadores. Seleccionar una imágen para el ícono favicon. Formato .ico o .png de 16px.
