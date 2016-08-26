@@ -90,8 +90,6 @@ Debe hacer click en alguno de los tres para guardar el contenido cargado en el f
 
 h3. Video-tutorial
 
-Recomendamos como siempre verlo en “Pantalla Completa” y en 720 de resolución.
-URL para ver el video-tutorial: http://www.youtube.com/watch?v=pp9GV09_ISA
+Si bien el video tutorial usa antiguas versiones de CyclopeCMS, podría ser de ayuda, ya que la base del funcionamiento es la misma, nada más cambia el diseño visual del frontend. 
 
-
-notextile. <iframe width="560" height="315" src="https://www.youtube.com/embed/pp9GV09_ISA" frameborder="0" allowfullscreen></iframe>
+Link al video: "http://www.youtube.com/watch?v=pp9GV09_ISA":http://www.youtube.com/watch?v=pp9GV09_ISA
