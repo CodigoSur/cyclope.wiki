@@ -91,12 +91,13 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 ** Fecha
 !images/cap-5/form-19.png(forms)!
 ** Fecha/hora
-!images/cap-5/form-20.png(forms)!
+
 ** Date of birth
 !images/cap-5/form-21.png(forms)!
-** Oculto: hidden field
+** Oculto
 ** Código de seguridad (CAPTCHA)
-!images/cap-5/form-22.png(forms)!
+!images/cap-5/form-20.png(forms)!
+
 !images/cap-5/form-23.png(forms)!
 
 *Requerido:* Si está seleccionado especifíca que el campo es obligatorio. 
