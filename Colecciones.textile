@@ -13,10 +13,12 @@ Estas colecciones nos permitirán crear diferentes categorías que no serán cat
 h2. Cómo Crear/Editar Colecciones
 
 Nos ubicamos en estructura del sitio,  luego click en Colecciones, click en agregar.
-img-Cap-2.2.1.1
+
+!images/cap-2/colecciones-1.png(colecciones)!
 
 Ahora en el formulario que nos despliega tenemos los siguientes campos:
-img-Cap-2.2.1.2
+
+!images/cap-2/colecciones-2.png(colecciones)!
 
 *Nombre:* Es el nombre con que identificas tu colección.
 
@@ -35,24 +37,27 @@ img-Cap-2.2.1.2
 Para ejemplo seleccionaremos: contenido completo de una CATEGORIA.
 
 *View options:* al seleccionar la vista por defecto se despliega las diferentes views.
-img-Cap-2.2.1.3
+
+!images/cap-2/colecciones-3.png(colecciones)!
 
 Aquí tendremos que escoger si mostramos el titulo de la categoría,  los items por página etc.
 
 *Permisos de colección:* Podemos especificar si le deseamos dar a otro usuario(a) que administre el sitio puede editar o eliminar contenido en esta colección. Solo necesitas activar la casilla con el permiso que desees.
 
-Img-Cap-2.2.1.4
+!images/cap-2/colecciones-4.png(colecciones)!
 
 Finalmente, para guardar  Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
+
 ** Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
 ** Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
 ** Guardar Guarda el contenido y vuelve a la sección colecciones para modificar.
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
-Img-Cap-4.2.2.12
+
+!images/cap-2/guardar.png(guardar)!
 
 h2. Video-tutorial
 
 Recomendamos como siempre verlo en “Pantalla Completa” y en 720 de resolución.
-URL para ver el video-tutorial: http://www.youtube.com/watch?v=_OcmHGjaXhY
+URL para ver el video-tutorial "http://www.youtube.com/watch?v=_OcmHGjaXhY":http://www.youtube.com/watch?v=_OcmHGjaXhY
 
