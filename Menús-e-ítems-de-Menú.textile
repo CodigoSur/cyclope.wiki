@@ -60,14 +60,13 @@ Aquí podemos ingresar detalles a nuestro menú entre los cuales tenemos:
 
 !images/cap-2/menu-item-2.png(menues)!
 
-URL Personalizada: Permite detallar mostrar tu menú a un vinculo interno que ya exista en nuestra web, por ejemplo /contact el cual puede desplegar nuestro formulario de contactos.
-Si deseas este campo puede quedar en blanco.
+*URL Personalizada:* Este campo opcional permite linkear tu menú a una url externa por ejemplo activismoenred.net y tu ítem de menú llevará a esa dirección. También puedes linkear una slug que ya exista en tu web, por ejemplo /contact el cual puede desplegar nuestro formulario de contacto. Debes usar este campo sólo si quieres activar este funcionamiento. 
 
-Tipo: Es el contenido que mostrará nuestro menú.
+*Tipo:* Es el contenido que mostrará nuestro menú. Podemos seleccionar el detalle de un contenido como por ejemplo Artículo o Video, o una Colección o Categoría. Podemos mostrar cualquier contenido existente en nuestro sitio web.
 
-Vista: Aquí eliges la vista del contenido que mostraremos en nuestro sitio web, el cual dependerá del tipo . Más detalles en la documentación de vistas.
+*Vista:* Aquí eligimos la vista del tipo de contenido que mostraremos en nuestro sitio web. Cada tipo de contenido tiene al menos una vista. Puedes ver el documento [[Vistas]] para más información.
 
-Contenido: Seleccionamos dando clic en la lupa el contenido a mostrar en nuestro menú.
+*Contenido:* Es el contenido particular que queremos mostrar en esa vista. Si quisiéramos poner la Categoría Noticias, aquí deberíamos seleccionarla haciendo clic en la lupa y buscando el contenido requerido. 
 
 Esquemas: Es la forma como CYCLOPECMS muestra los menús en tu sitio web. Aquí dependerá si tu tienes permisos de modificar los esquemas de tu sitio.
 
