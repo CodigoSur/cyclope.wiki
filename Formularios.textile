@@ -81,13 +81,13 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 ** Casillas de verificación
 !images/cap-5/form-14.png(forms)!
 ** Desplegable
-!images/cap-5/form-15.png(forms)!
+
 ** Selección múltiple
-!images/cap-5/form-16.png(forms)!
+!images/cap-5/form-15.png(forms)!
 ** Botón de selección única
-!images/cap-5/form-17.png(forms)!
+!images/cap-5/form-16.png(forms)!
 ** Carga de archivo
-!images/cap-5/form-18.png(forms)!
+!images/cap-5/form-21.png(forms)!
 ** Fecha
 !images/cap-5/form-19.png(forms)!
 ** Fecha/hora
