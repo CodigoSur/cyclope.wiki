@@ -1,7 +1,8 @@
 h1. Manual de Uso CyclopeCMS
 
 El Manual de Uso CyclopeCMS está basado en los diferentes paneles presentes en el Dashboard de CyclopeCMS. 
-Puedes ver la "tabla de contenidos":#tabla-de-contenidos para localizar rápidamente una explicación.
+
+Puedes ver la tabla de contenidos para localizar rápidamente una explicación. Tammbién puedes "ver una imagen":#tabla-de-contenidos  para orientarte.
 
 h1. Tabla de contenidos
 
