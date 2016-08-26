@@ -110,6 +110,6 @@ Opciones  (Comma separated options where applicable. If an option itself contain
 
 *Texto de ayuda:* Este texto aparecerá debajo del campo, para ayudar a quién completa el formulario. 
 
-*Orden:* Si deseas cambiar el órden de los elementos del formularios, puedes cambiar los números de órden según tu preferencia.
+*Orden:* Si deseas cambiar el órden de los elementos del formularios, puedes cambiar los números de órden según tu preferencia. También puedes ordenar los elementos seleccionando y arrastrando las filas hacia arriba y hacia abajo.
 
 *¿Eliminar?:* Si está seleccionado al guardar eliminará el campo. 
