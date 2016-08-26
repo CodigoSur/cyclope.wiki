@@ -10,13 +10,15 @@ Se debe determinar para cada ítem de menú qué contenido se desplegará y por 
 h2. Crear un Menú
 
 Nos ubicamos en estructura del sitio y luego clic en Menus
-img-Cap-2.2.2.1
+
+!images/cap-2/menu-1.png(menues)!
 
 Luego clic en agregar siempre debajo de menus
-img-Cap-2.2.2.2
 
 Ahora ingresamos en nombre de nuestro menú, tambien tenemos la opción de seleccionar menu principal y clic en el botón guardar
-img-Cap-2.2.2.3
+
+!images/cap-2/menu-1.png(menues)!
+
 
 
 h2. Crear un ítem de Menú
