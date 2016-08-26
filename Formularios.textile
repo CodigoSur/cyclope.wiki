@@ -115,3 +115,15 @@ Opciones  (Comma separated options where applicable. If an option itself contain
 *Orden:* Si deseas cambiar el órden de los elementos del formularios, puedes cambiar los números de órden según tu preferencia. También puedes ordenar los elementos seleccionando y arrastrando las filas hacia arriba y hacia abajo.
 
 *¿Eliminar?:* Si está seleccionado al guardar, eliminará el campo. 
+
+Finalmente, podemos hacer clic en guardar.
+
+h2. Resultado
+
+Luego de haber editado nuestro formulario, arriba a la derecha puedes utilizar las opciones _Ver Entradas_ para que te liste todas las entradas que se han realizado en el formulario, _Historial_ para ver todo el historial de los cambios, y _Ver en el sitio_ para que visualices el formulario en el sitio. 
+
+!images/cap-5/form-27.png(forms)!
+
+Si deseas publicar tu formulario en tu página web debes tomar la URL de _Ver en el sitio_ y crear un _"Ítem de Menú":/algo_ o simplemente linkearlo en algún lugar de tu sitio. El resultado final será algo así:
+
+!images/cap-5/form-26.png(forms)!
