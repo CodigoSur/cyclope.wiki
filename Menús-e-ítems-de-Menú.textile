@@ -4,7 +4,7 @@ Con ellos podemos definir, por ejemplo, un menú principal (vertical en la colum
 
 !images/cap-2/menu-0.1.png(menues)!
 
-h2. Crear un Menú
+h2. Menús
 
 En un sitio podemos tener  diversos menús en las diferentes [[Regiones]] de nuestro sitio. Cada menú, tendrá a su vez sus propios ítems de menú. Ambas opciones van de la mano. En _Menús_, sólo debes especificar el nombre. Luego en _Ítems de menú_, le agregarás sus ítems y sub ítems.
 
@@ -24,7 +24,7 @@ Si queremos editar los Menús ya existentes, hacemos clic en _Editar_ y luego cl
 
 !images/cap-2/menu-3.png(menues)!
 
-h2. Crear un ítem de Menú
+h2. Ítems de Menú
 
 Los _Ítems de menú_ están asociados a alguno de los Menús existentes. Pueden organizarse jerárquicamente en forma de árbol o horizontalmente en forma de desplegable. El ítem de menú determina qué contenido se mostrará cuando alguien haga clic sobre él. 
 
@@ -40,6 +40,8 @@ Ahora se nos desplegará el siguiente formulario:
 
 !images/cap-2/menu-item-1.png(menues)!
 
+h3. Añadir un nuevo ítem de menú
+
 *Menú:* Aquí seleccionamos el Menú al cual sera vinculado nuestro nuevo item.
 
 *Padre:* Seleccionamos si será un sub ítem de un menú existente. Dejar vacío para no crearlo como súb ítem. 
@@ -52,7 +54,8 @@ Ahora se nos desplegará el siguiente formulario:
 
 *Active:* Define si tu ítem menú se visualiza en el sitio web o no.
 
-Detalles del contenido. 
+h3. Detalles del contenido
+
 Aquí podemos ingresar detalles a nuestro menú entre los cuales tenemos:
 
 img-Cap-2.2.2.6.png
