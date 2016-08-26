@@ -64,7 +64,7 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 
 *Etiqueta:* Nombre del campo que estás creando, por ejemplo _Nombre_ o _País_.
 
-*Tipo:* es el _tipo de elemento_ de formulario que deseas ingresar en ese campo. Puedes ver aquí el detalle de cada campo.
+*Tipo:* es el _tipo de elemento_ de formulario que deseas ingresar en ese campo. "Puedes ver aquí el detalle de cada campo":#Tipos-de-elementos.
 
 !images/cap-5/form-28.png(forms)!
 
