@@ -16,8 +16,6 @@ Ahora ingresamos en nombre de nuestro menú, tambien tenemos la opción de selec
 
 !images/cap-2/menu-2.png(menues)!
 
-
-
 h2. Crear un ítem de Menú
 
 Los ítems de menú son los componentes internos de los menúes; pueden organizarse jerárquicamente en forma de árbol. El ítem de menú determina qué contenido se mostrará cuando alguien lo seleccione.
