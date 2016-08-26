@@ -69,28 +69,29 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 !images/cap-5/form-10.png(forms)!
 ** Número
 !images/cap-5/form-11.png(forms)!
-** URL!images/cap-5/form-12.png(forms)!
-!images/cap-5/form-13.png(forms)!
+** URL
+!images/cap-5/form-12.png(forms)!
 ** Casilla de verificación
-!images/cap-5/form-14.png(forms)!
+!images/cap-5/form-13.png(forms)!
 ** Casillas de verificación
-!images/cap-5/form-15.png(forms)!
+!images/cap-5/form-14.png(forms)!
 ** Desplegable: selected
-!images/cap-5/form-16.png(forms)!
+!images/cap-5/form-15.png(forms)!
 ** Selección múltiple:checkbox
-!images/cap-5/form-17.png(forms)!
+!images/cap-5/form-16.png(forms)!
 ** Botón de selección única: radiobutton
-!images/cap-5/form-18.png(forms)!
+!images/cap-5/form-17.png(forms)!
 ** Carga de archivo: upload file
-!images/cap-5/form-19.png(forms)!
+!images/cap-5/form-18.png(forms)!
 ** Fecha
-!images/cap-5/form-20.png(forms)!
+!images/cap-5/form-19.png(forms)!
 ** Fecha/hora
-!images/cap-5/form-21.png(forms)!
+!images/cap-5/form-20.png(forms)!
 ** Date of birth
-!images/cap-5/form-22.png(forms)!
+!images/cap-5/form-21.png(forms)!
 ** Oculto: hidden field
 ** Código de seguridad: CAPTCHA
+!images/cap-5/form-22.png(forms)!
 !images/cap-5/form-23.png(forms)!
 
 *Requerido:* Si está seleccionado especifíca que el campo es obligatorio. 
