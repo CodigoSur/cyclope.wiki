@@ -58,7 +58,7 @@ h3. Detalles del contenido
 
 Aquí podemos ingresar detalles a nuestro menú entre los cuales tenemos:
 
-img-Cap-2.2.2.6.png
+!images/cap-2/menu-item-2.png(menues)!
 
 URL Personalizada: Permite detallar mostrar tu menú a un vinculo interno que ya exista en nuestra web, por ejemplo /contact el cual puede desplegar nuestro formulario de contactos.
 Si deseas este campo puede quedar en blanco.
