@@ -1,37 +1,53 @@
-Ver entradas / Ver en el sitio
+El complemento Formularios permite crear formularios web dinámicos que puedes publicar en tu sitio web, por ejemplo para realizar la inscripción a eventos o talleres, crear formularios de afiliación, o cualquier otro tipo de formularios requerido. 
 
-Texto descriptivo de los formularios. Un párrafo. 
+Además, permite  generar un CSV para descargar con todas las entradas en el formularios así como visualizarlos por medio del administrador. 
 
-Título:
-Estado:
-Draft
-Published
-Ingreso requerido: Si es seleccionado, solo usuarios registrados pueden ver este formulario
+Para crear un formulario nuevo desde el Dashboard de CyclopeCMS debes ir a Complementos > Formularios.
 
-Pulbicado a partir de:
-Fecha
-Hora
-Expira el:
-Fecha
-Hora
+form-1.png
 
-Introducción: Es la descripción del formulario. 
-Botón del texto: es el texto que tendrá el botón para enviar el formulario. 
+Luego haz clic en Agregar formulario.
 
-Respuesta: es la página de respuesta una vez enviado el formulario. 
+form-1.png
 
+Ahora tendrás que configurar lo necesario para crear tu nuevo formulario.
+Veamos cada campo:
 
-E-mail:
+form-3.png
 
-Enviar correo electrónico: Si es seleccionado, la persona que completa el formulario recibirá un correo electrónico de confirmación. 
+*Título:* El el título con el que identificarás el formulario en tu administrador y también es el nombre público del formulario. 
 
-Dirección de remitente: La dirección de correo del remitente.
+Estado: Aquí decidimos si lo publicamos inmediatamente, o queremos que aún no sea accesible al público. También si el formulario sólo está disponible para personas usuarias. Las opciones son:
 
-Enviar copias a: Si deaseas que las notificaciones de formulario completado lleguen a más correos.
+* Draft: Indica que es un borrador y no será publicado en el sitio. 
+* Published: Indica que el formulario está publicado y es accesible en el sitio.
+* Ingreso requerido: Si es seleccionado, solo usuarixs registradxs pueden ver este formulario
 
-Asunto: El asunto que tendrá el correo electrónico
+*Publicado a partir de:* Con la opción "published" (publicado) seleccionada, no será mostrado hasta esta fecha
+*Expira el:* Con la opción "published" (publicado) seleccionado, no será mostrado después de esta fecha
 
-Mensaje: El mensaje de correo que recibirá la persona que completó el formulario.
+form-4.png
+
+*Introducción:* Es la descripción del formulario que aparecerá después del título y antes del formulario. 
+
+form-5.png
+
+*Botón del texto:* es el texto que mostrará el botón para enviar el formulario. 
+*Respuesta:* es la página de respuesta una vez enviado el formulario. 
+
+form-6.png
+
+Desde el apartado E-mail podemos configurar si envía notificaciones o copias por correo a las personas usuarias y también administradoras. 
+
+*Enviar correo electrónico:* Si es seleccionado, la persona que completa el formulario recibirá un correo electrónico de confirmación. 
+
+*Dirección de remitente:* La dirección de correo del remitente.
+
+*Enviar copias a:* Si deseas que las notificaciones de formularios completados lleguen a tu correo.
+
+*Asunto:* El asunto que tendrá el correo electrónico que se enviará a personas usuarias y administradoras. 
+
+*Mensaje:* El mensaje de correo que recibirá la persona que completó el formulario.
 
 Campos:
 
