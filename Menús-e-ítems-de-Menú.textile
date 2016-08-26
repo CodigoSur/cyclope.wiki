@@ -4,8 +4,6 @@ Con ellos podemos definir, por ejemplo, un menú principal (vertical en la colum
 
 !images/cap-2/menu-0.1.png(menues)!
 
-!images/cap-2/menu-0.2.png(menues)!
-
 h2. Crear un Menú
 
 Nos ubicamos en estructura del sitio y luego clic en Menus
