@@ -38,6 +38,8 @@ h2. Configuraciones iniciales
 
 !images/cap-5/form-5.png(forms)!
 
+h2. Configuración de correo
+
 Desde el apartado E-mail podemos configurar si envía notificaciones o copias por correo a las personas usuarias y también administradoras. 
 
 !images/cap-5/form-6.png(forms)!
