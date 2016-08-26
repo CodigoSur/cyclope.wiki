@@ -70,6 +70,8 @@ Aquí podemos ingresar detalles a nuestro menú entre los cuales tenemos:
 
 h3. Esquema
 
+!images/cap-2/menu-item-4.png(menues)!
+
 *Esquema:* Define si el ítem de menú tiene un esquema en particular. Si está vacío usará los configurados en [[Diseño]]. 
 
 *Esquema persistente:* Si el esquema es marcado como persistente se seguirá usando hasta que el visitante seleccione otro item de menú que especifique un esquema diferente.
