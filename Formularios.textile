@@ -68,7 +68,7 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 
 !images/cap-5/form-28.png(forms)!
 
-*Requerido:* Si está seleccionado especifíca que el campo es obligatorio. 
+*Requerido:* Si está seleccionado especifíca que el campo es obligatorio. Marcará con un * los campos obligatorios.
 
 *Visible:* Si está seleccionado especifica que el campo es visible.
 Opciones  (Comma separated options where applicable. If an option itself contains commas, surround the option starting with the `character and ending with the ` character.) 
