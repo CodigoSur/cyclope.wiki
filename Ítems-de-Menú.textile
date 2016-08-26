@@ -60,6 +60,10 @@ En la parte inferior de la pantalla encontrará tres botones:
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 
+bq. Para que CyclopeCMS funcione correctamente es necesario definir un ítem de menú como “Página de inicio”, que permitirá que al ingresar en un dominio (www.midominio.org) CyclopeCMS sepa qué contenido debe mostrar.
+
+Se debe configurar un ítem de menú como “Página de Inicio” porque de lo contrario la página inicial dará error.
+
 h2. Video-tutorial
 
 Si bien el video tutorial usa antiguas versiones de CyclopeCMS, podría ser de ayuda, ya que la base del funcionamiento es la misma, nada más cambia el diseño visual del frontend. 
