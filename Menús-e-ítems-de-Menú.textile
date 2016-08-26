@@ -1,15 +1,13 @@
-Menús
-
 Los menús e ítems de menú nos permiten crear la navegación de todo nuestro sitio web.
 
-Con ellos podemos definir, por ejemplo, un menú principal (vertical en la columna izquierda) con sus ítems. Los menús son un tipo de objeto con vistas asociadas y, por lo tanto, podremos decidir mediante el uso de esquemas su ubicación en las diferentes regiones de nuestro sitio web. Podemos crear tantos menús como necesitemos.
+Con ellos podemos definir, por ejemplo, un menú principal (vertical en la columna izquierda) con sus ítems. Los menús son un tipo de objeto con [[Vistas]] asociadas y, por lo tanto, podremos decidir mediante el uso de [[Esquemas]] su ubicación en las diferentes [[Regiones]] de nuestro sitio web. Podemos crear tantos menúes como necesitemos.
 
-Los ítems de menú son los componentes internos de los menús; pueden organizarse jerárquicamente en forma de árbol. El ítem de menú determina qué contenido se mostrará cuando el usuario lo seleccione.
+Los ítems de menú son los componentes internos de los menúes; pueden organizarse jerárquicamente en forma de árbol. El ítem de menú determina qué contenido se mostrará cuando alguien lo seleccione.
 
-Aquí, al igual que en las regiones de esquemas, se debe determinar para cada ítem de menú qué contenido se desplegará y por lo tanto es necesario especificar qué vista de dicho contenido habrá de usarse.
+Se debe determinar para cada ítem de menú qué contenido se desplegará y por lo tanto es necesario especificar qué _vista_ de dicho contenido quieres usar.
 
 
-Crear un Menú
+h2. Crear un Menú
 
 Nos ubicamos en estructura del sitio y luego clic en Menus
 img-Cap-2.2.2.1
@@ -21,7 +19,7 @@ Ahora ingresamos en nombre de nuestro menú, tambien tenemos la opción de selec
 img-Cap-2.2.2.3
 
 
-Crear un ítem de Menú
+h2. Crear un ítem de Menú
 
 Para crear un item de menú nos ubicamos siempre en estructura de sitio, vamos a menus y luego clic en item de menú.
 img-Cap-2.2.2.4
