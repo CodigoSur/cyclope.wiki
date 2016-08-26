@@ -1,0 +1,69 @@
+h2. Ítems de Menú
+
+Los _Ítems de menú_ están asociados a alguno de los Menús existentes. Pueden organizarse jerárquicamente en forma de árbol o horizontalmente en forma de desplegable. El ítem de menú determina qué contenido se mostrará cuando alguien haga clic sobre él. 
+
+!images/cap-2/menu-0.2.png(menues)!
+
+Se debe determinar para cada ítem de menú qué contenido se desplegará y por lo tanto es necesario especificar qué _vista_ de dicho contenido quieres usar.
+
+Para crear un _Ítem de menú_ nos ubicamos en _Estructura de sitio > Ítem de menú_.
+
+!images/cap-2/menu-1.png(menues)!
+
+Ahora se nos desplegará el siguiente formulario:
+
+!images/cap-2/menu-item-1.png(menues)!
+
+h3. Añadir un nuevo ítem de menú
+
+*Menú:* Aquí seleccionamos el Menú al cual sera vinculado nuestro nuevo item.
+
+*Padre:* Seleccionamos si será un sub ítem de un menú existente. Dejar vacío para no crearlo como súb ítem. 
+
+*Nombre:* El nombre del nuevo ítem de menú que será visible en el sitio. 
+
+*Slug:* Es la ruta interna que tendrá tu ítem en la web. Por ejemplo si tu ítem de menú tiene de nombre Quiénes Somos, el slug se pondrá de forma automática como quienes-somos, quedando tudominio.org/quienes-somos. Si quieres puedes poner a tu gusto el slug, aunque te recomendamos dejar en blanco ese casillero y que CyclopeCMS lo complete automáticamente.
+
+*Pagina de inicio:* Define si lo que estás mostrando es el Bloque de Contenido (BlockContent) de la página de inicio, o sea tu página principal. Es obligatorio que exista un ítem de menú que tenga seleccionado Página de inicio, de lo contrario la web dará un error de configuración. Recomendamos que este ítem se llame inicio.
+
+*Active:* Define si tu ítem menú se visualiza en el sitio web o no.
+
+h3. Detalles del contenido
+
+Aquí podemos ingresar detalles a nuestro menú entre los cuales tenemos:
+
+!images/cap-2/menu-item-2.png(menues)!
+
+*URL Personalizada:* Este campo opcional permite linkear tu menú a una url externa por ejemplo activismoenred.net y tu ítem de menú llevará a esa dirección. También puedes linkear una slug que ya exista en tu web, por ejemplo /contact el cual puede desplegar nuestro formulario de contacto. Debes usar este campo sólo si quieres activar este funcionamiento. 
+
+*Tipo:* Es el contenido que mostrará nuestro menú. Podemos seleccionar el detalle de un contenido como por ejemplo Artículo o Video, o una Colección o Categoría. Podemos mostrar cualquier contenido existente en nuestro sitio web.
+
+*Vista:* Aquí eligimos la vista del tipo de contenido que mostraremos en nuestro sitio web. Cada tipo de contenido tiene al menos una vista. Puedes ver el documento [[Vistas]] para más información.
+
+*Contenido:* Es el contenido particular que queremos mostrar en esa vista. Si quisiéramos poner la Categoría Noticias, aquí deberíamos seleccionarla haciendo clic en la lupa y buscando el contenido requerido. 
+
+h3. Esquema
+
+!images/cap-2/menu-item-4.png(menues)!
+
+*Esquema:* Define si el ítem de menú tiene un esquema en particular. Si está vacío usará los configurados en [[Diseño]]. 
+
+*Esquema persistente:* Si el esquema es marcado como persistente se seguirá usando hasta que el visitante seleccione otro item de menú que especifique un esquema diferente.
+
+h3. Guardar
+
+En la parte inferior de la pantalla encontrará tres botones:
+
+!images/cap-2/guardar.png(menues)!
+
+** *Grabar y continuar editando:* Guarda el contenido sin cerrar el formulario.
+** *Grabar y añadir otro:* Guarda el contenido y abre un nuevo formulario vacío.
+** *Guardar:* Guarda el contenido y vuelve a la sección colecciones para modificar.
+
+Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
+
+h3. Video-tutorial
+
+Si bien el video tutorial usa antiguas versiones de CyclopeCMS, podría ser de ayuda, ya que la base del funcionamiento es la misma, nada más cambia el diseño visual del frontend. 
+
+Link al video: "http://www.youtube.com/watch?v=pp9GV09_ISA":http://www.youtube.com/watch?v=pp9GV09_ISA
