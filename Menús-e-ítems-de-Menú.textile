@@ -78,16 +78,17 @@ h3. Esquema
 
 h3. Guardar
 
-Finalmente, para guardar  Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
+En la parte inferior de la pantalla encontrará tres botones:
 
-** Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
-** Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
-** Guardar Guarda el contenido y vuelve a la sección colecciones para modificar.
+!images/cap-2/guardar.png(menues)!
+
+** *Grabar y continuar editando:* Guarda el contenido sin cerrar el formulario.
+** *Grabar y añadir otro:* Guarda el contenido y abre un nuevo formulario vacío.
+** *Guardar:* Guarda el contenido y vuelve a la sección colecciones para modificar.
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
-Img-Cap-4.2.2.12
 
-Video-tutorial
+h3. Video-tutorial
 
 Recomendamos como siempre verlo en “Pantalla Completa” y en 720 de resolución.
 URL para ver el video-tutorial: http://www.youtube.com/watch?v=pp9GV09_ISA
