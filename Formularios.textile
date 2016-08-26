@@ -14,6 +14,8 @@ Luego haz clic en _Agregar formulario_.
 
 Ahora tendrás varias opciones que configurar para crear tu nuevo formulario.
 
+h2. Configuraciones iniciales
+
 !images/cap-5/form-3.png(forms)!
 
 *Título:* El el título con el que identificarás el formulario en tu administrador y también es el nombre público del formulario. 
