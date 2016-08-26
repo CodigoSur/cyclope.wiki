@@ -1,5 +1,3 @@
-h2. Ítems de Menú
-
 Los _Ítems de menú_ están asociados a alguno de los Menús existentes. Pueden organizarse jerárquicamente en forma de árbol o horizontalmente en forma de desplegable. El ítem de menú determina qué contenido se mostrará cuando alguien haga clic sobre él. 
 
 !images/cap-2/menu-0.2.png(menues)!
