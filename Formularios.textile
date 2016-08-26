@@ -2,7 +2,9 @@ El complemento Formularios permite crear formularios web dinámicos que puedes p
 
 Además, permite  generar un CSV para descargar con todas las entradas en el formularios así como visualizarlos por medio del administrador. 
 
-Para crear un formulario nuevo desde el Dashboard de CyclopeCMS debes ir a _Complementos > Formularios_.
+Para crear un formulario nuevo desde el Dashboard de CyclopeCMS debes ir a:
+
+_Complementos > Formularios_.
 
 !images/cap-5/form-1.png(forms)!
 
