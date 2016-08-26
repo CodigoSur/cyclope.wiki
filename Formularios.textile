@@ -109,6 +109,7 @@ Opciones  (Comma separated options where applicable. If an option itself contain
 *Texto inicial:* este texto aparecerá escrito y cuano alguien escriba en el campo, se borrará automáticamente.
 
 *Texto de ayuda:* Este texto aparecerá debajo del campo, para ayudar a quién completa el formulario. 
+!images/cap-5/form-22.png(forms)!
 
 *Orden:* Si deseas cambiar el órden de los elementos del formularios, puedes cambiar los números de órden según tu preferencia. También puedes ordenar los elementos seleccionando y arrastrando las filas hacia arriba y hacia abajo.
 
