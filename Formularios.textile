@@ -68,38 +68,6 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 
 !images/cap-5/form-28.png(forms)!
 
-*_Texto de una sola linea_*
-!images/cap-5/form-8.png(forms)!
-** Texto de varias lineas
-!images/cap-5/form-9.png(forms)!
-** E-mail
-!images/cap-5/form-10.png(forms)!
-** Número
-!images/cap-5/form-11.png(forms)!
-** URL
-!images/cap-5/form-12.png(forms)!
-** Casilla de verificación
-!images/cap-5/form-13.png(forms)!
-** Casillas de verificación
-!images/cap-5/form-14.png(forms)!
-** Desplegable
-!images/cap-5/form-24.png(forms)!
-** Selección múltiple
-!images/cap-5/form-15.png(forms)!
-** Botón de selección única
-!images/cap-5/form-16.png(forms)!
-** Carga de archivo
-!images/cap-5/form-21.png(forms)!
-** Fecha
-!images/cap-5/form-17.png(forms)!
-** Fecha/hora
-!images/cap-5/form-18.png(forms)!
-** Date of birth
-!images/cap-5/form-19.png(forms)!
-** Oculto
-** Código de seguridad (CAPTCHA)
-!images/cap-5/form-20.png(forms)!
-
 *Requerido:* Si está seleccionado especifíca que el campo es obligatorio. 
 
 *Visible:* Si está seleccionado especifica que el campo es visible.
@@ -129,3 +97,40 @@ Luego de haber editado nuestro formulario, arriba a la derecha puedes utilizar l
 Si deseas publicar tu formulario en tu página web debes tomar la URL de _Ver en el sitio_ y crear un _"Ítem de Menú":/CodigoSur/cyclope/wiki/Menús-e-ítems-de-Menú_ o simplemente linkearlo en algún lugar de tu sitio. El resultado final será algo así:
 
 !images/cap-5/form-26.png(forms)!
+
+h2. Tipos de elementos
+
+Anteriormente mostramos que era posible insertar cualquier tipo de elemento de un formulario que sea requerido. Aquí te mostramos cada opción con su respectiva visualización.
+
+
+*_Texto de una sola linea_*
+!images/cap-5/form-8.png(forms)!
+*_Texto de varias lineas_*
+!images/cap-5/form-9.png(forms)!
+*_E-mail_*
+!images/cap-5/form-10.png(forms)!
+*_Número_*
+!images/cap-5/form-11.png(forms)!
+*_URL_*
+!images/cap-5/form-12.png(forms)!
+*_Casilla de verificación_*
+!images/cap-5/form-13.png(forms)!
+*_Casillas de verificación_*
+!images/cap-5/form-14.png(forms)!
+*_Desplegable_*
+!images/cap-5/form-24.png(forms)!
+*_Selección múltiple_*
+!images/cap-5/form-15.png(forms)!
+*_Botón de selección única_*
+!images/cap-5/form-16.png(forms)!
+*_Carga de archivo_*
+!images/cap-5/form-21.png(forms)!
+*_Fecha_*
+!images/cap-5/form-17.png(forms)!
+*_Fecha/hora_*
+!images/cap-5/form-18.png(forms)!
+*_Date of birth_*
+!images/cap-5/form-19.png(forms)!
+*_Oculto_*
+*_Código de seguridad (CAPTCHA)_*
+!images/cap-5/form-20.png(forms)!
