@@ -124,6 +124,6 @@ Luego de haber editado nuestro formulario, arriba a la derecha puedes utilizar l
 
 !images/cap-5/form-27.png(forms)!
 
-Si deseas publicar tu formulario en tu página web debes tomar la URL de _Ver en el sitio_ y crear un _"Ítem de Menú":/algo_ o simplemente linkearlo en algún lugar de tu sitio. El resultado final será algo así:
+Si deseas publicar tu formulario en tu página web debes tomar la URL de _Ver en el sitio_ y crear un _"Ítem de Menú":/CodigoSur/cyclope/wiki/Menús-e-ítems-de-Menú_ o simplemente linkearlo en algún lugar de tu sitio. El resultado final será algo así:
 
 !images/cap-5/form-26.png(forms)!
