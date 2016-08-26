@@ -4,16 +4,16 @@ Además, permite  generar un CSV para descargar con todas las entradas en el for
 
 Para crear un formulario nuevo desde el Dashboard de CyclopeCMS debes ir a Complementos > Formularios.
 
-form-1.png
+!images/cap-5/form-1.png(forms)!
 
 Luego haz clic en Agregar formulario.
 
-form-1.png
+!images/cap-5/form-2.png(forms)!
 
 Ahora tendrás que configurar lo necesario para crear tu nuevo formulario.
 Veamos cada campo:
 
-form-3.png
+!images/cap-5/form-3.png(forms)!
 
 *Título:* El el título con el que identificarás el formulario en tu administrador y también es el nombre público del formulario. 
 
@@ -26,16 +26,16 @@ Estado: Aquí decidimos si lo publicamos inmediatamente, o queremos que aún no 
 *Publicado a partir de:* Con la opción "published" (publicado) seleccionada, no será mostrado hasta esta fecha
 *Expira el:* Con la opción "published" (publicado) seleccionado, no será mostrado después de esta fecha
 
-form-4.png
+!images/cap-5/form-4.png(forms)!
 
 *Introducción:* Es la descripción del formulario que aparecerá después del título y antes del formulario. 
 
-form-5.png
+!images/cap-5/form-5.png(forms)!
 
 *Botón del texto:* es el texto que mostrará el botón para enviar el formulario. 
 *Respuesta:* es la página de respuesta una vez enviado el formulario. 
 
-form-6.png
+!images/cap-5/form-6.png(forms)!
 
 Desde el apartado E-mail podemos configurar si envía notificaciones o copias por correo a las personas usuarias y también administradoras. 
 
