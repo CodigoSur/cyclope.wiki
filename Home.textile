@@ -1,8 +1,8 @@
 h1. Manual de Uso CyclopeCMS
 
-El Manual de Uso CyclopeCMS está basado en los diferentes paneles presentes en el Dashboard de CyclopeCMS. 
+El Manual de Uso CyclopeCMS está basado en los diferentes paneles presentes en el "Dashboard de CyclopeCMS":. 
 
-Puedes ver la tabla de contenidos para localizar rápidamente una explicación. Tammbién puedes "ver una imagen":#tabla-de-contenidos  para orientarte.
+Puedes ver la tabla de contenidos para localizar rápidamente una explicación.
 
 h1. Tabla de contenidos
 
@@ -79,5 +79,7 @@ h2. Capítulo 6: Avanzado
 
 * 6.2 Registro
 ** 6.2.1 [[Sitio]]
+
+h2. Imagen de referencia
 
 !https://raw.githubusercontent.com/wiki/CodigoSur/cyclope/images/cyclopecms-dashboard-panels.png(paneles del dashboard)!
