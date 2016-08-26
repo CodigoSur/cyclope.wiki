@@ -68,14 +68,19 @@ Aquí podemos ingresar detalles a nuestro menú entre los cuales tenemos:
 
 *Contenido:* Es el contenido particular que queremos mostrar en esa vista. Si quisiéramos poner la Categoría Noticias, aquí deberíamos seleccionarla haciendo clic en la lupa y buscando el contenido requerido. 
 
-Esquemas: Es la forma como CYCLOPECMS muestra los menús en tu sitio web. Aquí dependerá si tu tienes permisos de modificar los esquemas de tu sitio.
+h3. Esquema
 
-Esquema persistente: Establezca el esquema que será utilizado cuando este ítem de menú sea seleccionado.
-Si el esquema es marcado como persistente se seguirá usando hasta que el visitante seleccione otro item de menú que especifique un esquema diferente.
+*Esquema:* Define si el ítem de menú tiene un esquema en particular. Si está vacío usará los configurados en [[Diseño]]. 
+
+*Esquema persistente:* Si el esquema es marcado como persistente se seguirá usando hasta que el visitante seleccione otro item de menú que especifique un esquema diferente.
+
+h3. Guardar
+
 Finalmente, para guardar  Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
-    Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
-    Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
-    Guardar Guarda el contenido y vuelve a la sección colecciones para modificar.
+
+** Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
+** Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
+** Guardar Guarda el contenido y vuelve a la sección colecciones para modificar.
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 Img-Cap-4.2.2.12
