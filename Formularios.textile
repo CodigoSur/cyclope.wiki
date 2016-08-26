@@ -66,11 +66,11 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 
 *Tipo:* es el _tipo de elemento_ de formulario que deseas ingresar en ese campo. Puedes ver aquí el detalle de cada campo.
 
-** Texto de una sola linea (input)
+** Texto de una sola linea
 !images/cap-5/form-8.png(forms)!
-** Texto de varias lineas (textarea)
+** Texto de varias lineas
 !images/cap-5/form-9.png(forms)!
-** E-mail  (input type email)
+** E-mail
 !images/cap-5/form-10.png(forms)!
 ** Número
 !images/cap-5/form-11.png(forms)!
@@ -80,13 +80,13 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 !images/cap-5/form-13.png(forms)!
 ** Casillas de verificación
 !images/cap-5/form-14.png(forms)!
-** Desplegable: selected
+** Desplegable
 !images/cap-5/form-15.png(forms)!
-** Selección múltiple:checkbox
+** Selección múltiple
 !images/cap-5/form-16.png(forms)!
-** Botón de selección única: radiobutton
+** Botón de selección única
 !images/cap-5/form-17.png(forms)!
-** Carga de archivo: upload file
+** Carga de archivo
 !images/cap-5/form-18.png(forms)!
 ** Fecha
 !images/cap-5/form-19.png(forms)!
@@ -95,7 +95,7 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 ** Date of birth
 !images/cap-5/form-21.png(forms)!
 ** Oculto: hidden field
-** Código de seguridad: CAPTCHA
+** Código de seguridad (CAPTCHA)
 !images/cap-5/form-22.png(forms)!
 !images/cap-5/form-23.png(forms)!
 
