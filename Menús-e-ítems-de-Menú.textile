@@ -17,7 +17,7 @@ Luego clic en agregar siempre debajo de menus
 
 Ahora ingresamos en nombre de nuestro menú, tambien tenemos la opción de seleccionar menu principal y clic en el botón guardar
 
-!images/cap-2/menu-1.png(menues)!
+!images/cap-2/menu-2.png(menues)!
 
 
 
