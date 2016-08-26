@@ -71,9 +71,13 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 *Requerido:* Si está seleccionado especifíca que el campo es obligatorio. Marcará con un * los campos obligatorios.
 
 *Visible:* Si está seleccionado especifica que el campo es visible.
-Opciones  (Comma separated options where applicable. If an option itself contains commas, surround the option starting with the `character and ending with the ` character.) 
+
+*Opciones:* Por ejemplo, si estás usando campos que tienen múltiples opciones, como Casillas de Verificación, o Desplegable o Botón de selección única, debes poner las opciones separadas por comas. Si una opción en sí contiene comas, la opción debe comenzar con el caracter ` y terminar con el caracter `.
+
+!images/cap-5/form-30.png(forms)!
 
 *Valor por omisión:* Es el valor del campo por defecto, este texto aparecerá escrito y quién complete el formulario tendrá que borrarlo manualmente si desea cambiarlo.
+
 !images/cap-5/form-25.png(forms)!
 
 *Texto inicial:* este texto aparecerá escrito y cuando alguien escriba en el campo, se borrará automáticamente.
