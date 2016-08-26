@@ -6,8 +6,6 @@ Con ellos podemos definir, por ejemplo, un menú principal (vertical en la colum
 
 Los _Ítems de menú_ están asociados a alguno de los [[Menús]] existentes. Pueden organizarse jerárquicamente en forma de árbol o horizontalmente en forma de desplegable. El ítem de menú determina qué contenido se mostrará cuando alguien haga clic sobre él. 
 
-!images/cap-2/menu-0.2.png(menues)!
-
 h2. Añadir un nuevo ítem de menú
 
 Para crear un _Ítem de menú_ nos ubicamos en _Estructura de sitio > Ítem de menú_.
