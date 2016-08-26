@@ -24,7 +24,7 @@ Ahora se nos desplegará el siguiente formulario:
 
 *Active:* Define si tu ítem menú se visualiza en el sitio web o no.
 
-h2. Detalles del contenido
+h3. Detalles del contenido
 
 Se debe determinar para cada ítem de menú qué contenido se desplegará y por lo tanto es necesario especificar qué _vista_ de dicho contenido quieres usar.
 
