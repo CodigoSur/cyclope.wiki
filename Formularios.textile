@@ -27,18 +27,18 @@ Ahora tendrás varias opciones que configurar para crear tu nuevo formulario.
 *Publicado a partir de:* Con la opción "published" (publicado) seleccionada, no será mostrado hasta esta fecha
 *Expira el:* Con la opción "published" (publicado) seleccionado, no será mostrado después de esta fecha
 
-!images/cap-5/form-4.png(forms)!
-
 *Introducción:* Es la descripción del formulario que aparecerá después del título y antes del formulario. 
 
-!images/cap-5/form-5.png(forms)!
+!images/cap-5/form-4.png(forms)!
 
 *Botón del texto:* es el texto que mostrará el botón para enviar el formulario. 
 *Respuesta:* es la página de respuesta una vez enviado el formulario. 
 
-!images/cap-5/form-6.png(forms)!
+!images/cap-5/form-5.png(forms)!
 
 Desde el apartado E-mail podemos configurar si envía notificaciones o copias por correo a las personas usuarias y también administradoras. 
+
+!images/cap-5/form-6.png(forms)!
 
 *Enviar correo electrónico:* Si es seleccionado, la persona que completa el formulario recibirá un correo electrónico de confirmación. 
 
