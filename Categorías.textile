@@ -4,7 +4,7 @@ Por ejemplo, si nuestra “Colección” fuera Galería Multimedia (que permite 
 
 Además, las categorías, aparecen como etiquetas en el sitio al final de los contenidos.
 
-Crear/Editar una Categoría
+h2. Crear/Editar una Categoría
 
 Para crear una Categoría o Editar una existente, debe ingresar al Panel de Control de CyclopeCMS en la caja Estructura del Sitio, dónde dice Categorías.
 
@@ -20,22 +20,22 @@ Si desea anidar la Categoría dentro de otra ya creada, puede utilizar la opció
 
 En el campo dónde dice Información Extra (mostrar) puedes hacer clic para acceder a opciones avanzadas. 
 
-Slug: todas las direcciones web (URL) de los contenidos que se publican en CyclopeCMS se forman con el título del contenido. Por ejemplo, el título en un artículo podría ser Manual básico de CyclopeCMS y su enlace sería: http://www.codigosur.org/article/manual-basico-de-cyclope/. El texto en negrita sería el slug que como verás es el título sin acentos, símbolos o espacios. Si quieres puedes poner uno a tu gusto, pero lo mejor es dejar en blanco ese casillero y Cyclope se encargará de rellenarlo automaticamente.
+*Slug:* todas las direcciones web (URL) de los contenidos que se publican en CyclopeCMS se forman con el título del contenido. Por ejemplo, el título en un artículo podría ser Manual básico de CyclopeCMS y su enlace sería: http://www.codigosur.org/article/manual-basico-de-cyclope/. El texto en negrita sería el slug que como verás es el título sin acentos, símbolos o espacios. Si quieres puedes poner uno a tu gusto, pero lo mejor es dejar en blanco ese casillero y Cyclope se encargará de rellenarlo automaticamente.
 
-Activo:  Si Activo está seleccionado, el contenido será visible en el sitio web. 
+*Activo:*  Si Activo está seleccionado, el contenido será visible en el sitio web. 
 
-Descripción: Es la descripción de la categoría.
+*Descripción*: Es la descripción de la categoría.
 
-Imagen: Una imagen para ilustra la categoría.
+*Imagen:* Una imagen para ilustra la categoría.
 
-Permisos de la Categoría
+h3. Permisos de la Categoría
 
 IMG-Cap2-Categorias-2.png
 
 Si deseas que el contenido de esa categoría pueda ser editado o creado por otras personas usuarias del sitio, puedes darles permisos específicos a personas sin que sean admines del sitio. 
 
 
-Video-tutorial
+h2. Video-tutorial
 
 Recomendamos como siempre verlo en “Pantalla Completa” y en 720 de resolución.
 URL para ver el video-tutorial: http://youtu.be/THc8pIvpQYU
