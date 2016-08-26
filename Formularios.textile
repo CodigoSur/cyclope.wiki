@@ -112,4 +112,4 @@ Opciones  (Comma separated options where applicable. If an option itself contain
 
 *Orden:* Si deseas cambiar el órden de los elementos del formularios, puedes cambiar los números de órden según tu preferencia. También puedes ordenar los elementos seleccionando y arrastrando las filas hacia arriba y hacia abajo.
 
-*¿Eliminar?:* Si está seleccionado al guardar eliminará el campo. 
+*¿Eliminar?:* Si está seleccionado al guardar, eliminará el campo. 
