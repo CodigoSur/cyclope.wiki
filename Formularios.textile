@@ -81,7 +81,7 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 ** Casillas de verificación
 !images/cap-5/form-14.png(forms)!
 ** Desplegable
-
+!images/cap-5/form-24.png(forms)!
 ** Selección múltiple
 !images/cap-5/form-15.png(forms)!
 ** Botón de selección única
