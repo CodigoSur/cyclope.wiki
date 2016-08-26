@@ -59,24 +59,7 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 !images/cap-5/form-7.png(forms)!
 
 *Etiqueta:* Nombre del campo que estás creando, por ejemplo _Nombre_ o _País_.
-*Tipo:* es el _tipo de elemento_ de formulario que deseas ingresar en ese campo.
-** Texto de una sola linea (input)
-** Texto de varias lineas (textarea)
-** E-mail  (input type email)
-** Número
-** URL
-** Casilla de verificación
-** Casillas de verificación
-** Desplegable: selected
-** Selección múltiple:checkbox
-** Botón de selección única: radiobutton
-** Carga de archivo: upload file
-** Fecha
-** Fecha/hora
-** Date of birth
-** Oculto: hidden field
-** Código de seguridad: CAPTCHA
-
+*Tipo:* es el _tipo de elemento_ de formulario que deseas ingresar en ese campo. Puedes ver aquí el detalle de cada campo.
 *Requerido:* Si está seleccionado especifíca que el campo es obligatorio. 
 *Visible:* Si está seleccionado especifica que el campo es visible.
 Opciones  (Comma separated options where applicable. If an option itself contains commas, surround the option starting with the `character and ending with the ` character.) 
@@ -86,3 +69,23 @@ Opciones  (Comma separated options where applicable. If an option itself contain
 *Orden:* Si deseas cambiar el órden de los elementos del formularios, puedes cambiar los números de órden según tu preferencia.
 *¿Eliminar?:* Si está seleccionado al guardar eliminará el campo. 
 
+Detalles de los campos
+
+Texto de una sola linea (input)
+
+Texto de varias lineas (textarea)
+** E-mail  (input type email)
+** Número
+** URL
+** Casilla de verificación
+** Casillas de verificación
+!images/cap-5/form-7.png(forms)!
+** Desplegable: selected
+** Selección múltiple:checkbox
+** Botón de selección única: radiobutton
+** Carga de archivo: upload file
+** Fecha
+** Fecha/hora
+** Date of birth
+** Oculto: hidden field
+** Código de seguridad: CAPTCHA
