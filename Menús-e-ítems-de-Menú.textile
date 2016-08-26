@@ -32,12 +32,13 @@ Los _Ítems de menú_ están asociados a alguno de los Menús existentes. Pueden
 
 Se debe determinar para cada ítem de menú qué contenido se desplegará y por lo tanto es necesario especificar qué _vista_ de dicho contenido quieres usar.
 
-Para crear un item de menú nos ubicamos en _Estructura de sitio > Ítem de menú_.
+Para crear un _Ítem de menú_ nos ubicamos en _Estructura de sitio > Ítem de menú_.
 
 !images/cap-2/menu-1.png(menues)!
 
 Ahora se nos desplegará el siguiente formulario:
-img-Cap-2.2.2.5
+
+!images/cap-2/menu-item-1.png(menues)!
 
 Menu: Aquí seleccionamos el menú al cual sera vinculado nuestro nuevo item.
 
