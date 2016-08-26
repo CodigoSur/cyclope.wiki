@@ -10,7 +10,7 @@ Ahora se nos desplegará el siguiente formulario:
 
 !images/cap-2/menu-item-1.png(menues)!
 
-h3. Añadir un nuevo ítem de menú
+h2. Añadir un nuevo ítem de menú
 
 *Menú:* Aquí seleccionamos el Menú al cual sera vinculado nuestro nuevo item.
 
@@ -24,7 +24,7 @@ h3. Añadir un nuevo ítem de menú
 
 *Active:* Define si tu ítem menú se visualiza en el sitio web o no.
 
-h3. Detalles del contenido
+h2. Detalles del contenido
 
 Se debe determinar para cada ítem de menú qué contenido se desplegará y por lo tanto es necesario especificar qué _vista_ de dicho contenido quieres usar.
 
@@ -60,7 +60,7 @@ En la parte inferior de la pantalla encontrará tres botones:
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 
-h3. Video-tutorial
+h2. Video-tutorial
 
 Si bien el video tutorial usa antiguas versiones de CyclopeCMS, podría ser de ayuda, ya que la base del funcionamiento es la misma, nada más cambia el diseño visual del frontend. 
 
