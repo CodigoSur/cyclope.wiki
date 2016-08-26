@@ -22,6 +22,8 @@ Ahora se nos desplegará el siguiente formulario:
 
 *Pagina de inicio:* Define si lo que estás mostrando es el Bloque de Contenido (BlockContent) de la página de inicio, o sea tu página principal. Es obligatorio que exista un ítem de menú que tenga seleccionado Página de inicio, de lo contrario la web dará un error de configuración. Recomendamos que este ítem se llame inicio.
 
+bq. Para que CyclopeCMS funcione correctamente es necesario definir un ítem de menú como “Página de inicio”, que permitirá que al ingresar en un dominio (www.midominio.org) CyclopeCMS sepa qué contenido debe mostrar.
+
 *Active:* Define si tu ítem menú se visualiza en el sitio web o no.
 
 h3. Detalles del contenido
@@ -59,8 +61,6 @@ En la parte inferior de la pantalla encontrará tres botones:
 ** *Guardar:* Guarda el contenido y vuelve a la sección colecciones para modificar.
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
-
-bq. Para que CyclopeCMS funcione correctamente es necesario definir un ítem de menú como “Página de inicio”, que permitirá que al ingresar en un dominio (www.midominio.org) CyclopeCMS sepa qué contenido debe mostrar.
 
 Se debe configurar un ítem de menú como “Página de Inicio” porque de lo contrario la página inicial dará error.
 
