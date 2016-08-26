@@ -104,6 +104,7 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 Opciones  (Comma separated options where applicable. If an option itself contains commas, surround the option starting with the `character and ending with the ` character.) 
 
 *Valor por omisión:* Es el valor del campo por defecto, este texto aparecerá escrito y quién complete el formulario tendrá que borrarlo manualmente si desea cambiarlo.
+!images/cap-5/form-25.png(forms)!
 
 *Texto inicial:* este texto aparecerá escrito y cuando alguien escriba en el campo, se borrará automáticamente.
 !images/cap-5/form-23.png(forms)!
