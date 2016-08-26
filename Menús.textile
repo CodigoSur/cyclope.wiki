@@ -23,3 +23,9 @@ Luego hacemos clic en _Agregar_.
 Si queremos editar los Menús ya existentes, hacemos clic en _Editar_ y luego clic en el que deseamos editar. 
 
 !images/cap-2/menu-3.png(menues)!
+
+h2. Video-tutorial
+
+Si bien el video tutorial usa antiguas versiones de CyclopeCMS, podría ser de ayuda, ya que la base del funcionamiento es la misma, nada más cambia el diseño visual del frontend. 
+
+Link al video: "http://www.youtube.com/watch?v=pp9GV09_ISA":http://www.youtube.com/watch?v=pp9GV09_ISA
