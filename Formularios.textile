@@ -60,6 +60,39 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 
 *Etiqueta:* Nombre del campo que estás creando, por ejemplo _Nombre_ o _País_.
 *Tipo:* es el _tipo de elemento_ de formulario que deseas ingresar en ese campo. Puedes ver aquí el detalle de cada campo.
+
+** Texto de una sola linea (input)
+!images/cap-5/form-8.png(forms)!
+** Texto de varias lineas (textarea)
+!images/cap-5/form-9.png(forms)!
+** E-mail  (input type email)
+!images/cap-5/form-10.png(forms)!
+** Número
+!images/cap-5/form-11.png(forms)!
+** URL!images/cap-5/form-12.png(forms)!
+!images/cap-5/form-13.png(forms)!
+** Casilla de verificación
+!images/cap-5/form-14.png(forms)!
+** Casillas de verificación
+!images/cap-5/form-15.png(forms)!
+** Desplegable: selected
+!images/cap-5/form-16.png(forms)!
+** Selección múltiple:checkbox
+!images/cap-5/form-17.png(forms)!
+** Botón de selección única: radiobutton
+!images/cap-5/form-18.png(forms)!
+** Carga de archivo: upload file
+!images/cap-5/form-19.png(forms)!
+** Fecha
+!images/cap-5/form-20.png(forms)!
+** Fecha/hora
+!images/cap-5/form-21.png(forms)!
+** Date of birth
+!images/cap-5/form-22.png(forms)!
+** Oculto: hidden field
+** Código de seguridad: CAPTCHA
+!images/cap-5/form-23.png(forms)!
+
 *Requerido:* Si está seleccionado especifíca que el campo es obligatorio. 
 *Visible:* Si está seleccionado especifica que el campo es visible.
 Opciones  (Comma separated options where applicable. If an option itself contains commas, surround the option starting with the `character and ending with the ` character.) 
@@ -68,24 +101,3 @@ Opciones  (Comma separated options where applicable. If an option itself contain
 *Texto de ayuda:* Este texto aparecerá debajo del campo, para ayudar a quién completa el formulario. 
 *Orden:* Si deseas cambiar el órden de los elementos del formularios, puedes cambiar los números de órden según tu preferencia.
 *¿Eliminar?:* Si está seleccionado al guardar eliminará el campo. 
-
-Detalles de los campos
-
-Texto de una sola linea (input)
-
-Texto de varias lineas (textarea)
-** E-mail  (input type email)
-** Número
-** URL
-** Casilla de verificación
-** Casillas de verificación
-!images/cap-5/form-7.png(forms)!
-** Desplegable: selected
-** Selección múltiple:checkbox
-** Botón de selección única: radiobutton
-** Carga de archivo: upload file
-** Fecha
-** Fecha/hora
-** Date of birth
-** Oculto: hidden field
-** Código de seguridad: CAPTCHA
