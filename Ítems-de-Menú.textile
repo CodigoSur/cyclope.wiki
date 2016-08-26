@@ -1,3 +1,9 @@
+Los menús e ítems de menú nos permiten crear la navegación de todo nuestro sitio web.
+
+Con ellos podemos definir, por ejemplo, un menú principal (vertical en la columna izquierda) con sus ítems. Los menús son un tipo de objeto con [[Vistas]] asociadas y, por lo tanto, podremos decidir mediante el uso de [[Esquemas]] su ubicación en las diferentes [[Regiones]] de nuestro sitio web. Podemos crear tantos menúes como necesitemos.
+
+!images/cap-2/menu-0.1.png(menues)!
+
 Los _Ítems de menú_ están asociados a alguno de los [[Menús]] existentes. Pueden organizarse jerárquicamente en forma de árbol o horizontalmente en forma de desplegable. El ítem de menú determina qué contenido se mostrará cuando alguien haga clic sobre él. 
 
 !images/cap-2/menu-0.2.png(menues)!
