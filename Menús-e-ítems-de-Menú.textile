@@ -40,17 +40,17 @@ Ahora se nos desplegará el siguiente formulario:
 
 !images/cap-2/menu-item-1.png(menues)!
 
-Menu: Aquí seleccionamos el menú al cual sera vinculado nuestro nuevo item.
+*Menú:* Aquí seleccionamos el Menú al cual sera vinculado nuestro nuevo item.
 
-Padre: Seleccionamos si sera un item padre o si este sera hijo(a) de un menú existente.
+*Padre:* Seleccionamos si será un sub ítem de un menú existente. Dejar vacío para no crearlo como súb ítem. 
 
-Nombre: El nombre del nuevo item 
+*Nombre:* El nombre del nuevo ítem de menú que será visible en el sitio. 
 
-Slug: todas las direcciones web (URL) de los contenidos que se publican en CyclopeCMS se forman con el título del contenido. Por ejemplo, el título en un artículo podría ser Manual básico de CyclopeCMS y su enlace sería: http://www.codigosur.org/article/manual-basico-de-cyclope/. El texto en negrita sería el slug que como verás es el título sin acentos, símbolos o espacios. Si quieres puedes poner uno a tu gusto, pero lo mejor es dejar en blanco ese casillero y Cyclope se encargará de rellenarlo automaticamente.
+*Slug:* Es la ruta interna que tendrá tu ítem en la web. Por ejemplo si tu ítem de menú tiene de nombre Quiénes Somos, el slug se pondrá de forma automática como quienes-somos, quedando tudominio.org/quienes-somos. Si quieres puedes poner a tu gusto el slug, aunque te recomendamos dejar en blanco ese casillero y que CyclopeCMS lo complete automáticamente.
 
-Pagina de inicio: Es obligatorio que solo este activo para el menú Inicio de tu sitio.
+*Pagina de inicio:* Define si lo que estás mostrando es el Bloque de Contenido (BlockContent) de la página de inicio, o sea tu página principal. Es obligatorio que exista un ítem de menú que tenga seleccionado Página de inicio, de lo contrario la web dará un error de configuración. Recomendamos que este ítem se llame inicio.
 
-Active: Es la opción para que tu menú se visualice en el sitio web.
+*Active:* Define si tu ítem menú se visualiza en el sitio web o no.
 
 Detalles del contenido. 
 Aquí podemos ingresar detalles a nuestro menú entre los cuales tenemos:
