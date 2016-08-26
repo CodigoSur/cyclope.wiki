@@ -2,6 +2,8 @@ Los _Ítems de menú_ están asociados a alguno de los [[Menús]] existentes. Pu
 
 !images/cap-2/menu-0.2.png(menues)!
 
+h2. Añadir un nuevo ítem de menú
+
 Para crear un _Ítem de menú_ nos ubicamos en _Estructura de sitio > Ítem de menú_.
 
 !images/cap-2/menu-1.png(menues)!
@@ -9,8 +11,6 @@ Para crear un _Ítem de menú_ nos ubicamos en _Estructura de sitio > Ítem de m
 Ahora se nos desplegará el siguiente formulario:
 
 !images/cap-2/menu-item-1.png(menues)!
-
-h2. Añadir un nuevo ítem de menú
 
 *Menú:* Aquí seleccionamos el Menú al cual sera vinculado nuestro nuevo item.
 
