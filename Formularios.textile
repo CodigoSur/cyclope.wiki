@@ -8,18 +8,17 @@ _Complementos > Formularios_.
 
 !images/cap-5/form-1.png(forms)!
 
-Luego haz clic en Agregar formulario.
+Luego haz clic en _Agregar formulario_.
 
 !images/cap-5/form-2.png(forms)!
 
-Ahora tendrás que configurar lo necesario para crear tu nuevo formulario.
-Veamos cada campo:
+Ahora tendrás varias opciones que configurar para crear tu nuevo formulario.
 
 !images/cap-5/form-3.png(forms)!
 
 *Título:* El el título con el que identificarás el formulario en tu administrador y también es el nombre público del formulario. 
 
-Estado: Aquí decidimos si lo publicamos inmediatamente, o queremos que aún no sea accesible al público. También si el formulario sólo está disponible para personas usuarias. Las opciones son:
+*Estado:* Aquí decidimos si lo publicamos inmediatamente, o queremos que aún no sea accesible al público. También si el formulario sólo está disponible para personas usuarias. Las opciones son:
 
 * Draft: Indica que es un borrador y no será publicado en el sitio. 
 * Published: Indica que el formulario está publicado y es accesible en el sitio.
