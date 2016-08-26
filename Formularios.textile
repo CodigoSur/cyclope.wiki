@@ -52,7 +52,7 @@ Desde el apartado E-mail podemos configurar si envía notificaciones o copias po
 
 *Mensaje:* El mensaje de correo que recibirá la persona que completó el formulario.
 
-h3. Campos
+h2. Campos
 
 Desde aquí es de dónde configuramos los campos que queremos que aparezcan en nuestro formulario. 
 
