@@ -68,7 +68,7 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 
 !images/cap-5/form-28.png(forms)!
 
-** Texto de una sola linea 
+*_Texto de una sola linea_*
 !images/cap-5/form-8.png(forms)!
 ** Texto de varias lineas
 !images/cap-5/form-9.png(forms)!
