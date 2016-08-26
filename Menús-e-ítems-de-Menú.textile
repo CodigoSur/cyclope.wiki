@@ -22,6 +22,8 @@ Luego hacemos clic en _Agregar_.
 
 Si queremos editar los Menús ya existentes, hacemos clic en _Editar_ y luego clic en el que deseamos editar. 
 
+!images/cap-2/menu-3.png(menues)!
+
 h2. Crear un ítem de Menú
 
 Los ítems de menú son los componentes internos de los menúes; pueden organizarse jerárquicamente en forma de árbol. El ítem de menú determina qué contenido se mostrará cuando alguien lo seleccione.
