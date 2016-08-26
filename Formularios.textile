@@ -135,3 +135,20 @@ Luego de haber editado nuestro formulario, arriba a la derecha puedes utilizar l
 Si deseas publicar tu formulario en tu página web debes tomar la URL de _Ver en el sitio_ y crear un _"Ítem de Menú":/CodigoSur/cyclope/wiki/Menús-e-ítems-de-Menú_ o simplemente linkearlo en algún lugar de tu sitio. El resultado final será algo así:
 
 !images/cap-5/form-26.png(forms)!
+
+h2. Acceder a los datos generados
+
+Cada vez que alguien complete el formulario en tu sitio web se generará una entrada en el formulario que podrá ser visualizada mediente la interfaz web o también descargando un archivo CSV que podrás abrir en tu computadora y que tendrá todas las entradas que se hayan generado. 
+
+Una vez tengas al menos un formulario creado, al ingresar en el Dashboard a Complementos > Formularios > Cambiar, podrás ver ahí todos los formularios que hayas creado en el sitio. 
+
+!images/cap-5/form-29.png(forms)!
+
+Aquí podrás editar opciones básicas de todos los formularios al mismo tiempo como _Estado_, _Enviar copias a_, _Publicado a partir de_, _Expira el_. Si modificas alguna de estas opciones, sólo debes hacer clic en Guardar y listo. 
+
+También puedes ver el total de entradas, y en la columna derecha, tienes varias opciones:
+
+** *Ver formulario en el sitio:* Permite ver todas las entradas del formulario.
+** *Filter entries:* Permite filtrar por campos las entradas del formulario. 
+** *View all entries:* Permite ver todas las entradas del formulario. 
+** *Export all entries:* Exporta todas las entradas a un archivo CSV. 
