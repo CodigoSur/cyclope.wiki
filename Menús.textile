@@ -4,7 +4,7 @@ Con ellos podemos definir, por ejemplo, un menú principal (vertical en la colum
 
 !images/cap-2/menu-0.1.png(menues)!
 
-h2. Menús
+h2. Crear un Menú
 
 En un sitio podemos tener  diversos menús en las diferentes [[Regiones]] de nuestro sitio. Cada menú, tendrá a su vez sus propios ítems de menú. Ambas opciones van de la mano. En _Menús_, sólo debes especificar el nombre. Luego en _Ítems de menú_, le agregarás sus ítems y sub ítems.
 
