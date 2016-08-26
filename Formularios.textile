@@ -89,16 +89,14 @@ Desde aquí es de dónde configuramos los campos que queremos que aparezcan en n
 ** Carga de archivo
 !images/cap-5/form-21.png(forms)!
 ** Fecha
-!images/cap-5/form-19.png(forms)!
+!images/cap-5/form-17.png(forms)!
 ** Fecha/hora
-
+!images/cap-5/form-18.png(forms)!
 ** Date of birth
-!images/cap-5/form-21.png(forms)!
+!images/cap-5/form-19.png(forms)!
 ** Oculto
 ** Código de seguridad (CAPTCHA)
 !images/cap-5/form-20.png(forms)!
-
-!images/cap-5/form-23.png(forms)!
 
 *Requerido:* Si está seleccionado especifíca que el campo es obligatorio. 
 
@@ -107,7 +105,7 @@ Opciones  (Comma separated options where applicable. If an option itself contain
 
 *Valor por omisión:* Es el valor del campo por defecto, este texto aparecerá escrito y quién complete el formulario tendrá que borrarlo manualmente si desea cambiarlo.
 
-*Texto inicial:* este texto aparecerá escrito y cuano alguien escriba en el campo, se borrará automáticamente.
+*Texto inicial:* este texto aparecerá escrito y cuando alguien escriba en el campo, se borrará automáticamente.
 !images/cap-5/form-23.png(forms)!
 
 *Texto de ayuda:* Este texto aparecerá debajo del campo, para ayudar a quién completa el formulario. 
