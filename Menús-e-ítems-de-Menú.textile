@@ -94,4 +94,4 @@ Recomendamos como siempre verlo en “Pantalla Completa” y en 720 de resoluci�
 URL para ver el video-tutorial: http://www.youtube.com/watch?v=pp9GV09_ISA
 
 
-<notextile><iframe width="560" height="315" src="https://www.youtube.com/embed/pp9GV09_ISA" frameborder="0" allowfullscreen></iframe></notextile>
+notextile. <iframe width="560" height="315" src="https://www.youtube.com/embed/pp9GV09_ISA" frameborder="0" allowfullscreen></iframe>
