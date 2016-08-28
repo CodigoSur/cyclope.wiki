@@ -26,6 +26,8 @@ h2. General
 
 h2. Tipografías
 
+!images/cap-3/design-7.png(diseño)!
+
 *Tipografias:* Tamaño de la tipografía: Puedes sobre-escribir el tamaño de la tipografía para que se vea más grande o más chica en general. 
 
 *Tipografía general:* Cambia la tipografía general del sitio.
