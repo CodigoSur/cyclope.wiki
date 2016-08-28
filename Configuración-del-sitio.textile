@@ -1,6 +1,10 @@
-Desde la Configuración del sitio podemos definir parámetros generales. 
+Desde la Configuración del sitio podemos definir parámetros generales. Accedemos por medio de COnifguración general > COnifguración del sitio:
 
---
+!images/cap-3/site-conf-0.png(configuracion del sitio)!
+
+Y obtenemos las siguientes opciones:
+
+!images/cap-3/site-conf-1.png(configuracion del sitio)!
 
 *Palabras clave:* Son las palabras claves que estarán disponibles para los buscadores. 
 
