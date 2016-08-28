@@ -1,4 +1,4 @@
-!images/cap-2/contact-form-1.png(formulario de contacto)!
+!images/cap-3/contact-form-1.png(formulario de contacto)!
 
 *Titulo global:*
 Es el título global de las páginas html. Es muy importante para los buscadores. Aquí debes poner el nombre de tu organización, o si es muy largo, su sigla. 
