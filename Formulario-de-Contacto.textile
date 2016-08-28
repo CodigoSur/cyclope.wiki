@@ -1,14 +1,22 @@
-*Destinatarios:*
-Puede seleccionar aquí las personas que desea que reciban copia de los correos por medio del formulario. Si la persona no tiene configurada una cuenta de correo en su perfil, entonces no funcionará. 
+El formulario de contacto permite que las personas que visitan tu sitio, puedan realizar el envío de correos para preguntas, dudas o contacto, por medio del sitio web, sin tener que brindar tu dirección de correo a todo el mundo. 
 
-*E-mail:*
-Aquí puede definir cualquier correo al que quiere que le lleguen los mensajes de la página de contact. 
+Además, permiten personalizar la página, por lo que puedes agregar los teléfonos, contactos de chat y otros, además puedes insertar un mapa con la ubicación, por ejemplo de OpenStreetMap o similar.
 
-*Mensaje que se mostrará antes de enviar el formulario:*
-Aquí puede complementar con su información de contacto, teléfonos, dirección, puede poner un mapa embedido, etc. 
+Para editar el formulario de contacto debemos ir a _Configuración Global > Formulario de Contacto_:
 
-*Asunto del correo:*
-El asunto con el que llegará el correo. 
+!images/cap-3/contact-form-0.png(formulario de contacto)!
+
+Desde aquí podremos ver las opciones disponibles para la configuración del _Formulario de Contacto_:
+
+!images/cap-3/contact-form-1.png(formulario de contacto)!
+
+*Destinatarios:* Puede seleccionar aquí las personas que deberían recibir copia de los correos por medio del formulario. Si la persona no tiene configurada una cuenta de correo en su perfil [[Personas]], entonces no funcionará. 
+
+*E-mail:* Aquí puede definir cualquier otro correo al que quiere que le lleguen los mensajes de la página de contacto y no necesariamente que sea un correo asociado a una persona usuaria del admin de CyclopeCMS. 
+
+*Información de contacto:* Espacio para completar con la información adicional necesaria en casa caso (información de contacto, teléfonos, dirección, puede poner un mapa embedido, etc.)
+
+*Asunto del correo:* El asunto con el que llegará el correo. 
 
 
 
