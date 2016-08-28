@@ -2,6 +2,8 @@ El formulario de contacto permite que las personas que visitan tu sitio, puedan 
 
 Además, permiten personalizar la página, por lo que puedes agregar los teléfonos, contactos de chat y otros, además puedes insertar un mapa con la ubicación, por ejemplo de OpenStreetMap o similar.
 
+bq. Es muy importante configurar un [[Ítem de Menú]] llamado Contacto que tenga una _URL personalizada_ que se dirija a /contact para que la página de contacto sea visible en el sitio web. 
+
 Para editar el formulario de contacto debemos ir a _Configuración Global > Formulario de Contacto_:
 
 !images/cap-3/contact-form-0.png(formulario de contacto)!
