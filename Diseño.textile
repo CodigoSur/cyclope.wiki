@@ -48,4 +48,5 @@ h2. Otros
 
 *Ocultar iconos de contenido:* Los íconos de contenido son los que se muestran al costado del título del contenido y puedes ocultarlos si lo deseas. 
 
+Ícoonos de contenido:
 !images/cap-3/design-3.png(diseño)!
