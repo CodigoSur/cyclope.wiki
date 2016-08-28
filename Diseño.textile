@@ -28,16 +28,11 @@ h2. Tipografías
 
 !images/cap-3/design-7.png(diseño)!
 
-*Tipografias:* Tamaño de la tipografía: Puedes sobre-escribir el tamaño de la tipografía para que se vea más grande o más chica en general. 
+*Tamaño de la tipografía:* Puedes sobre-escribir el tamaño de la tipografía general para que se vea más grande o más pequeña. 
 
-*Tipografía general:* Cambia la tipografía general del sitio.
+*Tipografía general:* Define qué tipografía usa para el sitio web. Puedes seleccionar una de las existentes o subir la tuya propia donde dice _Tipografía personalizada_. Los formatos permitidos son .otf y .tff.
 
-*Tipografía personalizada:* Uplo
-ad a custom font for the body. Allowed formats: .otf, .tff
-
-*Tipografía de los títulos:* Cambia la tipografía del cabezal y los títulos
-
-*Tipografía personalizada de los títulos:* Upload a custom font for head and titles. Allowed formats: .otf, .tff
+*Tipografía de los títulos:* Define la tipografía únicamente del cabezal y los títulos del sitio web. Puedes seleccionar una de las existentes o subir la tuya propia donde dice _Tipografía personalizada_. Los formatos permitidos son .otf y .tff.
 
 h2. Colores
 
