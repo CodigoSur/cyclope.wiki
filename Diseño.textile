@@ -1,3 +1,5 @@
+h2. General
+
 *Titulo global:*
 Es el título global de las páginas html. Es muy importante para los buscadores. Aquí debes poner el nombre de tu organización, o si es muy largo, su sigla. 
 
@@ -19,6 +21,8 @@ Es el esquema que utilizará tu página principal.
 *Esquema por defecto:*
 Es el esquema que se utilizará en las páginas internas del sitio. 
 
+h2. Tipografías
+
 *Tipografias:*
 Tamaño de la tipografía: Puedes sobre-escribir el tamaño de la tipografía para que se vea más grande o más chica en general. 
 
@@ -33,6 +37,8 @@ Cambia la tipografía del cabezal y los títulos
 
 *Tipografía personalizada de los títulos:*
 Upload a custom font for head and titles. Allowed formats: .otf, .tff
+
+h2. Colores
 
 *Colores:*
 Puedes seleccionar alguno de los skins predefinidos de CyclopeCMS y tu sitio cambiará su apariencia. Sólo funciona si usas el Tema Cyclope-Bootstrap.
