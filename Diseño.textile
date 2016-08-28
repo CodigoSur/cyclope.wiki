@@ -28,7 +28,8 @@ h2. Tipografías
 
 *Tipografía general:* Cambia la tipografía general del sitio.
 
-*Tipografía personalizada:* Upload a custom font for the body. Allowed formats: .otf, .tff
+*Tipografía personalizada:* Uplo
+ad a custom font for the body. Allowed formats: .otf, .tff
 
 *Tipografía de los títulos:* Cambia la tipografía del cabezal y los títulos
 
@@ -43,3 +44,5 @@ h2. Colores
 h2. Otros
 
 *Ocultar iconos de contenido:* Los íconos de contenido son los que se muestran al costado del título del contenido y puedes ocultarlos si lo deseas. 
+
+!images/cap-3/design-3.png(diseño)!
