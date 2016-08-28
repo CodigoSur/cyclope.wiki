@@ -22,8 +22,7 @@ Y obtenemos las siguientes opciones:
 
 *Mostrar autoría:* Define la configuración global para mostrar las autorías de los contenidos. 
 
-*Autoría:*
-** Muestra el campo autor si existe
-** Muestra username que creó el contenido si el campo autoría está vacío
+** *Autoría:* Muestra el campo autor si existe
+** *Mostrar user si el campo autoría está vacío:* Muestra username que creó el contenido si el campo autoría está vacío
 
 *Habilitar búsqueda por fechas:* Permite incluir en la búsqueda avanzada del sitio un filtro para buscar en un rango de fechas determinada.
