@@ -8,6 +8,8 @@ Accedemos a las opciones de Diseño, que están divididas en varios bloques:
 
 h2. General
 
+!images/cap-3/design-5.png(diseño)!
+
 *Titulo global:* Es el título global de las páginas html (etiqueta title). Es muy importante para los buscadores. Aquí debes poner el nombre de tu organización, o si es muy largo, su sigla. 
 
 *Mostrar título del encabezado:* Muestra el título y la url del [[Sitio]] en el cabezal. La imágen del cabezal enlaza a la página de inicio.
@@ -36,6 +38,8 @@ ad a custom font for the body. Allowed formats: .otf, .tff
 *Tipografía personalizada de los títulos:* Upload a custom font for head and titles. Allowed formats: .otf, .tff
 
 h2. Colores
+
+!images/cap-3/design-6.png(diseño)!
 
 *Colores:* Puedes seleccionar alguno de los skins predefinidos de CyclopeCMS y tu sitio cambiará su apariencia. Sólo funciona si usas el Tema Cyclope-Bootstrap.
 
