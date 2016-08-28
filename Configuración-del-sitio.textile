@@ -1,4 +1,4 @@
-Desde la Configuración del sitio podemos definir parámetros generales. Accedemos por medio de COnifguración general > COnifguración del sitio:
+Desde la Configuración del sitio podemos definir parámetros generales. Accedemos por medio de _Configuración Global > Configuración del sitio_.
 
 !images/cap-3/site-conf-0.png(configuracion del sitio)!
 
