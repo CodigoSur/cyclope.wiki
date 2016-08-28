@@ -6,7 +6,7 @@ Desde la Configuración del sitio podemos definir parámetros generales.
 
 *Descripción:* Es la descripción de tu sitio que se verá en los resúmenes cuando alguien encuentre tu contenido en los buscadores. 
 
-*Colección para boletines:* Es la colección para la configuración de [[Boletines]].
+*Colección para boletines:* Es la colección para la configuración de [[Boletín]].
 
 *Contenidos del RSS:* Especifíca los contenidos que quieres que se listen en los rss de tu sitio. Es necesario al menos tener un tipo de contenido para rss. 
 
