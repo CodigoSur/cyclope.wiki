@@ -38,6 +38,8 @@ h2. Colores
 
 *Colores:* Puedes seleccionar alguno de los skins predefinidos de CyclopeCMS y tu sitio cambiará su apariencia. Sólo funciona si usas el Tema Cyclope-Bootstrap.
 
+!images/cap-3/design-2.png(diseño)!
+
 h2. Otros
 
 *Ocultar iconos de contenido:* Los íconos de contenido son los que se muestran al costado del título del contenido y puedes ocultarlos si lo deseas. 
