@@ -10,7 +10,7 @@ Desde aquí podremos ver las opciones disponibles para la configuración del _Fo
 
 !images/cap-3/contact-form-1.png(formulario de contacto)!
 
-*Destinatarios:* Puede seleccionar aquí las personas que deberían recibir copia de los correos por medio del formulario. Si la persona no tiene configurada una cuenta de correo en su perfil [[Personas]], entonces no funcionará. 
+*Destinatarios:* Puede seleccionar aquí las personas que deberían recibir copia de los correos por medio del formulario. Si la persona no tiene configurada una cuenta de correo en su perfil de [[Permisos]], entonces no funcionará. 
 
 *E-mail:* Aquí puede definir cualquier otro correo al que quiere que le lleguen los mensajes de la página de contacto y no necesariamente que sea un correo asociado a una persona usuaria del admin de CyclopeCMS. 
 
