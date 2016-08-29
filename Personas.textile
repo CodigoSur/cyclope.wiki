@@ -3,13 +3,13 @@ Por medio de los Permisos podemos definir diferentes accesos a las personas, o d
 
 Para acceder a las opciones de Personas, nos dirijimos a _Avanzado > Permisos > Personas_.
 
-!images/cap-6/personas-0.png(personas)!
+!images/cap-6/personas-1.png(personas)!
 
 h2. Personas
 
 Cuando creas una persona nueva, la primer información que debes completar es el nombre de usuaria y la contraseña. Una vez guardados estos datos, entonces te permitirá configurar más opciones. 
 
-!images/cap-6/personas-1.png(personas)!
+!images/cap-6/personas-2.png(personas)!
 
 *Username:* Define el nombre de usuaria de la persona
 
@@ -21,7 +21,7 @@ Guardar y continuar editando
 
 Una vez guardados los datos iniciales, nos despliega las siguientes opciones:
 
-!images/cap-6/personas-2.png(personas)!
+!images/cap-6/personas-3.png(personas)!
 
 h2. Persona
 
