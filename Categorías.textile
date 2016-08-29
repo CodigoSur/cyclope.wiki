@@ -22,6 +22,8 @@ IMG-Cap2-Categorias-2.png
 
 *Padre:* Si desea anidar la Categoría dentro de otra ya creada, puede utilizar la opción Padre.
 
+h2. Información extra
+
 En el campo dónde dice Información Extra (mostrar) puedes hacer clic para acceder a opciones avanzadas. 
 
 *Slug:* todas las direcciones web (URL) de los contenidos que se publican en CyclopeCMS se forman con el título del contenido. Por ejemplo, el título en un artículo podría ser Manual básico de CyclopeCMS y su enlace sería: http://www.codigosur.org/article/manual-basico-de-cyclope/. El texto en negrita sería el slug que como verás es el título sin acentos, símbolos o espacios. Si quieres puedes poner uno a tu gusto, pero lo mejor es dejar en blanco ese casillero y Cyclope se encargará de rellenarlo automaticamente.
