@@ -1,5 +1,5 @@
 *¿Qué son los permisos?*
-Por medio de los Permisos podemos definir diferentes accesos a las personas, o definir [[Grupos]] de permisos. Cada persona registrada en tu sitio tiene su propio conjunto de permisos o pertenece a un grupo de permisos.
+Por medio de los Permisos podemos definir diferentes accesos a las Personas, o definir [[Grupos]] de permisos. Cada Persona registrada en tu sitio tiene su propio conjunto de permisos o pertenece a un grupo de permisos.
 
 Para acceder a las opciones de Personas, nos dirijimos a _Avanzado > Permisos > Personas_.
 
@@ -7,25 +7,23 @@ Para acceder a las opciones de Personas, nos dirijimos a _Avanzado > Permisos > 
 
 h2. Personas
 
-Cuando creas una persona nueva, la primer información que debes completar es el nombre de usuaria y la contraseña. Una vez guardados estos datos, entonces te permitirá configurar más opciones. 
+Cuando creas una Persona nueva, la primer información que debes completar es el nombre de usuaria y la contraseña. Una vez guardados estos datos, entonces te permitirá configurar más opciones. 
 
 !images/cap-6/personas-2.png(personas)!
 
-*Username:* Define el nombre de usuaria de la persona
+*Username:* Define el nombre de usuaria de la persona.
 
 *Password:* Debes crear una contraseña menor o igual a 30 caracteres. Letras, dígitos y símbolos @/./+/-/_ únicamente. Recomendamos usar pwgen o KeePassX para generar contraseñas seguras. 
 
 *Password confirmation:* Debes repetir tu contraseña. 
 
-Guardar y continuar editando
-
-Una vez guardados los datos iniciales, nos despliega las siguientes opciones:
+Ahora, clic en Guardar y continuar editando. Una vez guardados los datos iniciales, nos despliega las siguientes opciones:
 
 !images/cap-6/personas-3.png(personas)!
 
 h2. Persona
 
-*Username:* Define el nombre de usuaria de la persona
+*Username:* Define el nombre de usuaria de la persona.
 
 *Password:* Si desea cambiar la contraseña de la persona, debe hacer clic donde dice “este formulario” y cambiar la contraseña.
 
@@ -35,25 +33,25 @@ h2. Persona
 
 h2. Información personal
 
-*Nombre propio:* Nombre de la persona
+*Nombre propio:* Nombre de la persona.
 
-*Apellidos:* Apellido de la persona
+*Apellidos:* Apellido de la persona.
 
-*Dirección de correo electrónico:* correo electrónico de la persona. Si no tiene correo electrónico asignado, no podrá recuperar la contraseña vía web. 
+*Dirección de correo electrónico:* correo electrónico de la persona. Si no tiene correo electrónico asignado, no podrá recuperar la contraseña vía web. Además no recibirá notificaciones por correo sobre [[Comentarios]] y [[Formulario de contacto]].
 
 h2. Permisos
 
 !images/cap-6/personas-5.png(personas)!
 
-*Activo:* Indica si el usuario puede ser tratado como activo. Desmarque esta opción en lugar de borrar la cuenta.
+*Activo:* Indica si la persona usuaria está activa. Desmarque esta opción en lugar de borrar la cuenta si desea suspenderla.
 
-*Es staff:* Indica si el usuario puede entrar en este sitio de administración.
+*Es staff:* Indica que la persona usuaria puede entrar en el sitio de administración.
 
-*Es superusuario:* Indica que este usuario tiene todos los permisos sin asignárselos explícitamente.
+*Es superusuario:* Indica que la persona usuaria tiene todos los permisos sin asignárselos explícitamente.
 
-*Grupos:* Los grupos a los que este usuario pertenece. Un usuario obtendrá todos los permisos concedidos a cada uno sus grupos. Mantenga presionado "Control", o "Command" en un Mac, para seleccionar más de una opción.
+*Grupos:* Los grupos a los que la persona usuaria pertenece. Una persona usuaria obtendrá todos los permisos concedidos a cada uno sus grupos. Mantenga presionado "Control", o "Command" en un Mac, para seleccionar más de una opción.
 
-*Permisos de usuario:* Permisos específicos de ésta persona. Si le asignaste un grupo de permisos, lo más probable es que no tengas que asignar ningún permiso específico. 
+*Permisos de usuario:* Permisos específicos de esta persona. Si le asignas un grupo de permisos, lo más probable es que no tengas que asignar ningún permiso específico. 
 
 h2. Fechas importantes
 
