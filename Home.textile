@@ -74,7 +74,7 @@ h2. Capítulo 5: Complementos
 h2. Capítulo 6: Avanzado
 
 * 6.1 Permisos
-** 6.1.1 []Grupos]]
+** 6.1.1 [[Grupos]]
 ** 6.1.2 [[Personas]]
 
 * 6.2 Registro
