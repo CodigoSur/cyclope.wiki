@@ -1,39 +1,43 @@
-Usar las categorías para colocar un contenido (artículo, imagen, pista de sonido, video, etc.) en una Colección pre-establecida del sitio. Si deseas ver cómo crear contenidos, por favor ingresa en: bla.
+h4. Introducción
 
-Introducción
+Una de las herramientas que Cyclope ofrece para ordenar el contenido son las *categorías*. Cada ítem de menú, por ejemplo, puede apuntarse hacia una categoría determinada, de tal forma que al hacer click en ese ítem de menú se listen los artículos pertenecientes a dicha categoría. 
 
-Una de las herramientas que CyclopeCMS ofrece para ordenar el contenido son las Categorías. Cada ítem de menú, por ejemplo, puede apuntarse hacia una Categoría determinada, de tal forma que al hacer click en ese ítem de menú se listen los contenidos pertenecientes a dicha Categoría.
+A su vez, para mantener las categorías ordenadas, pueden agruparse en *colecciones*. En el tutorial "*Nivel Medio*":/article/colecciones-y-categorias-el-corazon-de-cyclope (para usuarios __"Manager"__) se desarrolla este tema en detalle. Los usuarios __"Editor"__, no pueden acceder a estos paneles de configuración sobre las categorías y menúes, pero sí pueden asignarle a cada artículo o contenido una o más categorías y definir en qué lugar del sitio se mostrarán, tal como describiremos en detalle en este apartado.
 
-Estructura del sitio
+h4. Estructura del sitio
 
-Los sitios de CyclopeCMS hosteados por CódigoSur son creados con una estructura de contenidos configurada según los requerimientos definidos previamente por la organización. Por lo tanto, al editar un artículo Ud. debe buscar en “Categorizaciones“ la colección y la categoría relacionada con la estructura de contenidos de su sitio en particular. Generalmente las categorías llevan el mismo nombre que el ítem de menú que permite acceder a ellas.
+Los sitios de Cyclope son entregados con una estructura de contenidos configurada según los requerimientos definidos previamente por el socio. Por lo tanto, al editar un artículo Ud. debe buscar en "*Categorizaciones*" la colección y la categoría relacionada con la estructura de contenidos pautada. Generalmente las categorías llevan el mismo nombre que el ítem de menú que permite acceder a ellas.
 
-Agregar una Categoría a su Artículo
+h4. Agregar una Categoría a su Artículo
 
-Desde el formulario de “Agregar Artículo” o “Modificar Artículo” (en ¿Cómo publicar un artículo? se explica paso a paso cómo llegar a esta sección), busque el sub-panel “Categorizaciones“.
+Desde el formulario de "Agregar Artículo" o "Modificar Artículo" (en "*¿Cómo publicar un artículo?*":/article/como-publicar-un-articulo/ se explica paso a paso cómo llegar a esta sección), busque el sub-panel "*Categorizaciones*".
 
-IMG-Cap2-1.png
+!(left)/media/uploads/documentacion/iniciacion/categorizacion.png(alt_text)!
 
-Haga click en “Agregar otra categorización“ y se abrirá una nueva selección de categoría:
+Haga click en "*Agregar otra categorización*" y se abrirá una nueva selección de categoría:
 
-IMG-Cap2-2.png
+!(left)/media/uploads/documentacion/iniciacion/categorizacion-agregar.png(alt_text)!
 
 Seleccione en el primer menú desplegable la colección deseada, inmediatamente en el menú siguiente (Categoría) se cargarán las categorías correpondientes a la selección. Finalmente seleccione la categoría deseada de este último menú.
 
-IMG-Cap2-3.png
+!(left)/media/uploads/documentacion/iniciacion/categorizacion-agregar2.png(alt_text)!
 
-Puede agregar cuantas categorías desee a cada contenido, simplemente volviendo a hacer click en “Agregar otra categorización“.
+p(tip). Puede agregar cuantas categorías desee a cada artículo, simplemente volviendo a hacer click en "*Agregar otra categorización*".
 
-Borrar una categorización
+h4. Borrar una categorización
 
-Es posible que cuando categorizemos necesitemos borrar la categorización que hemos realizado. Para esto se debe hacer clic en el botón de borrar sobre la derecha de la categorización en cuestión (como podemos ver en la siguiente imagen).
+Es posible que cuando categorizemos nos confundamos y necesitemos borrar la categorización que hemos realizado. Para esto se debe hacer click en el botón de borrar sobre la derecha de la categorización en cuestión (como podemos ver en la siguiente imagen).
 
-IMG-Cap2-4.png
+!(left)/media/uploads/documentacion/iniciacion/categorizaciones-borrar.png!
 
-Eliminar una categorización
+h4. Eliminar una categorización
 
 Algunas veces es necesario eliminar una categorización que hemos hecho sobre algún contenido. Para esto debemos ir a modificar el contenido que queremos descategorizar y en el sub-panel Categorizaciones podremos ver un check-box sobre la derecha. Para eliminar la categorización hacemos click sobre él y luego guardamos.
 
-IMG-Cap2-5.png
+!(left)/media/uploads/documentacion/iniciacion/categorizaciones-eliminar.png(alt_text)!
 
-Videotutorial relacionado
+h4. Videotutorial relacionado
+
+<iframe width="560" height="315" src="//www.youtube.com/embed/THc8pIvpQYU" frameborder="0" allowfullscreen></iframe>
+
+
