@@ -1,12 +1,4 @@
-h4. Introducción
-
-Una de las herramientas que Cyclope ofrece para ordenar el contenido son las *categorías*. Cada ítem de menú, por ejemplo, puede apuntarse hacia una categoría determinada, de tal forma que al hacer click en ese ítem de menú se listen los artículos pertenecientes a dicha categoría. 
-
-A su vez, para mantener las categorías ordenadas, pueden agruparse en *colecciones*. En el tutorial "*Nivel Medio*":/article/colecciones-y-categorias-el-corazon-de-cyclope (para usuarios __"Manager"__) se desarrolla este tema en detalle. Los usuarios __"Editor"__, no pueden acceder a estos paneles de configuración sobre las categorías y menúes, pero sí pueden asignarle a cada artículo o contenido una o más categorías y definir en qué lugar del sitio se mostrarán, tal como describiremos en detalle en este apartado.
-
-h4. Estructura del sitio
-
-Los sitios de Cyclope son entregados con una estructura de contenidos configurada según los requerimientos definidos previamente por el socio. Por lo tanto, al editar un artículo Ud. debe buscar en "*Categorizaciones*" la colección y la categoría relacionada con la estructura de contenidos pautada. Generalmente las categorías llevan el mismo nombre que el ítem de menú que permite acceder a ellas.
+Una de las herramientas que CyclopeCMS ofrece para ordenar el contenido son las *categorías*. Cada uno de los [[Ítems de Menú]], por ejemplo, puede apuntarse hacia una Categoría determinada, de tal forma que al hacer click en ese ítem de menú se listen los contenidos pertenecientes a dicha Categoría. A su vez las [[Categorías]] dependen de una _Colección_ (más info sobre [[Colecciones]]). 
 
 h4. Agregar una Categoría a su Artículo
 
