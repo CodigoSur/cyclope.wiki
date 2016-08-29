@@ -24,6 +24,8 @@ h2. Información extra
 
 En el campo dónde dice Información Extra (mostrar) puedes hacer clic para acceder a opciones avanzadas. 
 
+!images/cap-2/categorias-2.png(categorías)!
+
 *Slug:* todas las direcciones web (URL) de los contenidos que se publican en CyclopeCMS se forman con el título del contenido. Por ejemplo, el título en un artículo podría ser Manual básico de CyclopeCMS y su enlace sería: http://www.codigosur.org/article/manual-basico-de-cyclope/. El texto en negrita sería el slug que como verás es el título sin acentos, símbolos o espacios. Si quieres puedes poner uno a tu gusto, pero lo mejor es dejar en blanco ese casillero y Cyclope se encargará de rellenarlo automaticamente.
 
 *Activo:*  Si Activo está seleccionado, el contenido será visible en el sitio web. 
@@ -34,10 +36,9 @@ En el campo dónde dice Información Extra (mostrar) puedes hacer clic para acce
 
 h3. Permisos de la Categoría
 
-IMG-Cap2-Categorias-2.png
+!images/cap-2/categorias-3.png(categorías)!
 
-Si deseas que el contenido de esa categoría pueda ser editado o creado por otras personas usuarias del sitio, puedes darles permisos específicos a personas sin que sean admines del sitio. 
-
+Si deseas que el contenido de esa categoría pueda ser editado o creado por otras personas usuarias del sitio, puedes darles permisos específicos a personas sin que sean _admins_ del sitio. 
 
 h2. Video-tutorial
 
