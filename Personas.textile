@@ -29,9 +29,9 @@ h2. Persona
 
 *Password:* Si desea cambiar la contraseña de la persona, debe hacer clic donde dice “este formulario” y cambiar la contraseña.
 
-!images/cap-6/personas-2.png(personas)!
+!images/cap-6/personas-3.png(personas)!
 
-!images/cap-6/personas-2.png(personas)!
+!images/cap-6/personas-4.png(personas)!
 
 h2. Información personal
 
@@ -43,7 +43,7 @@ h2. Información personal
 
 h2. Permisos
 
-!images/cap-6/personas-2.png(personas)!
+!images/cap-6/personas-5.png(personas)!
 
 *Activo:* Indica si el usuario puede ser tratado como activo. Desmarque esta opción en lugar de borrar la cuenta.
 
@@ -57,7 +57,7 @@ h2. Permisos
 
 h2. Fechas importantes
 
-!images/cap-6/personas-2.png(personas)!
+!images/cap-6/personas-6.png(personas)!
 
 *Último inicio de sesión:* Nos informa el día y la hora del último login de esa persona. 
 
