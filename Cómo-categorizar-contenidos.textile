@@ -1,8 +1,8 @@
 Una de las herramientas que CyclopeCMS ofrece para ordenar el contenido son las *categorías*. Cada uno de los [[Ítems de Menú]], por ejemplo, puede apuntarse hacia una Categoría determinada, de tal forma que al hacer click en ese ítem de menú se listen los contenidos pertenecientes a dicha Categoría. A su vez las [[Categorías]] dependen de una _Colección_ (más info sobre [[Colecciones]]). 
 
-h4. Agregar una Categoría a su Artículo
+h4. Agregar una Categoría a un Contenido
 
-Desde el formulario de "Agregar Artículo" o "Modificar Artículo" (en "*¿Cómo publicar un artículo?*":/article/como-publicar-un-articulo/ se explica paso a paso cómo llegar a esta sección), busque el sub-panel "*Categorizaciones*".
+Desde la opción de _agregar_ o _modificar_ en cualquier tipo de contenido" busque el sub-panel "*Categorizaciones*".
 
 !images/cap-2/categorizaciones-1.png(categorizaciones)!
 
