@@ -14,9 +14,7 @@ Las siguientes opciones serán desplegadas:
 
 !images/cap-2/categorias-1.png(categorías)!
 
-*Colección:* Todas las Categorías deben estar asociadas a una Colección para poder crearse. Seleccione la Colección a dónde pertenecerá su Categoría.
-
-IMG-Cap2-Categorias-2.png
+*Colección:* Todas las Categorías deben estar asociadas a una de las [[Colecciones]] para poder crearse. Seleccione la Colección a dónde pertenecerá su Categoría. Sólo una. 
 
 *Nombre:* escriba el nombre que desea darle a la Categoría. 
 
