@@ -4,19 +4,23 @@ Por ejemplo, si nuestra “Colección” fuera Galería Multimedia (que permite 
 
 Además, las categorías, aparecen como etiquetas en el sitio al final de los contenidos.
 
-h2. Crear/Editar una Categoría
+h2. Crear una Categoría
 
-Para crear una Categoría o Editar una existente, debe ingresar al Panel de Control de CyclopeCMS en la caja Estructura del Sitio, dónde dice Categorías.
+Para crear una Categoría debe ingresar al Dashboard de CyclopeCMS e ingresar en _Estructura del Sitio > Categorías_.
 
-IMG-Cap2-Categorias-1.png
+!images/cap-2/categorias-0.png(categorías)!
 
-Todas las Categorías deben estar asociadas a una Colección para poder crearse. Seleccione la Colección a dónde guardará su Categoría.
+Las siguientes opciones serán desplegadas:
+
+!images/cap-2/categorias-1.png(categorías)!
+
+*Colección:* Todas las Categorías deben estar asociadas a una Colección para poder crearse. Seleccione la Colección a dónde pertenecerá su Categoría.
 
 IMG-Cap2-Categorias-2.png
 
-A continuación escriba el nombre que desea darle a la Categoría. 
+*Nombre:* escriba el nombre que desea darle a la Categoría. 
 
-Si desea anidar la Categoría dentro de otra ya creada, puede utilizar la opción Padre.
+*Padre:* Si desea anidar la Categoría dentro de otra ya creada, puede utilizar la opción Padre.
 
 En el campo dónde dice Información Extra (mostrar) puedes hacer clic para acceder a opciones avanzadas. 
 
