@@ -34,7 +34,7 @@ En el campo dónde dice Información Extra (mostrar) puedes hacer clic para acce
 
 *Imagen:* Una imagen para ilustra la categoría.
 
-h3. Permisos de la Categoría
+h2. Permisos de la Categoría
 
 !images/cap-2/categorias-3.png(categorías)!
 
