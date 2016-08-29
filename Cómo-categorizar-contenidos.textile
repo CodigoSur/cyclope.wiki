@@ -4,15 +4,15 @@ h4. Agregar una Categoría a su Artículo
 
 Desde el formulario de "Agregar Artículo" o "Modificar Artículo" (en "*¿Cómo publicar un artículo?*":/article/como-publicar-un-articulo/ se explica paso a paso cómo llegar a esta sección), busque el sub-panel "*Categorizaciones*".
 
-!(left)/media/uploads/documentacion/iniciacion/categorizacion.png(alt_text)!
+!images/cap-2/categorizaciones-1.png(categorizaciones)!
 
 Haga click en "*Agregar otra categorización*" y se abrirá una nueva selección de categoría:
 
-!(left)/media/uploads/documentacion/iniciacion/categorizacion-agregar.png(alt_text)!
+!images/cap-2/categorizaciones-2.png(categorizaciones)!
 
 Seleccione en el primer menú desplegable la colección deseada, inmediatamente en el menú siguiente (Categoría) se cargarán las categorías correpondientes a la selección. Finalmente seleccione la categoría deseada de este último menú.
 
-!(left)/media/uploads/documentacion/iniciacion/categorizacion-agregar2.png(alt_text)!
+!images/cap-2/categorizaciones-3.png(categorizaciones)!
 
 p(tip). Puede agregar cuantas categorías desee a cada artículo, simplemente volviendo a hacer click en "*Agregar otra categorización*".
 
@@ -20,13 +20,13 @@ h4. Borrar una categorización
 
 Es posible que cuando categorizemos nos confundamos y necesitemos borrar la categorización que hemos realizado. Para esto se debe hacer click en el botón de borrar sobre la derecha de la categorización en cuestión (como podemos ver en la siguiente imagen).
 
-!(left)/media/uploads/documentacion/iniciacion/categorizaciones-borrar.png!
+!images/cap-2/categorizaciones-4.png(categorizaciones)!
 
 h4. Eliminar una categorización
 
 Algunas veces es necesario eliminar una categorización que hemos hecho sobre algún contenido. Para esto debemos ir a modificar el contenido que queremos descategorizar y en el sub-panel Categorizaciones podremos ver un check-box sobre la derecha. Para eliminar la categorización hacemos click sobre él y luego guardamos.
 
-!(left)/media/uploads/documentacion/iniciacion/categorizaciones-eliminar.png(alt_text)!
+!images/cap-2/categorizaciones-5.png(categorizaciones)!
 
 h4. Videotutorial relacionado
 
