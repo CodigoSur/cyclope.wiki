@@ -1,6 +1,6 @@
-h2. Imágenes
+Para subir una imágen a tu sitio tienes dos formas de hacerlo. Desde aquí veremos la tradicional agregando el contenido vía la opción de imagen de la biblioteca multimedia, pero también es posible agregar ciertos contenidos desde la nueva [[Ventana Multimedia]] 
 
-Para subir una imágen a tu sitio haz clic en agregar dentro de la opción imágenes
+Empecemos, para subir una imágen a tu sitio haz clic en agregar dentro de la opción imágenes
 
 !images/cap-4/imagen-1.png(Imagen)!
 
