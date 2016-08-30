@@ -81,12 +81,14 @@ Tenemos en nuestro visor subido la imágen, necesitamos dar clic en selecciona, 
 !images/cap-4/imagen-4.png(Imagen)!
 
 Para asignarle categorías a su video haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
+
 El subpanel “Categorizaciones” se explica en detalle en la sección ¿Cómo determinar en qué lugar del sitio aparecerá mi artículo?.
 
 Finalmente, para guardar la imagen Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
-Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
-Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
-Guardar Guarda el contenido y vuelve a la sección artículos para modificar.
+
+* *Grabar y continuar editando Guarda el contenido sin cerrar el formulario.*
+* *Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.*
+* *Guardar Guarda el contenido y vuelve a la sección artículos para modificar.*
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 
