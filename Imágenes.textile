@@ -32,7 +32,7 @@ Ingresar la hora:
 
 !images/cap-4/fecha-2.png(Fecha)!	
 
-* *Permitir comentarios: Pueden comentar tus imágenes si tu lo permites, aquí tienes tres opciones. 
+*Permitir comentarios:* Pueden comentar tus imágenes si tu lo permites, aquí tienes tres opciones. 
 
 !images/cap-4/comentario-1.png(Comentario)!	
 
@@ -90,7 +90,7 @@ Guardar Guarda el contenido y vuelve a la sección artículos para modificar.
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 
-!images/cap-4/guardar.png(Guardar)!
+!images/cap-2/guardar.png(Guardar)!
 
 
 
