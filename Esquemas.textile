@@ -1,6 +1,6 @@
-Los “Esquemas” nos ayudan a organizar la información que queremos mostrar. Definen qué información se ve en qué parte del sitio, asignando [[Vistas]] dentro de las [[Regiones]].Las regiones son las sub-divisiones visuales de la página web y las vistas definen cómo visualizar la información dentro diferentes regiones. 
+Los “Esquemas” nos ayudan a organizar la información que queremos mostrar. Definen qué información se ve en qué parte del sitio, asignando [[Vistas]] dentro de las [[Regiones]]. Las regiones son las sub-divisiones visuales de la página web y las [[Vistas]] definen cómo visualizar la información dentro diferentes [[Regiones]].
 
-Por defecto, el tema Cyclope-Bootstrap trae los siguientes Esquemas creados.
+Por defecto, el tema Cyclope-Bootstrap trae las siguientes Plantillas creadas.
 
 * Una columna
 * Dos columnas izquierda
@@ -26,6 +26,76 @@ Luego hacemos click en cambiar y seleccionamos el esquema que queremos modificar
 Se nos desplegará el siguiente formulario:
 
 !images/layouts.1.2.png(layouts)!
+
+h2. Modificar esquema
+
+Aquí tendremos dos priemeras opciones.
+
+*Nombre:* Define el nombre con el que se mostrará el Esquema. 
+
+*Plantilla:* Define qué plantilla es usada para ese Esquema. Las plantillas están definidas en el archivo de configuración del Tema en el archivo __init__.py. 
+
+@
+layout_templates = {
+
+    'layout_two_columns_left.html':
+        {
+        'verbose_name': _('Two columns Left'),
+        'regions' : {
+            'header': {'name': _('Header'), 'weight': 1},
+            'left': {'name': _('Left'), 'weight': 2},
+            'top': {'name': _('Top'), 'weight': 3},
+            'bottom': {'name': _('Bottom'), 'weight': 4},
+            'footer': {'name': _('Footer'), 'weight': 5}
+            }
+        },
+    'layout_two_columns_right.html':
+        {
+        'verbose_name': _('Two columns Right'),
+        'regions' : {
+            'header': {'name': _('Header'), 'weight': 1},
+            'right': {'name': _('Right'), 'weight': 4},
+            'top': {'name': _('Top'), 'weight': 2},
+            'bottom': {'name': _('Bottom'), 'weight': 3},
+            'footer': {'name': _('Footer'), 'weight': 5},
+            }
+        },
+    'layout_three_columns.html':
+        {
+        'verbose_name': _('Three columns'),
+        'regions' : {
+            'header': {'name': _('Header'), 'weight': 1},
+            'left': {'name': _('Left'), 'weight': 2},
+            'right': {'name': _('Right'), 'weight': 5},
+            'top': {'name': _('Top'), 'weight': 3},
+            'bottom': {'name': _('Bottom'), 'weight': 4},
+            'footer': {'name': _('Footer'), 'weight': 6}
+            }
+        },
+    'layout_one_column.html':
+        {
+        'verbose_name': _('One column'),
+        'regions' : {
+            'header': {'name': _('Header'), 'weight': 1},
+            'top': {'name': _('Top'), 'weight': 2},
+            'bottom': {'name': _('Bottom'), 'weight': 3},
+            'footer': {'name': _('Footer'), 'weight': 4}
+            }
+        },
+    'empty.html':
+        {'verbose_name': _('Empty'),
+         'regions': {}
+         },
+
+    'newsletter.html':
+        {'verbose_name': _('Newsletter'),
+        'regions' : {
+            'footer': {'name': _('footer'), 'weight': 1}
+            }
+         },
+}
+
+@
 
 Aquí lo importante es indicarle a CyclopeCMS en que región queremos ubicar la vista. 
 
