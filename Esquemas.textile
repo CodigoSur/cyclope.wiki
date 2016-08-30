@@ -43,18 +43,16 @@ Desde aquí vamos a poder agregar vistas de contenido a nuestro esquema. Por eje
 
 !images/cap-2/esquemas-3.png(esquemas)!
 
-Vemos varias opciones con el símbolo más sobre la izquierda, y sobre la derecha una imagen con el diagrama del Esquema que estamos editando, en este ejemplo TresColumnas. 
+Vemos varias opciones con el símbolo más (+) sobre la izquierda, y sobre la derecha una imagen con el diagrama del Esquema que estamos editando, en este ejemplo TresColumnas. 
 
-Cada una de estas opciones tiene el simbolo + el cual nos permite seleccionar directamente la región donde queremos agregar el tipo de vista con su contenido.
+Cada una de estas opciones que tiene el simbolo + son las regiones disponibles en la plantilla que usa el Esquema. Haciendo clic sobre el + podemos agregar un contenido a nuestro Esquema en la región que sea requerido. 
 
-En nuestro caso seleccionaremos la región arriba
+Una vez hacemos clic en el más, se nos desplegarán más abajo las siguientes opciones:
 
-!images/layouts.1.4.png(layouts)!
-
-Tipo: Selecciona el  tipo de contenidos a mostrar en la región.
+*Tipo:* Selecciona el  tipo de contenidos a mostrar en la región.
 
 !images/layouts.1.5.png(layouts)!
 
-Vista: Selecciona entre las vistas disponibles para este tipo de contenido.
+*Vista:* Selecciona entre las vistas disponibles para este tipo de contenido.
 
-Contenido:  Selecciona el contenido especifico del tipo de contenido seleccionado. 
+*Contenido:*  Selecciona el contenido especifico del tipo de contenido seleccionado. 
