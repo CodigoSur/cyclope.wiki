@@ -24,7 +24,7 @@ Seleccionamos una imágen explorando los archivos de nuestra PC con el navegador
 !images/cap-4/4.1.6/subir-archivo-widget.png(Selecciona el archivo para subir)!
 
 * *Archivo*: Selecciona el archivo a Subir. Este campo es el único *obligatorio*.
-* *Nombre*: Nombre del archivo en el sistema. Podemos dejarlo en blanco, entonces se usará el mismo nombre del archivo, en _minúsculas_ y separado por _plecas_.
+* *Nombre*: Nombre del archivo en el sistema. Podemos dejarlo en blanco, entonces se usará el mismo nombre del archivo, en _minúsculas_ y separado por _guiones_.
 * *Descripción*: Descripción del archivo. Este campo también es opcional. Pero es recomendado usarlo, pues es lo que se mostrará en caso que no se pueda cargar el contenido multimedia. Por ej. contexto de una imágen o información de un sonido.
 
 Enviamos el archivo con el *botón rojo*.
@@ -79,6 +79,7 @@ Así es como se ve esta etiqueta de Audio una vez que la visualizamos en la pág
 h2. Validación
 
 Obviamente que si tenemos Audio seleccionado, no podemos subir un video. En ese caso, la ventana te mostrará un error como éste:
+!images/cap-4/4.1.6/widget-validacion-tipo-contenido.png(mp3 no es un tipo de Video válido)!
 
 h3. Rutas
 
