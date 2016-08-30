@@ -53,7 +53,7 @@ h2. Capítulo 4: Contenidos
 ** 4.2.6 [[Archivos]]
 ** 4.2.7 [[Contenido Externo]]
 ** 4.2.8 [[Flash]]
-** 4.2.9 [[Explorados de archivos]]
+** 4.2.9 [[Explorador de archivos]]
 
 * 4.3 Autorías y Fuentes
 ** 4.3.1 [[Autorías]]
