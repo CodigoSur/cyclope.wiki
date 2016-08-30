@@ -84,7 +84,6 @@ bc. layout_templates = {
         {'verbose_name': _('Empty'),
          'regions': {}
          },
-
     'newsletter.html':
         {'verbose_name': _('Newsletter'),
         'regions' : {
