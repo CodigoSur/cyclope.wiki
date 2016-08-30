@@ -39,6 +39,12 @@ Aquí tendremos dos priemeras opciones.
 
 h2. Vistas de Regiones
 
+Desde aquí vamos a poder agregar vistas de contenido a nuestro esquema. Por ejemplo si queremos agregar el contenido de una categoría, o un menú, o cualquier otro contenido que necesitemos. 
+
+!images/cap-2/esquemas-3.png(esquemas)!
+
+Vemos varias opciones con el símbolo más sobre la izquierda, y sobre la derecha una imagen con el diagrama del Esquema que estamos editando, en este ejemplo TresColumnas. 
+
 Cada una de estas opciones tiene el simbolo + el cual nos permite seleccionar directamente la región donde queremos agregar el tipo de vista con su contenido.
 
 En nuestro caso seleccionaremos la región arriba
