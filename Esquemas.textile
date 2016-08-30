@@ -9,15 +9,15 @@ Por defecto, el tema Cyclope-Bootstrap trae las siguientes Plantillas creadas.
 * Newsletter
 * Vacío
 
-!images/cap-2/default-layouts.png(default layouts)!
+!images/cap-2/default-layouts.png(esquemas)!
 
 Puedes ver el documento [[Regiones]] para ver en detalle cómo funcionan las regiones del sitio. Así mismo puedes ver los diferentes tipos de [[Vistas]] existentes en CyclopeCMS.
 
 h2. Crear o modificar Esquemas
 
-Para configurar un esquema tenemos que ubicarnos en estructura del sitio y clic en esquemas.
+Para configurar un esquema tenemos que ubicarnos en el Dashboard de Cyclope CMS _Estructura > Esquemas_
 
-!images/layouts.1.1.png(layouts)!
+!images/cap-2/esquemas-0.png(esquemas)!
 
 Luego hacemos click en cambiar y seleccionamos el esquema que queremos modificar o creamos uno nuevo. Como ejemplo usaremos ThreeColumns.
 
@@ -25,26 +25,34 @@ Luego hacemos click en cambiar y seleccionamos el esquema que queremos modificar
 
 Se nos desplegará el siguiente formulario:
 
-!images/layouts.1.2.png(layouts)!
+!images/cap-2/esquemas-1.png(esquemas)!
 
 h2. Modificar esquema
 
 Aquí tendremos dos priemeras opciones.
 
+!images/cap-2/esquemas-2.png(esquemas)!
+
 *Nombre:* Define el nombre con el que se mostrará el Esquema. 
 
 *Plantilla:* Define qué plantilla es usada para ese Esquema. Las plantillas están definidas en el archivo de configuración del Tema en el archivo ==__init__.py==. Es en este archivo dónde se define el nombre de cada Plantilla, así cómo las [[Regiones]] que contiene. El tema que uses, ya tendrá configuradas sus regiones, así que no deberías crear regiones nuevas ni cambiar la configuración de los Esquemas. 
 
-Cada una de estas opciones tiene el simbolo + el cual nos permite seleccionar directamente la región donde queremos agregar el tipo de vista con su contenido.
+h2. Vistas de Regiones
 
-En nuestro caso seleccionaremos la región arriba
+Desde aquí vamos a poder agregar vistas de contenido a nuestro esquema. Por ejemplo si queremos agregar el contenido de una categoría, o un menú, o cualquier otro contenido que necesitemos. 
 
-!images/layouts.1.4.png(layouts)!
+!images/cap-2/esquemas-3.png(esquemas)!
 
-Tipo: Selecciona el  tipo de contenidos a mostrar en la región.
+Vemos varias opciones con el símbolo más (+) sobre la izquierda, y sobre la derecha una imagen con el diagrama del Esquema que estamos editando, en este ejemplo TresColumnas. 
+
+Cada una de estas opciones que tiene el simbolo + son las regiones disponibles en la plantilla que usa el Esquema. Haciendo clic sobre el + podemos agregar un contenido a nuestro Esquema en la región que sea requerido. 
+
+Una vez hacemos clic en el más, se nos desplegarán más abajo las siguientes opciones:
+
+*Tipo:* Selecciona el  tipo de contenidos a mostrar en la región.
 
 !images/layouts.1.5.png(layouts)!
 
-Vista: Selecciona entre las vistas disponibles para este tipo de contenido.
+*Vista:* Selecciona entre las vistas disponibles para este tipo de contenido.
 
-Contenido:  Selecciona el contenido especifico del tipo de contenido seleccionado. 
+*Contenido:*  Selecciona el contenido especifico del tipo de contenido seleccionado. 
