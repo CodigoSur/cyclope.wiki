@@ -78,7 +78,8 @@ Así es como se ve esta etiqueta de Audio una vez que la visualizamos en la pág
 
 h2. Validación
 
-Obviamente que si tenemos Audio seleccionado, no podemos subir un video. En ese caso, la ventana te mostrará un error como éste:
+Obviamente que si tenemos *Video* seleccionado, no podemos subir un *Audio*. 
+En ese caso, la ventana te mostrará un mensaje de error como éste:
 !images/cap-4/4.1.6/widget-validacion-tipo-contenido.png(mp3 no es un tipo de Video válido)!
 
 h3. Rutas
