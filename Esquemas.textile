@@ -47,7 +47,7 @@ Vemos varias opciones con el símbolo más (+) sobre la izquierda, y sobre la de
 
 Cada una de estas opciones que tiene el simbolo + son las regiones disponibles en la plantilla que usa el Esquema. Haciendo clic sobre el + podemos agregar un contenido a nuestro Esquema en la región que sea requerido. 
 
-Una vez hacemos clic en el más, se nos desplegarán más abajo las siguientes opciones:
+Una vez hacemos clic en el +, se nos desplegarán más abajo las siguientes opciones:
 
 *Tipo:* Define el  tipo de contenido a mostrar.
 
