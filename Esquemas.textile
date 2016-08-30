@@ -25,7 +25,7 @@ Luego hacemos click en cambiar y seleccionamos el esquema que queremos modificar
 
 Se nos desplegará el siguiente formulario:
 
-!images/layouts.1.2.png(layouts)!
+!images/cap-2/esquemas-1.png(esquemas)!
 
 h2. Modificar esquema
 
