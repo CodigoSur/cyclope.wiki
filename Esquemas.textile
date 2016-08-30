@@ -49,10 +49,10 @@ Cada una de estas opciones que tiene el simbolo + son las regiones disponibles e
 
 Una vez hacemos clic en el más, se nos desplegarán más abajo las siguientes opciones:
 
-*Tipo:* Selecciona el  tipo de contenidos a mostrar en la región.
+*Tipo:* Define el  tipo de contenido a mostrar.
 
 !images/layouts.1.5.png(layouts)!
 
-*Vista:* Selecciona entre las vistas disponibles para este tipo de contenido.
+*Vista:* Selecciona entre las [[Vistas]] disponibles para este tipo de contenido.
 
-*Contenido:*  Selecciona el contenido especifico del tipo de contenido seleccionado. 
+*Contenido:*  Define el contenido específico del _tipo_ de contenido seleccionado. 
