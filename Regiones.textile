@@ -7,7 +7,7 @@ Las _Regiones_ del sitio son definidas en el archivo de configuración del Tema 
 * Newsletter
 * Vacío
 
-En el archivo == __init__.py == veremos la siguiente información:
+En el archivo ==__init__.py== veremos la siguiente información:
 
 bc. layout_templates = {
     'layout_two_columns_left.html':
