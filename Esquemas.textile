@@ -35,7 +35,7 @@ Aquí tendremos dos priemeras opciones.
 
 *Plantilla:* Define qué plantilla es usada para ese Esquema. Las plantillas están definidas en el archivo de configuración del Tema en el archivo __init__.py. 
 
-bc.layout_templates = {
+bc. layout_templates = {
     'layout_two_columns_left.html':
         {
         'verbose_name': _('Two columns Left'),
