@@ -1,3 +1,14 @@
+Las _Regiones_ del sitio son definidas en el archivo de configuración del Tema en el archivo == __init__.py ==. Por defecto, el tema Cyclope-Bootstrap trae las siguientes regiones configuradas.
+
+* Una columna
+* Dos columnas izquierda
+* Dos columnas derecha
+* Tres columnas
+* Newsletter
+* Vacío
+
+En el archivo == __init__.py == veremos la siguiente información:
+
 bc. layout_templates = {
     'layout_two_columns_left.html':
         {
@@ -55,18 +66,18 @@ bc. layout_templates = {
          },
 }
 
-Aquí lo importante es indicarle a CyclopeCMS en que región queremos ubicar la vista. 
+Cada una de estas regiones puede contener contenido que se agregar desde [[Esquemas]]. Sólo para situarnos veremos las regiones que vienen configuradas por defecto.
 
-Encabezado: Es el encabezado de nuestro sitio web. Donde se encuentra normalmente nuestro logo principal que identifica el sitio y el menú principal entre otros elementos.
+*Encabezado:* Es el encabezado de nuestro sitio web. Donde se encuentra normalmente nuestro logo principal que identifica el sitio y el menú principal entre otros elementos.
 
-Izquierda: Es la columna de la izquierda de nuestra web que puede incluir varios tipos de vista.
+*Izquierda:* Es la columna de la izquierda de nuestra web que puede incluir varios tipos de vista.
 
-Arriba:  Es el espacio superior que 
+*Arriba:*  Es el espacio superior que 
 
-Bloque de contenido: Es la parte principal de nuestro sitio web donde se muestra en detalle nuestros contenidos.
+*Bloque de contenido:* Es la parte central de nuestro sitio web y se define desde el [[Ítems de Menú]] _inicio_.
 
-Abajo: 
+*Abajo:*
 
-Derecha: Es la columna de la derecha de nuestra web que puede incluir varios tipos de vista
+*Derecha:* Es la columna de la derecha de nuestra web que puede incluir varios tipos de vista
 
-Pie de página: Es el footer de nuestro sitio web, donde normalmente va información de la organización.
+*Pie de página:* Es el footer de nuestro sitio web, donde normalmente va información de la organización.
