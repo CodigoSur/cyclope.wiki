@@ -45,15 +45,14 @@ h2. Capítulo 4: Contenidos
 ** 4.1.6 [[Ventana Multimedia]]
 
 * 4.2 Biblioteca Multimedia
-** 4.2.1 [[Biblioteca Multimedia]]
-** 4.2.2 [[Imágenes]]
-** 4.2.3 [[Videos]]
-** 4.2.4 [[Documentos]]
-** 4.2.5 [[Pistas de sonido]]
-** 4.2.6 [[Archivos]]
-** 4.2.7 [[Contenido Externo]]
-** 4.2.8 [[Flash]]
-** 4.2.9 [[Explorador de archivos]]
+** 4.2.1 [[Imágenes]]
+** 4.2.2 [[Videos]]
+** 4.2.3 [[Documentos]]
+** 4.2.4 [[Pistas de sonido]]
+** 4.2.5 [[Archivos]]
+** 4.2.6 [[Contenido Externo]]
+** 4.2.7 [[Flash]]
+** 4.2.8 [[Explorador de archivos]]
 
 * 4.3 Autorías y Fuentes
 ** 4.3.1 [[Autorías]]
