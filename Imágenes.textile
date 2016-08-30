@@ -81,6 +81,7 @@ Tenemos en nuestro visor subido la imágen, necesitamos dar clic en selecciona, 
 !images/cap-4/imagen-4.png(Imagen)!
 
 h2. Categorizaciones
+
 Para asignarle categorías a su video haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
 Puede ver aquí el detalle de [[Cómo categorizar contenidos]]
 
