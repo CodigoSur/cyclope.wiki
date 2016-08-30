@@ -1,4 +1,4 @@
-Las _Regiones_ del sitio son definidas en el archivo de configuración del Tema en el archivo == __init__.py ==. Por defecto, el tema Cyclope-Bootstrap trae las siguientes regiones configuradas.
+Las _Regiones_ del sitio son definidas en el archivo de configuración del Tema en el archivo ==__init__.py==. Por defecto, el tema Cyclope-Bootstrap trae las siguientes regiones configuradas.
 
 * Una columna
 * Dos columnas izquierda
