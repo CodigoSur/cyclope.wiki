@@ -62,3 +62,5 @@ Una vez hacemos clic en el +, se nos desplegarán más abajo las siguientes opci
 h2. Editar Esquemas
 
 Si queremos podemos editar los esquemas. Una vez que tenemos varios contenidos agregados en el Esquema, se listarán en su Región correspondiente. Si queremos cambiar el orden de los elementos, podemos arrastarlos para arriba y para abajo dento de su región. Así mismo si queremos borrarlos, podemos hacer clic en la x.  
+
+!images/cap-2/esquemas-4.png(esquemas)!
