@@ -33,7 +33,7 @@ Aquí tendremos dos priemeras opciones.
 
 *Nombre:* Define el nombre con el que se mostrará el Esquema. 
 
-*Plantilla:* Define qué plantilla es usada para ese Esquema. Las plantillas están definidas en el archivo de configuración del Tema en el archivo __init__.py. 
+*Plantilla:* Define qué plantilla es usada para ese Esquema. Las plantillas están definidas en el archivo de configuración del Tema en el archivo __init__.py. Es en este archivo dónde se define el nombre de cada Plantilla, así cómo las [[Regiones]] que contiene. El tema que uses, ya tendrá configuradas sus regiones, así que no deberías crear regiones nuevas ni cambiar la configuración de los Esquemas. 
 
 bc. layout_templates = {
     'layout_two_columns_left.html':
