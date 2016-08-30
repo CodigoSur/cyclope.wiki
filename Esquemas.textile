@@ -9,15 +9,15 @@ Por defecto, el tema Cyclope-Bootstrap trae las siguientes Plantillas creadas.
 * Newsletter
 * Vacío
 
-!images/cap-2/default-layouts.png(default layouts)!
+!images/cap-2/default-layouts.png(esquemas)!
 
 Puedes ver el documento [[Regiones]] para ver en detalle cómo funcionan las regiones del sitio. Así mismo puedes ver los diferentes tipos de [[Vistas]] existentes en CyclopeCMS.
 
 h2. Crear o modificar Esquemas
 
-Para configurar un esquema tenemos que ubicarnos en estructura del sitio y clic en esquemas.
+Para configurar un esquema tenemos que ubicarnos en el Dashboard de Cyclope CMS _Estructura > Esquemas_
 
-!images/layouts.1.1.png(layouts)!
+!images/cap-2/esquemas-0.png(esquemas)!
 
 Luego hacemos click en cambiar y seleccionamos el esquema que queremos modificar o creamos uno nuevo. Como ejemplo usaremos ThreeColumns.
 
