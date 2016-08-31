@@ -64,12 +64,12 @@ Ahora se te muestra una nueva ventana con el visor de archivos, aquí veras imag
 
 img-Cap-4.2.2.9
 
-Ahora la ventana navega a la dirección donde seleccionar o subir el documento. Clic en examinar, seleccionas el documento en tu computadora local. 
+La ventana navega a la dirección donde seleccionar o subir el documento. Clic en examinar, seleccionas el documento en tu computadora local. 
 img-Cap-4.2.2.10
 
 Aquí los formatos de los documentos que puedes subir (.odt, .docx, .pdf, .doc, .rtf, .txt, .ods, .xls, .xlsx, .csv, .ppt, .pptx)
 
-Ahora nos ubicamos al final de la ventana y clic en subir, luego en guardar. 
+Nos ubicamos al final de la ventana y clic en subir, luego en guardar. 
 
 Ahora la ventana vuelve al visor de archivos. 
 
