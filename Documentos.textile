@@ -81,7 +81,7 @@ img-Cap-4.2.4.3
 
 h2. Categorizaciones
 
-Para asignarle categorías a su imagen haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
+Para asignarle categorías a su documento haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
 Puede ver aquí el detalle de [[Cómo categorizar contenidos]].
 
 Finalmente, para guardar el vídeo Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
