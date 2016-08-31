@@ -20,7 +20,7 @@ Se puede ingresar la fecha de tres formas:
 * *Haciendo clic en el botón hoy.*
 * *Clic en el icono calendario y seleccionar la fecha.*
 
-img-Cap-4.2.2.3
+!images/cap-4/fecha-1.png(Fecha)!
 
 Ingresar la hora:
 
@@ -28,11 +28,11 @@ Ingresar la hora:
 * *Haciendo clic en el botón ahora.*
 * *Clic en el icono del reloj  y seleccionar entre las diferentes opciones.*
 	
-img-Cap-4.2.2.4
+!images/cap-4/fecha-2.png(Fecha)!	
 
 *Permitir comentarios:* Pueden comentar tus documentos si tu lo permites, aquí tienes tres opciones. 
 
-img-Cap-4.2.2.5
+!images/cap-4/comentario-1.png(Comentario)!	
 
 * *Por defecto:* Esto dependerá de la configuración global de tu sitio, si esta activa la opción habilitado tomara por  defecto para todos tus vídeos esa configuración.
 * *Habilitado:* Permitirás comentarios en tus vídeos.
@@ -40,7 +40,7 @@ img-Cap-4.2.2.5
 
 *Autoría:* permite tres opciones 
 
-img-Cap-4.2.2.6
+!images/cap-4/autoria-1.png(Autoria)!	
 
 * *Autoría:* Muestra el nombre del autor (a) del documento. 	
 Mostrar user si el campo autoría esta vacío: Aparecerá como autor del documento por el usuario que esta registrado en ese momento en el sitio web.
@@ -49,7 +49,7 @@ Mostrar user si el campo autoría esta vacío: Aparecerá como autor del documen
 * *Fuente:* Es recomendado cuando tomamos un documento  de otro sitio y queremos mostrar el nombre y el vinculo del sitio para mostrar su fuente, para agregar la fuente clic en el símbolo +.
 Ingresamos el nombre y el enlace, luego clic en botón guardar.
 
-img-Cap-4.2.2.7
+!images/cap-4/fuente-1.png(Fuente)!	
 
 *Descripción:* Es una pequeña descripción acerca de tu documento o si deseas poner una nota que contenga mayor información lo puedes también hacer.
 
@@ -58,14 +58,16 @@ Clic en la lupa y luego seleccionar o subir la imagen con el visor de archivos.
 
 *Documento:* Aquí directamente es el campo donde subes tu documento. 
 Para esto clic en la lupa 
+
 img-Cap-4.2.2.8
 
 Ahora se te muestra una nueva ventana con el visor de archivos, aquí veras imagenes, videos, audios etc. Nosotros necesitamos hacer clic en subir.
 
-img-Cap-4.2.2.9
+!images/cap-4/visor-1.png(Visor de archivos)!
 
 La ventana navega a la dirección donde seleccionar o subir el documento. Clic en examinar, seleccionas el documento en tu computadora local. 
-img-Cap-4.2.2.10
+
+!images/cap-4/visor-2.png(Visor de archivos)!
 
 Aquí los formatos de los documentos que puedes subir (.odt, .docx, .pdf, .doc, .rtf, .txt, .ods, .xls, .xlsx, .csv, .ppt, .pptx)
 
@@ -77,8 +79,10 @@ Tenemos en nuestro visor subido el documento, necesitamos dar clic en selecciona
 
 img-Cap-4.2.4.3
 
-Para asignarle categorías a su documento haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
-El subpanel “Categorizaciones” se explica en detalle en la sección ¿Cómo determinar en qué lugar del sitio aparecerá mi documento?.
+h2. Categorizaciones
+
+Para asignarle categorías a su imagen haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
+Puede ver aquí el detalle de [[Cómo categorizar contenidos]].
 
 Finalmente, para guardar el vídeo Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
    * *Grabar y añadir otro:* Guarda el contenido y abre un nuevo formulario vacío.
@@ -87,8 +91,12 @@ Finalmente, para guardar el vídeo Ud. dispone de tres opciones. En la parte inf
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 
-img-Cap-4.2.4.4
+!images/cap-2/guardar.png(Guardar)!
 
+h2. Video-tutorial
 
-Vídeo relacionado: https://youtu.be/zQlup2GA-lM
+Si bien el video tutorial usa antiguas versiones de CyclopeCMS, podría ser de ayuda, ya que la base del funcionamiento es la misma, nada más cambia el diseño visual del frontend. 
 
+Link al video: "https://youtu.be/zQlup2GA-lM":https://youtu.be/zQlup2GA-lM
+
+ 
