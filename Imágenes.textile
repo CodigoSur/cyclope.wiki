@@ -87,9 +87,9 @@ Puede ver aquí el detalle de [[Cómo categorizar contenidos]].
 
 Finalmente, para guardar la imagen Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
 
-* *Grabar y continuar editando Guarda el contenido sin cerrar el formulario.*
-* *Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.*
-* *Guardar Guarda el contenido y vuelve a la sección artículos para modificar.*
+* *Grabar y añadir otro:* Guarda el contenido y abre un nuevo formulario vacío.
+* *Grabar y continuar editando:* Guarda el contenido sin cerrar el formulario.
+* *Guardar:* Guarda el contenido y vuelve a la sección artículos para modificar.
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 
