@@ -82,7 +82,7 @@ Tenemos en nuestro visor subido la imágen, necesitamos dar clic en selecciona, 
 
 h2. Categorizaciones
 
-Para asignarle categorías a su video haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
+Para asignarle categorías a su imagen haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
 Puede ver aquí el detalle de [[Cómo categorizar contenidos]].
 
 Finalmente, para guardar la imagen Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
