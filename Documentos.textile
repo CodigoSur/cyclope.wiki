@@ -1,10 +1,10 @@
 Para subir un documento a tu sitio haz clic en agregar dentro de la opción Documentos
 
-img-Cap-4.2.4.1
+!images/cap-4/documento-1.png(Documento)!
 
 Se despliega el formulario para las diferentes opciones de tu documento.
 
-img-Cap-4.2.4.2
+!images/cap-4/documento-2.png(Formulario)!
 
 *Nombre:* Es el titulo de tu documento.
 
@@ -59,8 +59,6 @@ Clic en la lupa y luego seleccionar o subir la imagen con el visor de archivos.
 *Documento:* Aquí directamente es el campo donde subes tu documento. 
 Para esto clic en la lupa 
 
-img-Cap-4.2.2.8
-
 Ahora se te muestra una nueva ventana con el visor de archivos, aquí veras imagenes, videos, audios etc. Nosotros necesitamos hacer clic en subir.
 
 !images/cap-4/visor-1.png(Visor de archivos)!
@@ -77,7 +75,7 @@ Ahora la ventana vuelve al visor de archivos.
 
 Tenemos en nuestro visor subido el documento, necesitamos dar clic en selecciona, como es un documento  observa que solo aparece con la opción selecciona los archivos que son tipo documento.
 
-img-Cap-4.2.4.3
+!images/cap-4/documento-3.png(Selección documento)!
 
 h2. Categorizaciones
 
