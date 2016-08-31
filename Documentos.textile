@@ -1,3 +1,5 @@
+Para subir un documento a tu sitio tienes dos formas de hacerlo. Desde aquí veremos la tradicional agregando el contenido vía la opción de documento de la biblioteca multimedia, pero también es posible agregar ciertos contenidos desde la nueva [[Ventana Multimedia]]. 
+
 Para subir un documento a tu sitio haz clic en agregar dentro de la opción Documentos
 
 !images/cap-4/documento-1.png(Documento)!
@@ -71,7 +73,7 @@ Aquí los formatos de los documentos que puedes subir (.odt, .docx, .pdf, .doc, 
 
 Nos ubicamos al final de la ventana y clic en subir, luego en guardar. 
 
-Ahora la ventana vuelve al visor de archivos. 
+La ventana vuelve al visor de archivos. 
 
 Tenemos en nuestro visor subido el documento, necesitamos dar clic en selecciona, como es un documento  observa que solo aparece con la opción selecciona los archivos que son tipo documento.
 
