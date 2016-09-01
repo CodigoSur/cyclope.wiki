@@ -17,9 +17,9 @@ Se despliega el formulario para las diferentes opciones de tu pista de audio.
 *Fecha de creación:* Recoge la fecha y hora en que se crea el contenido de tu pista de sonido en el sitio web. Esta se muestra después de la descripción de la pista de audio. Si modificas el formulario de  vídeo esta fecha cambiara como ultima modificación.
 
 Se puede ingresar la fecha de tres formas:
-*Manualmente 
-*Haciendo clic en el botón hoy.
-*Clic en el icono calendario y seleccionar la fecha.
+* *Manualmente* 
+* *Haciendo clic en el botón hoy.*
+* *Clic en el icono calendario y seleccionar la fecha.*
 
 !images/cap-4/fecha-1.png(Fecha)!
 
