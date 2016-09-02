@@ -34,7 +34,7 @@ Ingresar la hora:
 
 *Permitir comentarios:* Pueden comentar tus archivos si tu lo permites, aquí tienes tres opciones. 
 
-img-Cap-4.2.2.5
+!images/cap-4/comentario-1.png(Fecha)!	
 
 * *Por defecto:* Esto dependerá de la configuración global de tu sitio, si esta activa la opción habilitado tomara por  defecto para todos tus archivos esa configuración.
 * *Habilitado:* Permitirás comentarios en tus archivos.
