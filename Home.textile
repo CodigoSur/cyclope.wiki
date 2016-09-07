@@ -4,3 +4,4 @@ Aquí puedes encontrar:
 
 ** [[Guía de instalación]]
 ** [[Manual de Uso CyclopeCMS]]
+** [[Crea tu propio tema]]
