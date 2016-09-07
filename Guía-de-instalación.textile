@@ -4,12 +4,12 @@ Primero creamos un directorio de trabajo donde vamos a instalar cyclope. En esta
 
 Desde una consola:
 
-@$ mkdir cyclope
-$ cd cyclope@
+@$ mkdir cyclope@
+@$ cd cyclope@
 
 Luego descargamos el instalador y lo ejecutamos:
 
-@[/home/miusuario/cyclope $] wget /cyclope/raw-file/tip/installer && chmod +x installer; ./installer@
+@$ wget /cyclope/raw-file/tip/installer && chmod +x installer; ./installer@
 
 El instalador crea un ambiente virtual (virtualenv) en el directorio cyclope_workenv e instala Cyclope y sus depenendencias dentro del mismo. Listo!
 
@@ -20,13 +20,13 @@ Dependencias: mercurial, git y PIL (python-imaging en debian)
 
 Instalar en un virtualenv con:
 
-bc. $ pip install cyclope3
+@$ pip install cyclope3@
 
 h4. Virtualenv
 
 Para trabajar con Cyclope desde la consola siempre necesitamos activar el virtualenv:
 
-bc. [/home/miusuario/cyclope $] source cyclope_workenv/bin/activate
+@$ source cyclope_workenv/bin/activate@
 
 
 h4. Crear un sitio Demo
@@ -34,7 +34,7 @@ h4. Crear un sitio Demo
 
 Simplemente ejecutando el comando:
 
-bc. [/home/miusuario/cyclope $] cyclopedemo miproyecto
+@$ cyclopedemo miproyecto@
 
 se creara un proyecto de demostración listo para usar. Aconsejamos empezar siempre
 utilizando el sitio demo para familiarizarse con Cyclope, inclusive puedes crear
@@ -46,7 +46,7 @@ h4. Crear un proyecto nuevo
 
 Ejecutar:
 
-bc. [/home/miusuario/cyclope $] cyclopeproject miproyecto
+@$ cyclopeproject miproyecto@
 
 y seguir los pasos que aparecen en pantalla. Este proyecto está totalmente vacío
 así que desde aquí puedes diseñar el sitio desde cero. Desaconsejamos este método
@@ -57,32 +57,32 @@ h4. Correr Cyclope
 
 Para correr cyclope, recuerda que tu entorno virtual de cyclope debe estar activado:
 
-bc. [/home/miusuario/cyclope $] source cyclope_workenv/bin/activate
+@$ source cyclope_workenv/bin/activate@
 
 Luego simplemente
 
-bc. [/home/miusuario/cyclope $] cd miproyecto
-[/home/miusuario/cyclope/miproyecto $] python manage.py runserver
+@ $ cd miproyecto@
+@$ python manage.py runserver@
 
 Esto lanza el servidor de desarrollo para cyclope.
 
 A esta altura deberías poder ver el sitio de demo navegando a la dirección:
 
-bc. http://localhost:8000/
+@http://localhost:8000/@
 
 El sitio de administración estará disponible en la ubicación:
 
-bc. http://localhost:8000/admin
+@http://localhost:8000/admin@
 
 Y las credenciales de administración son:
 
-bc. nombre de acceso: admin
-contraseña: password
+@nombre de acceso: admin@
+@contraseña: password@
 
 Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas presionando las teclas _Ctrl+C_. 
 Para desactivar el entorno de pruebas, usarás el comando:
 
-bc. [/home/miusuario/cyclope/miproyecto $] deactivate
+@$ deactivate@
 
 Cada vez que desees volver a utilizar el proyecto de demostración, necesitarás ejecutar los siguientes pasos:
 
