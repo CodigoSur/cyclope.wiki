@@ -4,8 +4,8 @@ Primero creamos un directorio de trabajo donde vamos a instalar cyclope. En esta
 
 Desde una consola:
 
-bc. [/home/miusuario $] mkdir cyclope
-[/home/miusuario $] cd cyclope
+@$ mkdir cyclope
+$ cd cyclope@
 
 Luego descargamos el instalador y lo ejecutamos:
 
