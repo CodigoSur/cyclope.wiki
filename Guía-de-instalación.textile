@@ -91,3 +91,30 @@ bc. [/home/miusuario/cyclope $] source cyclope_workenv/bin/activate
 [/home/miusuario/cyclope/miproyecto $] python manage.py runserver
 
 Ya tienes tu Cyclope instalado! Puedes continuar aprendiendo siguiendo las demás guías en el área de documentación.
+
+h2. Para iniciar tu propio sitio
+
+Cyclope cuenta con un comando para iniciar proyectos. Deberás ubicarte en el directorio donde quieres que se cree la carpeta de tu proyecto y ejecutarlo. 
+
+Por ejemplo (siempre con tu entorno virtual activado).
+
+bc. $ cd /var/www
+$ cyclopeproject mi_sitio
+
+El nombre del proyecto debe ser un nombre que Python pueda entender como nombre de un módulo, por lo tanto no podrá contener espacios, signos de puntuación ni caracteres especiales. Si necesitas usar el nombre del sitio con el que estarás trabajando, te recomendamos crear un directorio para "envolver" el proyecto, por ejemplo: /var/www/mi_sitio.org y entonces ahí dentro ejecutar el comando cyclopeproject mi_proyecto.
+
+Después de ejecutar este comando deberás ingresar a la carpeta resultante y crear la base de datos inicial
+
+bc. $ cd mi_sitio
+$ ./manage.py syncdb
+$ ./manage.py migrate
+
+Una vez completado este paso puedes correr el servidor de desarrollo
+
+bc. $ ./manage.py runserver
+
+y acceder a tu sitio en http://localhost:8000
+
+En otro artículo explicaremos cómo comenzar tu propio tema local...
+
+Por cualquier error o problema con estas instrucciones, por favor déjanos un comentario.
