@@ -9,7 +9,7 @@ bc. [/home/miusuario $] mkdir cyclope
 
 Luego descargamos el instalador y lo ejecutamos:
 
-bc. [/home/miusuario/cyclope $] wget /cyclope/raw-file/tip/installer && chmod +x installer; ./installer
+@[/home/miusuario/cyclope $] wget /cyclope/raw-file/tip/installer && chmod +x installer; ./installer@
 
 El instalador crea un ambiente virtual (virtualenv) en el directorio cyclope_workenv e instala Cyclope y sus depenendencias dentro del mismo. Listo!
 
