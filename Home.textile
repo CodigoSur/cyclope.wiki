@@ -1,0 +1,5 @@
+Te damos la bienvenida a la Documentación de CyclopeCMS
+
+Aquí puedes encontrar:
+** Guía de instalación
+** Manual de Uso de CyclopeCMS
