@@ -31,7 +31,7 @@ Finalmente, para guardar el autor Ud. dispone de tres opciones. En la parte infe
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 
-!images/cap-4/guardar.png(guardar)!
+!images/cap-2/guardar.png(guardar)!
 
 Aquí tiene ud una visualización de un autor creado.
 
