@@ -6,7 +6,7 @@ Primero clic Autorías y Fuentes, clic en agregar
 
 Nos despliega el formulario de autorías y fuentes
 
-!images/cap-4/fuentes-2.png(Formulario Fuente)
+!images/cap-4/fuentes-2.png(Formulario Fuente)!
 
 *Nombre:* Detallamos el nombre de la organización o autor(a).
 
