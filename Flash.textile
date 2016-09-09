@@ -60,7 +60,7 @@ Ingresamos el nombre y el enlace, luego clic en botón guardar.
 
 Para esto clic en la lupa 
 
-!image/cap-4/flash-3.png(Subir flash)!
+!images/cap-4/flash-3.png(Subir flash)!
 
 Ahora se te muestra una nueva ventana con el visor de archivos, aquí veras imagenes, videos, audios etc. Nosotros necesitamos hacer clic en subir.
 
