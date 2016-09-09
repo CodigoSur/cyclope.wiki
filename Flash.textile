@@ -76,7 +76,7 @@ Ahora la ventana vuelve al visor de archivos.
 
 Tenemos en nuestro visor subido el archivo, necesitamos dar clic en selecciona, como es una una animación flash  observa que solo aparece con la opción selecciona los archivos que son tipo flash.
 
-!images/cap-4/flash-4.png(Seleccionar archivo flash)
+!images/cap-4/flash-4.png(Seleccionar archivo flash)!
 
 *Imagen:* Aquí se puede incluir una imagen que acompañe a tu animación. 
 
