@@ -13,10 +13,8 @@ Nos despliega el formulario de autorías y fuentes
 *Enlace:* Aquí pegamos la dirección o el nombre del sitio web de la fuente.
 
 Finalmente, para guardar la fuente creada Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
-* *Grabar y continuar editando* Guarda el contenido sin cerrar el formulario.
 * *Grabar y añadir otro:* Guarda el contenido y abre un nuevo formulario vacío.
+* *Grabar y continuar editando* Guarda el contenido sin cerrar el formulario.
 * *Guardar:* Guarda el contenido y vuelve a la sección del dashboard para modificar o agregar otra fuente.
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
-
-!images/cap-2/guardar.png(Guardar)!
