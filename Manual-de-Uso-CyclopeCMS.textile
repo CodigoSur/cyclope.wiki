@@ -1,0 +1,81 @@
+El Manual de Uso CyclopeCMS está basado en los diferentes paneles presentes en el "Dashboard de CyclopeCMS":#user-content-imagen-de-referencia. 
+
+Puedes ver la tabla de contenidos para localizar rápidamente una explicación.
+
+h1. Tabla de contenidos
+
+h2. Capítulo 1: Introducción
+
+* 1.1 [[Qué es CyclopeCMS]]
+* 1.2 [[Cómo acceder al área de administración del sitio]]
+
+h2. Capítulo 2: Estructura del sitio
+
+* 2.1 Colecciones y Categorías
+** 2.1.1 [[Colecciones]]
+** 2.1.2 [[Categorías]]
+** 2.1.3 [[Cómo categorizar contenidos]]
+
+* 2.2 Menús e ítems de Menú
+** 2.2.1 [[Menús]]
+** 2.2.2 [[Ítems de Menú]]
+
+* 2.3 Esquemas
+** 2.3.1 [[Esquemas]]
+** 2.3.2 [[Regiones]]
+
+* 2.4 [[Vistas]]
+
+h2. Capítulo 3: Configuración Global
+
+* 3.1 [[Configuración del sitio]]
+* 3.2 [[Diseño]]
+* 3.3 [[Formulario de Contacto]]
+
+h2. Capítulo 4: Contenidos
+
+* 4.1 Principal
+** 4.1.1 [[Artículos]]
+** 4.1.2 [[Páginas Estáticas]]
+** 4.1.3 [[BloqueHTML]]
+** 4.1.4 [[Diferencias entre artículos y páginas estáticas]]
+** 4.1.5 [[El lenguaje de marcado Textile]]
+** 4.1.6 [[Ventana Multimedia]]
+
+* 4.2 Biblioteca Multimedia
+** 4.2.1 [[Imágenes]]
+** 4.2.2 [[Videos]]
+** 4.2.3 [[Documentos]]
+** 4.2.4 [[Pistas de sonido]]
+** 4.2.5 [[Archivos]]
+** 4.2.6 [[Contenido Externo]]
+** 4.2.7 [[Flash]]
+** 4.2.8 [[Explorador de archivos]]
+
+* 4.3 Autorías y Fuentes
+** 4.3.1 [[Autorías]]
+** 4.3.2 [[Fuentes]]
+
+* 4.4 Comentarios
+** 4.4.1 [[Comentarios]]
+
+h2. Capítulo 5: Complementos
+
+* 5.1 [[Boletín]]
+* 5.2 [[Formularios]]
+* 5.3 [[Encuestas]]
+* 5.4 [[Foros]]
+* 5.5 [[Sindicación]]
+* 5.6 [[Contactos]]
+
+h2. Capítulo 6: Avanzado
+
+* 6.1 Permisos
+** 6.1.1 [[Grupos]]
+** 6.1.2 [[Personas]]
+
+* 6.2 [[Sitio]]
+
+h2. Imagen de referencia
+
+!https://raw.githubusercontent.com/wiki/CodigoSur/cyclope/images/cyclopecms-dashboard-panels.png(paneles del dashboard)!

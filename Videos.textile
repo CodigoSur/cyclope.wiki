@@ -91,7 +91,7 @@ Finalmente, para guardar el vídeo Ud. dispone de tres opciones. En la parte inf
 
     * *Grabar y añadir otro* Guarda el contenido y abre un nuevo formulario vacío.    
     * *Grabar y continuar editando:* Guarda el contenido sin cerrar el formulario.
-    * *Guardar:* Guarda el contenido y vuelve a la sección artículos para modificar.
+    * *Guardar:* Guarda el contenido y vuelve a la sección biblioteca multimedia para modificar.
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 
