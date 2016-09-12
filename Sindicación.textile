@@ -37,16 +37,16 @@ Ahora nos despliega el siguiente formulario
 *Fecha de creación:* Recoge la fecha y hora en que se crea el contenido de tu rss en el sitio web. 
 
 Se puede ingresar la fecha de tres formas:
-* * Manualmente 
-* * Haciendo clic en el botón hoy.
-* * Clic en el icono calendario y seleccionar la fecha.
+* Manualmente 
+* Haciendo clic en el botón hoy.
+* Clic en el icono calendario y seleccionar la fecha.
 
 !images/cap-4/fecha-1.png(Fecha)!
 
 *Ingresar la hora:*
-* *Manualmente 
-* *Haciendo clic en el botón ahora.
-* *Clic en el icono del reloj  y seleccionar entre las diferentes opciones.
+* Manualmente 
+* Haciendo clic en el botón ahora.
+* Clic en el icono del reloj  y seleccionar entre las diferentes opciones.
 	
 !images/cap-4/fecha-2.png(Fecha)!	
 
