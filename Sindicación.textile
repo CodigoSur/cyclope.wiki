@@ -18,7 +18,7 @@ Ahora nos despliega el siguiente formulario
 
 *Por defecto mostrar solo los títulos:* Muestra solo los títulos del rss, si no esta activa esta opción mostrará el titulo con el detalle del rss.
 
-*Datos de publicación*
+*Datos de publicación:* Al hacer click en datos de publicación se nos despliega el siguiente formulario.
 
 !images/cap-5/sindicacion-3.png(Publicación)!
 
