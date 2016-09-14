@@ -312,6 +312,7 @@ En esta vista solo se vera la imagen y el titulo del articulo en una lista verti
 !images/cap-2/153.png(Vista de lista de artículos)! 
 
 h3. Lista de resúmenes de artículos.
+
 Esta vista permite ver un listado de artículos mostrando su imagen (si la tiene), nombre, pre-titulo y una breve descripción. Para seleccionarla se realiza el siguiente procedimiento:
 
 Para seleccionar la vista el usuario puede ir a menú ítem o esquemas, luego escoge: 
