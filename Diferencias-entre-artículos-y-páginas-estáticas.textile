@@ -1,10 +1,8 @@
 Un “Artículo” muestra más tipos de información que una “Página Estática”.
 
-Iconos de Artículos y Paginas estáticas.
-
 Los dos pueden cumplir funciones similares, sin embargo, una “Página Estática” servirá para poner un texto de bienvenida en nuestra web, o poner información institucional que actualizaremos muy esporádicamente.
 
-Img-Cap-4.4.1
+!images/cap-4/img-Cap-4.4.1.png(Diferencias entre páginas estaticas y artículos)!
 
 Los “Artículos” permiten ingresar pretítulo, título, descripción, autorías, fuentes, fecha y el texto propio del artículo, mientras que en las “Páginas Estáticas”, los únicos dos campos que se muestran son descripción y texto, dentro del cual se especifica el título, resaltándolo al ponerle la etiqueta H1.
 

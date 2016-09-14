@@ -1,0 +1,102 @@
+Para subir un documento a tu sitio tienes dos formas de hacerlo. Desde aquí veremos la tradicional agregando el contenido vía la opción de documento de la biblioteca multimedia, pero también es posible agregar ciertos contenidos desde la nueva [[Ventana Multimedia]]. 
+
+Para subir un documento a tu sitio haz clic en agregar dentro de la opción Documentos
+
+!images/cap-4/documento-1.png(Documento)!
+
+Se despliega el formulario para las diferentes opciones de tu documento.
+
+!images/cap-4/documento-2.png(Formulario)!
+
+*Nombre:* Es el titulo de tu documento.
+
+*Slug:* Hace referencia al título de un documento en el que serán sustituidos los espacios en blanco por guiones. Explicado en como publicar un articulo.
+
+*Publicar:* Debe estar seleccionados si quieres ver tu documento en tu sitio.
+
+*Fecha de creación:* Recoge la fecha y hora en que se crea el contenido de tu documento en el sitio web. Esta se muestra después de la descripción del documento. Si modificas el formulario de el documento esta fecha cambiara como ultima modificación.
+
+Se puede ingresar la fecha de tres formas:
+
+* *Manualmente* 
+* *Haciendo clic en el botón hoy.*
+* *Clic en el icono calendario y seleccionar la fecha.*
+
+!images/cap-4/fecha-1.png(Fecha)!
+
+Ingresar la hora:
+
+* *Manualmente*
+* *Haciendo clic en el botón ahora.*
+* *Clic en el icono del reloj  y seleccionar entre las diferentes opciones.*
+	
+!images/cap-4/fecha-2.png(Fecha)!	
+
+*Permitir comentarios:* Pueden comentar tus documentos si tu lo permites, aquí tienes tres opciones. 
+
+!images/cap-4/comentario-1.png(Comentario)!	
+
+* *Por defecto:* Esto dependerá de la configuración global de tu sitio, si esta activa la opción habilitado tomara por  defecto para todos tus vídeos esa configuración.
+* *Habilitado:* Permitirás comentarios en tus vídeos.
+* *Deshabilitado:* No podrán comentar tus .
+
+*Autoría:* permite tres opciones 
+
+!images/cap-4/autoria-1.png(Autoria)!	
+
+* *Autoría:* Muestra el nombre del autor (a) del documento. 	
+Mostrar user si el campo autoría esta vacío: Aparecerá como autor del documento por el usuario que esta registrado en ese momento en el sitio web.
+* *Por defecto:* Este campo selecciona una de las dos opciones anteriores dependiendo la configuración global del sitio si mostrar autoría o mostrar user.
+
+* *Fuente:* Es recomendado cuando tomamos un documento  de otro sitio y queremos mostrar el nombre y el vinculo del sitio para mostrar su fuente, para agregar la fuente clic en el símbolo +.
+Ingresamos el nombre y el enlace, luego clic en botón guardar.
+
+!images/cap-4/fuente-1.png(Fuente)!	
+
+*Descripción:* Es una pequeña descripción acerca de tu documento o si deseas poner una nota que contenga mayor información lo puedes también hacer.
+
+*Imagen:* Aquí se puede incluir una imagen que acompañe al documento. 
+Clic en la lupa y luego seleccionar o subir la imagen con el visor de archivos.
+
+*Documento:* Aquí directamente es el campo donde subes tu documento. 
+Para esto clic en la lupa 
+
+Ahora se te muestra una nueva ventana con el visor de archivos, aquí veras imagenes, videos, audios etc. Nosotros necesitamos hacer clic en subir.
+
+!images/cap-4/visor-1.png(Visor de archivos)!
+
+La ventana navega a la dirección donde seleccionar o subir el documento. Clic en examinar, seleccionas el documento en tu computadora local. 
+
+!images/cap-4/visor-2.png(Visor de archivos)!
+
+Aquí los formatos de los documentos que puedes subir (.odt, .docx, .pdf, .doc, .rtf, .txt, .ods, .xls, .xlsx, .csv, .ppt, .pptx)
+
+Nos ubicamos al final de la ventana y clic en subir, luego en guardar. 
+
+La ventana vuelve al visor de archivos. 
+
+Tenemos en nuestro visor subido el documento, necesitamos dar clic en selecciona, como es un documento  observa que solo aparece con la opción selecciona los archivos que son tipo documento.
+
+!images/cap-4/documento-3.png(Selección documento)!
+
+h2. Categorizaciones
+
+Para asignarle categorías a su documento haga click en “Agregar otra categorización“ en el subpanel “Categorizaciones“.
+Puede ver aquí el detalle de [[Cómo categorizar contenidos]].
+
+Finalmente, para guardar el vídeo Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
+   * *Grabar y añadir otro:* Guarda el contenido y abre un nuevo formulario vacío.
+   * *Grabar y continuar editando:* Guarda el contenido sin cerrar el formulario.
+   * *Guardar:* Guarda el contenido y vuelve a la sección biblioteca multimedia para modificar.
+
+Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
+
+!images/cap-2/guardar.png(Guardar)!
+
+h2. Video-tutorial
+
+Si bien el video tutorial usa antiguas versiones de CyclopeCMS, podría ser de ayuda, ya que la base del funcionamiento es la misma, nada más cambia el diseño visual del frontend. 
+
+Link al video: "https://youtu.be/zQlup2GA-lM":https://youtu.be/zQlup2GA-lM
+
+ 

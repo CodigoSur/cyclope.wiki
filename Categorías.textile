@@ -4,38 +4,43 @@ Por ejemplo, si nuestra “Colección” fuera Galería Multimedia (que permite 
 
 Además, las categorías, aparecen como etiquetas en el sitio al final de los contenidos.
 
-Crear/Editar una Categoría
+h2. Crear una Categoría
 
-Para crear una Categoría o Editar una existente, debe ingresar al Panel de Control de CyclopeCMS en la caja Estructura del Sitio, dónde dice Categorías.
+Para crear una Categoría debe ingresar al Dashboard de CyclopeCMS e ingresar en _Estructura del Sitio > Categorías_.
 
-IMG-Cap2-Categorias-1.png
+!images/cap-2/categorias-0.png(categorías)!
 
-Todas las Categorías deben estar asociadas a una Colección para poder crearse. Seleccione la Colección a dónde guardará su Categoría.
+Las siguientes opciones serán desplegadas:
 
-IMG-Cap2-Categorias-2.png
+!images/cap-2/categorias-1.png(categorías)!
 
-A continuación escriba el nombre que desea darle a la Categoría. 
+*Colección:* Todas las Categorías deben estar asociadas a una de las [[Colecciones]] para poder crearse. Seleccione la Colección a dónde pertenecerá su Categoría. Sólo una. 
 
-Si desea anidar la Categoría dentro de otra ya creada, puede utilizar la opción Padre.
+*Nombre:* escriba el nombre que desea darle a la Categoría. 
+
+*Padre:* Si desea anidar la Categoría dentro de otra ya creada, puede utilizar la opción Padre.
+
+h2. Información extra
 
 En el campo dónde dice Información Extra (mostrar) puedes hacer clic para acceder a opciones avanzadas. 
 
-Slug: todas las direcciones web (URL) de los contenidos que se publican en CyclopeCMS se forman con el título del contenido. Por ejemplo, el título en un artículo podría ser Manual básico de CyclopeCMS y su enlace sería: http://www.codigosur.org/article/manual-basico-de-cyclope/. El texto en negrita sería el slug que como verás es el título sin acentos, símbolos o espacios. Si quieres puedes poner uno a tu gusto, pero lo mejor es dejar en blanco ese casillero y Cyclope se encargará de rellenarlo automaticamente.
+!images/cap-2/categorias-2.png(categorías)!
 
-Activo:  Si Activo está seleccionado, el contenido será visible en el sitio web. 
+*Slug:* todas las direcciones web (URL) de los contenidos que se publican en CyclopeCMS se forman con el título del contenido. Por ejemplo, el título en un artículo podría ser Manual básico de CyclopeCMS y su enlace sería: http://www.codigosur.org/article/manual-basico-de-cyclope/. El texto en negrita sería el slug que como verás es el título sin acentos, símbolos o espacios. Si quieres puedes poner uno a tu gusto, pero lo mejor es dejar en blanco ese casillero y Cyclope se encargará de rellenarlo automaticamente.
 
-Descripción: Es la descripción de la categoría.
+*Activo:*  Si Activo está seleccionado, el contenido será visible en el sitio web. 
 
-Imagen: Una imagen para ilustra la categoría.
+*Descripción*: Es la descripción de la categoría.
 
-Permisos de la Categoría
+*Imagen:* Una imagen para ilustra la categoría.
 
-IMG-Cap2-Categorias-2.png
+h2. Permisos de la Categoría
 
-Si deseas que el contenido de esa categoría pueda ser editado o creado por otras personas usuarias del sitio, puedes darles permisos específicos a personas sin que sean admines del sitio. 
+!images/cap-2/categorias-3.png(categorías)!
 
+Si deseas que el contenido de esa categoría pueda ser editado o creado por otras personas usuarias del sitio, puedes darles permisos específicos a personas sin que sean _admins_ del sitio. 
 
-Video-tutorial
+h2. Video-tutorial
 
 Recomendamos como siempre verlo en “Pantalla Completa” y en 720 de resolución.
 URL para ver el video-tutorial: http://youtu.be/THc8pIvpQYU

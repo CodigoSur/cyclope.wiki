@@ -2,7 +2,7 @@ h1. Vistas
 
 CyclopeCMS puede decidir cómo mostrar una información en el frontend con el concepto de “Vistas” qué es justamente la forma de ver el detalle de un contenido o varios, agrupados de distintas formas.
 
-Cada contenido en CyclopeCMS tiene su propia “Vista” (en la mayoría de los casos hay más de una). Por ejemplo podemos mostrar los “Contenidos” de una “Categoría” como una “Lista de íconos” o “Lista jerarquizada” o “Lista de resúmenes” y cada una mostrará el mismo contenido presentado de una forma visual diferente. 
+Cada contenido en CyclopeCMS tiene su propia “Vista” (en la mayoría de los casos hay más de una). Por ejemplo podemos mostrar los “Contenidos” de una “Categoría” como una “Lista de iconos” o “Lista jerarquizada” o “Lista de resúmenes” y cada una mostrará el mismo contenido presentado de una forma visual diferente. 
 
 
 h2. Índice 
@@ -14,7 +14,7 @@ Este tipo de contenido comprende objetos de tipo media Library y solo pueden ser
 # Flash
 # Imagen
 # Pista de Sonido
-# Video
+# Vídeo
 # Archivo
 2.4.2 Vistas de Bloque HTML
 
@@ -22,7 +22,7 @@ h2. 2.4.1 Vistas de Media Library
 
 h3. Contenido Externo 
 
-Esta pensado para realizar una muestra de información proveniente de una fuente externa y mostrarla de forma local indicando la fuente original. Para saber mas de Contenido externo vaya a la seccion 4.2.7
+Esta pensado para realizar una muestra de información proveniente de una fuente externa y mostrarla de forma local indicando la fuente original. Para saber mas de Contenido externo vaya a la sección 4.2.7
 
 Configuración
 Para esto en la página de configuración del ítem de menú donde se desea que aparezca el contenido se selecciona:
@@ -50,18 +50,19 @@ De acá en adelante se muestran los contenidos que tenga asignado  o habilitados
 
 Por ejemplo se muestra una vista con un contenido externo a continuación
 
-!images/cap-2/Captura.png(Vista de un Contenido Externo)! 
+!images/cap-2/captura.png(Vista de un Contenido Externo)! 
 
 ---
 
 h3. Documentos
-Esta pensado para colocar un documento especifico que se quiere brindar al usuario, al subir este documento a la plataforma también se puede crear su descripción y otros atributos, para saber mas sobre la creación de documentos vaya a la sección *4.2.4 Documentos* 
+
+Esta pensado para colocar un documento especifico que se quiere brindar al usuario, al subir este documento a la plataforma también se puede crear su descripción y otros atributos, para saber mas sobre la creación de documentos vaya a la sección *4.2.4 Documentos*
 
 *Tipo: Documento
 *Vista: Vista detallada del documento
 *Objeto: __Contenido que quiere seleccionar__
 
-!images/cap-2/Sele163.png(Configuración Documento)!
+!images/cap-2/Sele164.png(Configuración Documento)!
 
 Finalmente se podrá observar que en la vista se muestra:
 # Titulo del contenido
@@ -80,7 +81,7 @@ De acá en adelante se muestran los contenidos que tenga asignado  o habilitados
 
 Por ejemplo se muestra a una vista de un documento que solo tiene en su configuración: nombre, el documento en cuestión, descripción y  categoría.
 
-!images/cap-2/Sele164.png(Vista de un Documento)! 
+!images/cap-2/Sele163.png(Vista de un Documento)! 
 
 ---
 
@@ -92,7 +93,7 @@ Esta pensado para colocar archivos de tipo flash dentro de la pagina, para conoc
 *Vista: Vista detallada de la película flash seleccionada
 *Objeto: __Contenido que quiere seleccionar__
 
-!images/cap-2/Sele163.png(Configuración Flash)!
+!images/cap-2/Sele165.png(Configuración Flash)!
 
 Finalmente se podrá observar que en la vista se muestra:
 # Titulo del contenido
@@ -178,7 +179,7 @@ De acá en adelante se muestran los contenidos que tenga asignado  o habilitados
 
 Por ejemplo se muestra a una vista de un objeto de tipo Imagen
 
-!images/cap-2/Sele169.png(Vista de una pista de sonido)! 
+!images/cap-2/sele169_2.png(Vista de una pista de sonido)! 
 
 ---
 
@@ -210,7 +211,7 @@ Finalmente se podrá observar que en la vista se muestra:
 
 Por ejemplo se muestra a una vista de un objeto de tipo Vídeo, con varios atributos configurados
 
-!images/cap-2/Sele172.png(Vista de un detalle de video)! 
+!images/cap-2/sele172_2.png(Vista de un detalle de video)! 
 
 ---
 
@@ -264,10 +265,10 @@ Este contenido sera entonces desplegado en la zona que el usuario elija. Por eje
 
 !images/cap-2/159.png(Bloques de html en dos columnas)! 
 
-Dado que es un bloque de contenido que toma e inserta código html cualquier tipo de contenido embebido puede ir en esta sección, incluyendo widgets de redes sociales, videos, etc. Por ejemplo si en vez de mostrar la imagen anterior quisiéramos mostrar un vídeo embebido solo tendríamos que modificar el bloque html.
+Dado que es un bloque de contenido que toma e inserta código html cualquier tipo de contenido embebido puede ir en esta sección, incluyendo widgets de redes sociales, vídeos, etc. Por ejemplo si en vez de mostrar la imagen anterior quisiéramos mostrar un vídeo embebido solo tendríamos que modificar el bloque html.
 
-!images/cap-2/160.png(!images/cap-2/158.png(Bloque html modificado)!
-y de igual manera se interpretaria el contenido por parte del navegador.
+!images/cap-2/160.png(Bloque html modificado)!
+y de igual manera se interpretaría el contenido por parte del navegador.
 
 !images/cap-2/161.png(Vista bloque html)! 
 
@@ -278,9 +279,10 @@ Es importante resaltar que esta categoría debe ser utilizada con precaución ya
 h2. Vistas de Artículos
 
 h3. Vista detalla de Artículos
-Esta vista puede seleccionarla para aparecer desde un item de menú. La vista aparecerá con todo el contenido que tenga disponible, para conocer mas la configuracion de este tipo de contenido vaya a sección *4.1.1 Articulos*.
 
-Para seleccionar la vista el usuario puede ir a menu item o esquemas, luego escoge: 
+Esta vista puede seleccionarla para aparecer desde un ítem de menú. La vista aparecerá con todo el contenido que tenga disponible, para conocer mas la configuración de este tipo de contenido vaya a sección *4.1.1 Artículos*.
+
+Para seleccionar la vista el usuario puede ir a menú ítem o esquemas, luego escoge: 
 * Tipo de contenido: Artículos
 * Vista: Detalle de Artículos
 * Objecto : __El bloque artículo deseado__
@@ -297,29 +299,27 @@ Donde se puede ver pre-titulo, titulo, contenido, imagen o imágenes, contenido,
 h3. Listado de artículos con iconos 
 
 Esta vista permite ver un listado de artículos mostrando solo su imagen y el nombre de la misma, para seleccionarla se realiza el siguiente 
-procedimiento. Para conocer mas la configuracion de este tipo de contenido vaya a sección *4.1.1 Articulos*.
+procedimiento. Para conocer mas la configuración de este tipo de contenido vaya a sección *4.1.1 Artículos*.
 
-Para seleccionar la vista el usuario puede ir a menu item o esquemas, luego escoge: 
+Para seleccionar la vista el usuario puede ir a menú ítem o esquemas, luego escoge: 
 * Tipo de contenido: Artículos
-* Vista: Listado de articulos con icono
+* Vista: Listado de artículos con icono
 
-!images/cap-2/152.png(Configuracion Vista de lista de articulos)! 
+!images/cap-2/152.png(Configuración Vista de lista de artículos)! 
 
 En esta vista solo se vera la imagen y el titulo del articulo en una lista vertical, para acceder al detalle del articulo el usuario puede hacer click sobre la imagen, el titulo o el botón de acceder a mas contenido. 
 
-!images/cap-2/153.png(Vista de lista de articulos)! 
+!images/cap-2/153.png(Vista de lista de artículos)! 
 
 h3. Lista de resúmenes de artículos.
-Esta vista permite ver un listado de artículos mostrando su imagen (si la tiene), nombre, pretitulo y una breve descripcion. Para seleccionarla se realiza el siguiente procedimiento:
+Esta vista permite ver un listado de artículos mostrando su imagen (si la tiene), nombre, pre-titulo y una breve descripción. Para seleccionarla se realiza el siguiente procedimiento:
 
-Para seleccionar la vista el usuario puede ir a menu item o esquemas, luego escoge: 
+Para seleccionar la vista el usuario puede ir a menú ítem o esquemas, luego escoge: 
 * Tipo de contenido: Artículos
-* Vista: Lista de resumenes de Artículos.
+* Vista: Lista de resúmenes de Artículos.
 
-!images/cap-2/156.png(Config lista de articulos con resumen)! 
+!images/cap-2/156.png(Config lista de artículos con resumen)! 
 
-Se puede observar entonces un listado de articulos de manera vertical con los articulos que encuentre en la base de datos
+Se puede observar entonces un listado de artículos de manera vertical con los artículos que encuentre en la base de datos
 
-!images/cap-2/155.png(Vista lista de articulos con resumen)! 
-
-
+!images/cap-2/155.png(Vista lista de artículos con resumen)! 

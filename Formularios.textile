@@ -1,64 +1,156 @@
-Ver entradas / Ver en el sitio
+El complemento Formularios permite crear formularios web dinámicos que puedes publicar en tu sitio web, por ejemplo para realizar la inscripción a eventos o talleres, crear formularios de afiliación, o cualquier otro tipo de formularios requerido. 
 
-Texto descriptivo de los formularios. Un párrafo. 
+Además, permite  generar un CSV para descargar con todas las entradas en el formularios así como visualizarlos por medio del administrador. 
 
-Título:
-Estado:
-Draft
-Published
-Ingreso requerido: Si es seleccionado, solo usuarios registrados pueden ver este formulario
+Para crear un formulario nuevo desde el Dashboard de CyclopeCMS debes ir a:
 
-Pulbicado a partir de:
-Fecha
-Hora
-Expira el:
-Fecha
-Hora
+_Complementos > Formularios_.
 
-Introducción: Es la descripción del formulario. 
-Botón del texto: es el texto que tendrá el botón para enviar el formulario. 
+!images/cap-5/form-1.png(forms)!
 
-Respuesta: es la página de respuesta una vez enviado el formulario. 
+Luego haz clic en _Agregar formulario_.
 
+!images/cap-5/form-2.png(forms)!
 
-E-mail:
+Ahora tendrás varias opciones que configurar para crear tu nuevo formulario.
 
-Enviar correo electrónico: Si es seleccionado, la persona que completa el formulario recibirá un correo electrónico de confirmación. 
+h2. Configuraciones iniciales
 
-Dirección de remitente: La dirección de correo del remitente.
+!images/cap-5/form-3.png(forms)!
 
-Enviar copias a: Si deaseas que las notificaciones de formulario completado lleguen a más correos.
+*Título:* El el título con el que identificarás el formulario en tu administrador y también es el nombre público del formulario. 
 
-Asunto: El asunto que tendrá el correo electrónico
+*Estado:* Aquí decidimos si lo publicamos inmediatamente, o queremos que aún no sea accesible al público. También si el formulario sólo está disponible para personas usuarias. Las opciones son:
 
-Mensaje: El mensaje de correo que recibirá la persona que completó el formulario.
+* Draft: Indica que es un borrador y no será publicado en el sitio. 
+* Published: Indica que el formulario está publicado y es accesible en el sitio.
+* Ingreso requerido: Si es seleccionado, solo usuarixs registradxs pueden ver este formulario
 
-Campos:
+*Publicado a partir de:* Con la opción "published" (publicado) seleccionada, no será mostrado hasta esta fecha
 
-Etiqueta: Nombre del campo que estás creando, por ejemplo: Nombre o País.
-Tipo: es el tipo de elemento de formulario que deseas poner. 
-Texto de una sola linea (input)
-Texto de varias lineas (textarea)
-E-mail  (input type email)
-Número
-URL
-Casilla de verificación
-Casillas de verificación
-Desplegable: selected
-Selección múltiple:checkbox
-Botón de selección única: radiobutton
-Carga de archivo: upload file
-Fecha
-Fecha/hora
-Date of birth
-Oculto: hidden field
-Código de seguridad: CAPTCHA
-Requerido: Si está seleccionado especifíca que el campo es obligatorio. 
-Visible: Si está seleccionado especifica que el campo es visible.
-Opciones  (Comma separated options where applicable. If an option itself contains commas, surround the option starting with the `character and ending with the ` character.) 
-Valor por omisión: Es el valor del campo por defecto, este texto aparecerá escrito y quién complete el formulario tendrá que borrarlo manualmente si desea cambiarlo.
-Texto inicial: este texto aparecerá escrito y cuano alguien escriba en el campo, se borrará automáticamente.
-Texto de ayuda: Este texto aparecerá debajo del campo, para ayudar a quién completa el formulario. 
-Orden: Si deseas cambiar el órden de los elementos del formularios, puedes cambiar los números de órden según tu preferencia.
-¿Eliminar?: Si está seleccionado al guardar eliminará el campo. 
+*Expira el:* Con la opción "published" (publicado) seleccionado, no será mostrado después de esta fecha
 
+*Introducción:* Es la descripción del formulario que aparecerá después del título y antes del formulario. 
+
+!images/cap-5/form-4.png(forms)!
+
+*Botón del texto:* es el texto que mostrará el botón para enviar el formulario. 
+
+*Respuesta:* es la página de respuesta una vez enviado el formulario. 
+
+!images/cap-5/form-5.png(forms)!
+
+h2. Configuración de correo
+
+Desde el apartado E-mail podemos configurar si envía notificaciones o copias por correo a las personas usuarias y también administradoras. 
+
+!images/cap-5/form-6.png(forms)!
+
+*Enviar correo electrónico:* Si es seleccionado, la persona que completa el formulario recibirá un correo electrónico de confirmación. 
+
+*Dirección de remitente:* La dirección de correo del remitente.
+
+*Enviar copias a:* Si deseas que las notificaciones de formularios completados lleguen a tu correo.
+
+*Asunto:* El asunto que tendrá el correo electrónico que se enviará a personas usuarias y administradoras. 
+
+*Mensaje:* El mensaje de correo que recibirá la persona que completó el formulario.
+
+h2. Campos del formulario
+
+Desde aquí es de dónde configuramos los campos que queremos que aparezcan en nuestro formulario. 
+
+!images/cap-5/form-7.png(forms)!
+
+*Etiqueta:* Nombre del campo que estás creando, por ejemplo _Nombre_ o _País_.
+
+*Tipo:* es el _tipo de elemento_ de formulario que deseas ingresar en ese campo. "Puedes ver aquí el detalle de cada campo":#user-content-tipos-de-elementos.
+
+!images/cap-5/form-28.png(forms)!
+
+*Requerido:* Si está seleccionado especifíca que el campo es obligatorio. Marcará con un * los campos obligatorios.
+
+*Visible:* Si está seleccionado especifica que el campo es visible.
+
+*Opciones:* Por ejemplo, si estás usando campos que tienen múltiples opciones, como Casillas de Verificación, o Desplegable o Botón de selección única, debes poner las opciones separadas por comas. Si una opción en sí contiene comas, la opción debe comenzar con el caracter ` y terminar con el caracter `.
+
+!images/cap-5/form-30.png(forms)!
+
+*Valor por omisión:* Es el valor del campo por defecto, este texto aparecerá escrito y quién complete el formulario tendrá que borrarlo manualmente si desea cambiarlo.
+
+!images/cap-5/form-25.png(forms)!
+
+*Texto inicial:* este texto aparecerá escrito y cuando alguien escriba en el campo, se borrará automáticamente.
+!images/cap-5/form-23.png(forms)!
+
+*Texto de ayuda:* Este texto aparecerá debajo del campo, para ayudar a quién completa el formulario. 
+!images/cap-5/form-22.png(forms)!
+
+*Orden:* Si deseas cambiar el órden de los elementos del formularios, puedes cambiar los números de órden según tu preferencia. También puedes ordenar los elementos seleccionando y arrastrando las filas hacia arriba y hacia abajo.
+
+*¿Eliminar?:* Si está seleccionado al guardar, eliminará el campo. 
+
+Finalmente, podemos hacer clic en guardar.
+
+h2. Tipos de elementos
+
+Anteriormente mostramos que era posible insertar cualquier tipo de elemento de un formulario que sea requerido. Aquí te mostramos cada opción con su respectiva visualización.
+
+*Texto de una sola linea*
+!images/cap-5/form-8.png(forms)!
+*Texto de varias lineas*
+!images/cap-5/form-9.png(forms)!
+*E-mail*
+!images/cap-5/form-10.png(forms)!
+*Número*
+!images/cap-5/form-11.png(forms)!
+*URL*
+!images/cap-5/form-12.png(forms)!
+*Casilla de verificación*
+!images/cap-5/form-13.png(forms)!
+*Casillas de verificación*
+!images/cap-5/form-14.png(forms)!
+*Desplegable*
+!images/cap-5/form-24.png(forms)!
+*Selección múltiple*
+!images/cap-5/form-15.png(forms)!
+*Botón de selección única*
+!images/cap-5/form-16.png(forms)!
+*Carga de archivo*
+!images/cap-5/form-21.png(forms)!
+*Fecha*
+!images/cap-5/form-17.png(forms)!
+*Fecha/hora*
+!images/cap-5/form-18.png(forms)!
+*Date of birth*
+!images/cap-5/form-19.png(forms)!
+*Oculto*
+*Código de seguridad (CAPTCHA)*
+!images/cap-5/form-20.png(forms)!
+
+h2. Resultado
+
+Luego de haber editado nuestro formulario, arriba a la derecha puedes utilizar las opciones _Ver Entradas_ para que te liste todas las entradas que se han realizado en el formulario, _Historial_ para ver todo el historial de los cambios, y _Ver en el sitio_ para que visualices el formulario en el sitio. 
+
+!images/cap-5/form-27.png(forms)!
+
+Si deseas publicar tu formulario en tu página web debes tomar la URL de _Ver en el sitio_ y crear un _"Ítem de Menú":/CodigoSur/cyclope/wiki/Menús-e-ítems-de-Menú_ o simplemente linkearlo en algún lugar de tu sitio. El resultado final será algo así:
+
+!images/cap-5/form-26.png(forms)!
+
+h2. Acceder a los datos generados
+
+Cada vez que alguien complete el formulario en tu sitio web se generará una entrada en el formulario que podrá ser visualizada mediente la interfaz web o también descargando un archivo CSV que podrás abrir en tu computadora y que tendrá todas las entradas que se hayan generado. 
+
+Una vez tengas al menos un formulario creado, al ingresar en el Dashboard a Complementos > Formularios > Cambiar, podrás ver ahí todos los formularios que hayas creado en el sitio. 
+
+!images/cap-5/form-29.png(forms)!
+
+Aquí podrás editar opciones básicas de todos los formularios al mismo tiempo como _Estado_, _Enviar copias a_, _Publicado a partir de_, _Expira el_. Si modificas alguna de estas opciones, sólo debes hacer clic en Guardar y listo. 
+
+También puedes ver el total de entradas, y en la columna derecha, tienes varias opciones:
+
+** *Ver formulario en el sitio:* Permite ver todas las entradas del formulario.
+** *Filter entries:* Permite filtrar por campos las entradas del formulario. 
+** *View all entries:* Permite ver todas las entradas del formulario. 
+** *Export all entries:* Exporta todas las entradas a un archivo CSV. 

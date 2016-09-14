@@ -49,5 +49,9 @@ Debe hacer click en alguno de los tres para guardar el contenido cargado en el f
 
 !images/cap-4/img-Cap-4.1.12.png(Guardar)!
 
-Video url.
-https://youtu.be/qCZTmfd0qQM
+h2. Video-tutorial
+
+Recomendamos como siempre verlo en “Pantalla Completa” y en 720 de resolución.
+URL para ver el video-tutorial "https://youtu.be/qCZTmfd0qQM":https://youtu.be/qCZTmfd0qQM
+
+

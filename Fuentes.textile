@@ -1,20 +1,20 @@
 La fuente nos permite detallar en nuestros contenidos quien me brinda cierta información, aquí podemos agregar organizaciones, escritores, etc.
 
 Primero clic Autorías y Fuentes, clic en agregar
-img-Cap-4.3.2.1
+
+!images/cap-4/fuentes-1.png(Agregar Fuente)!
 
 Nos despliega el formulario de autorías y fuentes
-img-Cap-4.3.2.2
 
-Nombre: Detallamos el nombre de la organización o autor(a).
+!images/cap-4/fuentes-2.png(Formulario Fuente)!
 
-Enlace: Aquí pegamos la dirección o el nombre del sitio web de la fuente.
+*Nombre:* Detallamos el nombre de la organización o autor(a).
+
+*Enlace:* Aquí pegamos la dirección o el nombre del sitio web de la fuente.
 
 Finalmente, para guardar la fuente creada Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
-    Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
-    Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
-    Guardar Guarda el contenido y vuelve a la sección artículos para modificar.
+* *Grabar y añadir otro:* Guarda el contenido y abre un nuevo formulario vacío.
+* *Grabar y continuar editando* Guarda el contenido sin cerrar el formulario.
+* *Guardar:* Guarda el contenido y vuelve a la sección del dashboard para modificar o agregar otra fuente.
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
-
-img-Cap-4.2.4.4
