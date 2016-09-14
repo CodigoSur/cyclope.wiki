@@ -1,3 +1,5 @@
+h1. Vistas
+
 CyclopeCMS puede decidir cómo mostrar una información en el frontend con el concepto de “Vistas” qué es justamente la forma de ver el detalle de un contenido o varios, agrupados de distintas formas.
 
 Cada contenido en CyclopeCMS tiene su propia “Vista” (en la mayoría de los casos hay más de una). Por ejemplo podemos mostrar los “Contenidos” de una “Categoría” como una “Lista de íconos” o “Lista jerarquizada” o “Lista de resúmenes” y cada una mostrará el mismo contenido presentado de una forma visual diferente. 
@@ -264,8 +266,7 @@ Este contenido sera entonces desplegado en la zona que el usuario elija. Por eje
 
 Dado que es un bloque de contenido que toma e inserta código html cualquier tipo de contenido embebido puede ir en esta sección, incluyendo widgets de redes sociales, videos, etc. Por ejemplo si en vez de mostrar la imagen anterior quisiéramos mostrar un vídeo embebido solo tendríamos que modificar el bloque html.
 
-!images/cap-2/160.png(!images/cap-2/158.png(Bloque html modificado)!  
-
+!images/cap-2/160.png(!images/cap-2/158.png(Bloque html modificado)!
 y de igual manera se interpretaria el contenido por parte del navegador.
 
 !images/cap-2/161.png(Vista bloque html)! 
@@ -273,4 +274,52 @@ y de igual manera se interpretaria el contenido por parte del navegador.
 Es importante resaltar que esta categoría debe ser utilizada con precaución ya que es un punto final que puede incidir en la seguridad de tu sitio.
 
 ---
+
+h2. Vistas de Artículos
+
+h3. Vista detalla de Artículos
+Esta vista puede seleccionarla para aparecer desde un item de menú. La vista aparecerá con todo el contenido que tenga disponible, para conocer mas la configuracion de este tipo de contenido vaya a sección *4.1.1 Articulos*.
+
+Para seleccionar la vista el usuario puede ir a menu item o esquemas, luego escoge: 
+* Tipo de contenido: Artículos
+* Vista: Detalle de Artículos
+* Objecto : __El bloque artículo deseado__
+
+!images/cap-2/149.png(Seleccion Articulo)! 
+
+En consecuencia dicha vista sera renderizada de la siguiente forma 
+
+!images/cap-2/150.png(Vista)! 
+
+Donde se puede ver pre-titulo, titulo, contenido, imagen o imágenes, contenido, etiquetas de categorías, información del autor (disponible en la sección de autor) asignados a ese articulo desde el panel de administración del articulo y finalmente los comentarios (en caso de estar habilitados) 
+
+
+h3. Listado de artículos con iconos 
+
+Esta vista permite ver un listado de artículos mostrando solo su imagen y el nombre de la misma, para seleccionarla se realiza el siguiente 
+procedimiento. Para conocer mas la configuracion de este tipo de contenido vaya a sección *4.1.1 Articulos*.
+
+Para seleccionar la vista el usuario puede ir a menu item o esquemas, luego escoge: 
+* Tipo de contenido: Artículos
+* Vista: Listado de articulos con icono
+
+!images/cap-2/152.png(Configuracion Vista de lista de articulos)! 
+
+En esta vista solo se vera la imagen y el titulo del articulo en una lista vertical, para acceder al detalle del articulo el usuario puede hacer click sobre la imagen, el titulo o el botón de acceder a mas contenido. 
+
+!images/cap-2/153.png(Vista de lista de articulos)! 
+
+h3. Lista de resúmenes de artículos.
+Esta vista permite ver un listado de artículos mostrando su imagen (si la tiene), nombre, pretitulo y una breve descripcion. Para seleccionarla se realiza el siguiente procedimiento:
+
+Para seleccionar la vista el usuario puede ir a menu item o esquemas, luego escoge: 
+* Tipo de contenido: Artículos
+* Vista: Lista de resumenes de Artículos.
+
+!images/cap-2/156.png(Config lista de articulos con resumen)! 
+
+Se puede observar entonces un listado de articulos de manera vertical con los articulos que encuentre en la base de datos
+
+!images/cap-2/155.png(Vista lista de articulos con resumen)! 
+
 
