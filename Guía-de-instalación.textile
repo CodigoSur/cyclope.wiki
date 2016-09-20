@@ -1,4 +1,4 @@
-h4. Opción 1: Instalación sencilla (debian, ubuntu y derivados)
+h1. Opción 1: Instalación sencilla (debian, ubuntu y derivados)
 
 Primero creamos un directorio de trabajo donde vamos a instalar cyclope. En esta guía utilizaremos el _home_ del usuario, pero alternativamente se puede instalar en _/opt_ o donde creas conveniente y tengas permisos. 
 
@@ -9,51 +9,54 @@ Desde una consola:
 
 Luego descargamos el instalador y lo ejecutamos:
 
-@$ wget /cyclope/raw-file/tip/installer && chmod +x installer; ./installer@
+@$ wget https://raw.githubusercontent.com/CodigoSur/cyclope/development/installer && chmod +x installer; ./installer@
 
 El instalador crea un ambiente virtual (virtualenv) en el directorio cyclope_workenv e instala Cyclope y sus depenendencias dentro del mismo. Listo!
 
-h4. Opción 2: Instalación avanzada
+h1. Opción 2: Instalación avanzada
 
 
-Dependencias: mercurial, git y PIL (python-imaging en debian)
+Dependencias: virtualenv y PIL (python-imaging en debian)
 
 Instalar en un virtualenv con:
 
 @$ pip install cyclope3@
 
-h4. Virtualenv
+h3. Virtualenv
 
 Para trabajar con Cyclope desde la consola siempre necesitamos activar el virtualenv:
 
 @$ source cyclope_workenv/bin/activate@
 
 
-h4. Crear un sitio Demo
+***
 
+h2. Crear un sitio Demo
 
 Simplemente ejecutando el comando:
 
 @$ cyclopedemo miproyecto@
 
-se creara un proyecto de demostración listo para usar. Aconsejamos empezar siempre
-utilizando el sitio demo para familiarizarse con Cyclope, inclusive puedes crear
+se creara un proyecto de demostración listo para usar. 
+
+Aconsejamos empezar siempre utilizar el sitio demo para familiarizarse con Cyclope, inclusive puedes crear
 tu sitio basado en el demo.
 
 
-h4. Crear un proyecto nuevo
+h2. Crear un proyecto nuevo
 
 
 Ejecutar:
 
 @$ cyclopeproject miproyecto@
 
-y seguir los pasos que aparecen en pantalla. Este proyecto está totalmente vacío
-así que desde aquí puedes diseñar el sitio desde cero. Desaconsejamos este método
-salvo que seas un experto en Cyclope, es mucho más fácil empezar con el Demo.
+
+Este proyecto está totalmente vacío así que desde aquí puedes diseñar el sitio desde cero. 
+
+Desaconsejamos este métod salvo que seas un experto en Cyclope, es mucho más fácil empezar con el Demo.
 
 
-h4. Correr Cyclope
+h2. Correr Cyclope
 
 Para correr cyclope, recuerda que tu entorno virtual de cyclope debe estar activado:
 
@@ -61,7 +64,7 @@ Para correr cyclope, recuerda que tu entorno virtual de cyclope debe estar activ
 
 Luego simplemente
 
-@ $ cd miproyecto@
+@$ cd miproyecto@
 @$ python manage.py runserver@
 
 Esto lanza el servidor de desarrollo para cyclope.
@@ -70,51 +73,31 @@ A esta altura deberías poder ver el sitio de demo navegando a la dirección:
 
 @http://localhost:8000/@
 
-El sitio de administración estará disponible en la ubicación:
-
-@http://localhost:8000/admin@
-
-Y las credenciales de administración son:
-
-@nombre de acceso: admin@
-@contraseña: password@
-
 Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas presionando las teclas _Ctrl+C_. 
 Para desactivar el entorno de pruebas, usarás el comando:
 
 @$ deactivate@
 
-Cada vez que desees volver a utilizar el proyecto de demostración, necesitarás ejecutar los siguientes pasos:
+h3. Usuario administrador
 
-bc. [/home/miusuario/cyclope $] source cyclope_workenv/bin/activate
-[/home/miusuario/cyclope $] cd miproyecto
-[/home/miusuario/cyclope/miproyecto $] python manage.py runserver
+El sitio de administración estará disponible en la ubicación:
+
+@http://localhost:8000/admin@
+
+Para crear un usuario de administración puedes hacerlo con:
+
+@$ python manage.py createsuperuser@
 
 Ya tienes tu Cyclope instalado! Puedes continuar aprendiendo siguiendo las demás guías en el área de documentación.
 
-h2. Para iniciar tu propio sitio
+En otro artículo explicaremos cómo comenzar tu propio tema local.
 
-Cyclope cuenta con un comando para iniciar proyectos. Deberás ubicarte en el directorio donde quieres que se cree la carpeta de tu proyecto y ejecutarlo. 
+h3. Recordatorio
 
-Por ejemplo (siempre con tu entorno virtual activado).
+Cada vez que desees volver a utilizar el proyecto de demostración, necesitarás ejecutar los siguientes pasos:
 
-bc. $ cd /var/www
-$ cyclopeproject mi_sitio
-
-El nombre del proyecto debe ser un nombre que Python pueda entender como nombre de un módulo, por lo tanto no podrá contener espacios, signos de puntuación ni caracteres especiales. Si necesitas usar el nombre del sitio con el que estarás trabajando, te recomendamos crear un directorio para "envolver" el proyecto, por ejemplo: /var/www/mi_sitio.org y entonces ahí dentro ejecutar el comando cyclopeproject mi_proyecto.
-
-Después de ejecutar este comando deberás ingresar a la carpeta resultante y crear la base de datos inicial
-
-bc. $ cd mi_sitio
-$ ./manage.py syncdb
-$ ./manage.py migrate
-
-Una vez completado este paso puedes correr el servidor de desarrollo
-
-bc. $ ./manage.py runserver
-
-y acceder a tu sitio en http://localhost:8000
-
-En otro artículo explicaremos cómo comenzar tu propio tema local...
+bc. $ source cyclope_workenv/bin/activate
+$ cd miproyecto
+$ python manage.py runserver
 
 Por cualquier error o problema con estas instrucciones, por favor déjanos un comentario.
