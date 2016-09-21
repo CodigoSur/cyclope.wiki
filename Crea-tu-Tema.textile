@@ -1,3 +1,5 @@
+### DOCUMENTACIÓN EN REVISIÓN ### 
+
 Para crear un nuevo tema local, debemos elejir primero qué tema de Cyclope deseamos utilizar como base.
 
 Para verlos en acción podemos hacerlo activando el sitio de demostración (ver la "guía de instalación(guía de instalación)":http://cyclope.codigosur.org/category/guia-de-instalacion/).
