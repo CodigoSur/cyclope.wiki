@@ -19,7 +19,7 @@ El instalador crea un ambiente virtual _(virtualenv)_ en el directorio *cyclope_
 
 h1. Opción 2: Instalación avanzada (Python)
 
-En Linux o en otros sistemas operativos, también puedes instalar Cyclope a través del lenguaje de programación *Python*.
+En Linux y en otros sistemas operativos, también puedes instalar Cyclope a través del lenguaje de programación *Python*.
 
 h3. Pip
 
@@ -38,19 +38,19 @@ Un entorno virtual es una instalación aislada de librerías Python.
 En éste se instalará _CyclopeCMS_ y todas las dependencias que éste necesita para funcionar.
 Esto se hace de forma aislada de otros programas, que podrían necesitar versiones distintas de estas dependencias.
 
-h4. instalar virtualenv
+h4. instalar Virtualenv
 
 Puedes instalar virtualenv usando *pip* así:
 @$ pip install virtualenv@
 
 Visita la "guía de instalacion de virtualenv":https://virtualenv.pypa.io/en/stable/installation/ para más detalles.
 
-h4. crear el virtualenv de Cyclope
+h4. crear el entorno virtual de Cyclope
 
 Crearemos entonces un entorno virtual nuevo para Cyclope con el comando:
 @$ virtualenv cyclope_workenv@
 
-h4. activar el virtualenv
+h4. activar el entorno
 
 Para utilizar el virtualenv que creamos, lo activaremos en nuestra consola con el comando *source*
 @$ source cyclope_workenv/bin/activate@
@@ -61,6 +61,7 @@ Con el *virtualenv* activo, finalmente instalamos _CyclopeCMS_ con *pip* así:
 @(cyclope_workenv)$ pip install cyclope3@
 
 ¡Ya tienes _CyclopeCMS_ instalado! 
+
 Puedes continuar aprendiendo siguiendo las demás guías en el área de documentación.
 En otro artículo explicaremos cómo comenzar tu propio tema local.
 
