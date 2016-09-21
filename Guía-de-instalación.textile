@@ -13,9 +13,14 @@ Y ejecutarlo:
 Puedes hacerlo en una sola línea de esta forma:
 @$ wget https://raw.githubusercontent.com/CodigoSur/cyclope/development/installer && chmod +x installer; ./installer@
 
-El instalador crea un ambiente virtual _(virtualenv)_ en el directorio *cyclope_workenv* e instala _CyclopeCMS_ y sus depenendencias dentro del mismo. 
+El instalador crea un ambiente virtual _(virtualenv)_ en el directorio *cyclope_workenv* e instala _CyclopeCMS_ y sus depenendencias dentro del mismo. ¡Eso es todo!
 
-¡Eso es todo!
+h4. Dependencias
+
+El instalador hace usos de un mínimo de programas que deben estar previamente instalados en tu computadora:
+* *Python* lenguaje de programación. estamos usando la versión *2.7*.
+* *Git* sistema de control de versiones distribuído. ("Guía de instalación":https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
+* *Pillow* librería de tratamiento de imágenes de Python. ("Guía de instalación":http://pillow.readthedocs.io/en/3.3.x/installation.html)
 
 h1. Opción 2: Instalación avanzada (Python)
 
@@ -55,9 +60,9 @@ h4. activar el entorno
 Para utilizar el virtualenv que creamos, lo activaremos en nuestra consola con el comando *source*
 @$ source cyclope_workenv/bin/activate@
 
-h3. Instala Cyclope
+h3. Instalar Cyclope
 
-Con el *virtualenv* activo, finalmente instalamos _CyclopeCMS_ con *pip* así:
+Con el entorno virtual activo, finalmente instalamos _CyclopeCMS_ con *pip* así:
 @(cyclope_workenv)$ pip install cyclope3@
 
 ¡Ya tienes _CyclopeCMS_ instalado! 
