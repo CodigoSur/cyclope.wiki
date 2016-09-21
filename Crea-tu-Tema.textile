@@ -1,4 +1,4 @@
-### DOCUMENTACIÓN EN REVISIÓN ### 
+##### DOCUMENTACIÓN EN REVISIÓN #####
 
 Para crear un nuevo tema local, debemos elejir primero qué tema de Cyclope deseamos utilizar como base.
 
