@@ -63,7 +63,7 @@ Para utilizar el virtualenv que creamos, lo activaremos en nuestra consola con e
 h3. Instalar Cyclope
 
 Con el entorno virtual activo, finalmente instalamos _CyclopeCMS_ con *pip* así:
-@(cyclope_workenv)$ pip install cyclope3@
+@$ pip install cyclope3@
 
 ¡Ya tienes _CyclopeCMS_ instalado! 
 
@@ -134,7 +134,7 @@ El sitio de administración estará disponible en la ubicación:
 
 Para crear un usuario de administración puedes hacerlo con:
 
-@(cyclope_workenv)$ python manage.py createsuperuser@
+@$ python manage.py createsuperuser@
 
 
 ***
