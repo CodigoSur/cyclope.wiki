@@ -132,9 +132,21 @@ El sitio de administración estará disponible en la ubicación:
 
 @http://localhost:8000/admin@
 
-Para crear un usuario de administración puedes hacerlo con:
+Puedes crear un usuario de administrador con el comando de _Django_ *createsuperuser*:
 
+Como siempre, primero debes activar el entorno virtual
+@$ source cyclope_workenv/bin/activate@
+
+Para luego llamar así al comando:
 @$ python manage.py createsuperuser@
+
+Podrás entonces ingresar el _nombre de usuario_, _correo electrónico_ y la _contraseña_ (dos veces)
+
+bc. Username (leave blank to use 'admin'): administrador
+E-mail address: admin@codigosur.org
+Password: 
+Password (again): 
+Superuser created successfully.
 
 
 ***
