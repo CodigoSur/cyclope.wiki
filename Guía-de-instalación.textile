@@ -10,7 +10,7 @@ Sólo tenemos que hacerlo ejecutable:
 Y ejecutarlo:
 @$ ./installer@
 
-Puedes hacerlo en una sola línea de esta forma:
+Puedes hacer todo en una sola línea de esta forma:
 @$ wget https://raw.githubusercontent.com/CodigoSur/cyclope/development/installer && chmod +x installer; ./installer@
 
 El instalador crea un ambiente virtual _(virtualenv)_ en el directorio *cyclope_workenv* e instala _CyclopeCMS_ y sus depenendencias dentro del mismo. ¡Eso es todo!
@@ -28,7 +28,7 @@ En Linux y en otros sistemas operativos, también puedes instalar Cyclope a trav
 
 h3. Pip
 
-Lo primero es tener instalado *pip*. Pip es un instalador de paquetes escritos en Python.
+Lo primero es tener instalado *pip*. Pip es un _instalador de paquetes_ escritos en Python.
 Permite automatizar la instalación de miles de programas de código abierto repertoriados en *PyPi*, el _'Índice de paquetes de Python'_. 
 Por ejemplo, aquí puedes encontrar "Cyclope en PyPi":https://pypi.python.org/pypi/cyclope3.
 
@@ -40,15 +40,15 @@ h3. Virtualenv
 Entonces, crearemos un _entorno virtual_ o *virtualenv* para Cyclope.
 
 Un entorno virtual es una instalación aislada de librerías Python. 
-En éste se instalará _CyclopeCMS_ y todas las dependencias que éste necesita para funcionar.
-Esto se hace de forma aislada de otros programas, que podrían necesitar versiones distintas de estas dependencias.
+En éste se instalará _CyclopeCMS_ y todas las librerías aledañas de que éste necesita para funcionar.
+Esto se hace de forma aislada de otros programas, que podrían necesitar versiones distintas de estas librerías.
 
 h4. instalar Virtualenv
 
 Puedes instalar virtualenv usando *pip* así:
 @$ pip install virtualenv@
 
-Visita la "guía de instalacion de virtualenv":https://virtualenv.pypa.io/en/stable/installation/ para más detalles.
+Visita la "guía de instalacion de Virtualenv":https://virtualenv.pypa.io/en/stable/installation/ para más detalles.
 
 h4. crear el entorno virtual de Cyclope
 
@@ -87,7 +87,7 @@ tu sitio basado en el demo.
 h2. Crear un proyecto nuevo
 
 
-Ejecutar:
+Ejecuta:
 
 @$ cyclopeproject miproyecto@
 
@@ -108,8 +108,8 @@ Para correr cyclope, recuerda que tu entorno virtual de cyclope debe estar activ
 
 Luego simplemente
 
-@(cyclope_workenv)$ cd miproyecto@
-@(cyclope_workenv)$ python manage.py runserver@
+@$ cd miproyecto@
+@$ python manage.py runserver@
 
 Esto lanza el servidor de desarrollo para cyclope.
 
