@@ -185,6 +185,18 @@ Esto te evitará tener que reinstalar cada vez que quieras probar una nueva func
 @$ pip install -e git+https://github.com/CodigoSur/cyclope.git#egg=cyclope3@
 Los cambios que hagas al código fuente de Cyclope se actualizarán automáticamente.
 
+h6. Clon editable
+
+Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope_ a tu computador e instalarlo localmente:
+@~$ git clone https://github.com/CodigoSur/cyclope.git@
+@~(cyclope_workenv)$ pip install -e ~/cyclope@
+_(Siempre pasándole el flag *-e* para que sea editable)_
+
+Luego podrás simplemente actualizar _Cyclope_ con git:
+@~/cyclope$ git pull@
+Y cuando uses este _ambiente virtual_ tendrás las últimas actualizaciones...
+@~(cyclope_workenv)$ python manage.py runserver@
+
 ***
 
 h2. Recordatorio
