@@ -18,16 +18,6 @@ Aquí mismo podemos crear las *Preguntas* de nuestra encuesta, en este caso hare
 
 También puedes _Agregar_ o _Editar_ las Preguntas en *Complementos* / *Encuestas* / *Preguntas*
 
-h2. Respuestas Múltiples
-
-Si quieres permitir *múltiples respuestas* para una _Pregunta_, puedes activar la casilla correspondiente al editarla.
-
-Si permitimos _múltiples respuestas_, éstas se mostrarán como *check box*, elemento _HTML_ que permite escoger más de una opción a la vez.
-
-De lo contrario, las respuestas aparecerán como *radio buttons*, elemento que sólo permite escoger una opción a la vez.
-
-En el caso de nuestra encuesta es posible que las personas usen _Firefox_ y también _Chromium_ o varios sistemas operativos, por eso hemos activado la casilla en todas las preguntas.
-
 ***
 
 Ya tenemos creada nuestra *Encuesta* con sus *Preguntas*, ahora debemos agregar las posibles respuestas a dichas preguntas. 
@@ -47,6 +37,20 @@ Al entrar aparecen las _Preguntas_ que acabamos de crear en la Encuesta.
 Debemos entrar en cada una y agregar las posibles *Respuestas* a cada pregunta.
 
 !images/cap-5/encuestas-6.png(Agregar posibles respuestas)!
+
+h2. Respuestas Múltiples
+
+Si quieres permitir *múltiples respuestas* para una _Pregunta_, puedes activar la casilla correspondiente al editar la *Pregunta*.
+
+Si permitimos _múltiples respuestas_, éstas se mostrarán como *check box*, elemento _HTML_ que permite escoger más de una opción a la vez.
+
+!images/cap-5/encuestas-12.png(Respuesta usando check boxes)!
+
+De lo contrario, las respuestas aparecerán como *radio buttons*, elemento que sólo permite escoger una opción a la vez.
+
+!images/cap-5/encuestas-11.png(Respuesta usando radio buttons)!
+
+***
 
 Una vez realizado este paso con las diferentes preguntas ya tenemos totalmente creada la encuesta.
 
