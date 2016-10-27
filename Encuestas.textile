@@ -46,7 +46,7 @@ Si permitimos _múltiples respuestas_, éstas se mostrarán como *check box*, el
 
 !images/cap-5/encuestas-12.png(Respuesta usando check boxes)!
 
-De lo contrario, las respuestas aparecerán como *radio buttons*, elemento que sólo permite escoger una opción a la vez.
+De lo contrario, las respuestas aparecerán como *radio buttons*, elemento _HTML_ que sólo permite escoger una opción a la vez.
 
 !images/cap-5/encuestas-11.png(Respuesta usando radio buttons)!
 
@@ -64,15 +64,16 @@ Lo más sencillo para *publicar la Encuesta* es agregar un *Item de Menú* que n
 
 En este caso agregamos un Item en el Menú principal. 
 
-Si en la vista elegimos *“Formulario de envío de encuesta”* habilitamos el formulario de voto,
-mientras que si elegimos la *“vista detalla de la Encuesta”* iremos a la página para visualizar los resultados.
-
 !images/cap-5/encuestas-8.png(Agregar item de menú principal)!
 
-Y ya tenemos la encuesta lista para recibir votos.
+h2. Vistas de Encuesta
+
+Si en la vista elegimos *“Formulario de envío de encuesta”* habilitamos el formulario de voto:
 
 !images/cap-5/encuestas-9.png(Encuesta lista)!
 
-Siempre que se envíe el formulario de votación se muestra la página para visualizar los votos recibidos.
+Mientras que si elegimos la *“vista detalla de la Encuesta”* iremos a la página para visualizar los votos recibidos.
 
 !images/cap-5/encuestas-10.png(Votos recibidos)!
+
+Siempre que el usuario envíe el formulario de votación, será redirigido a esta página de visualización de resultados.
