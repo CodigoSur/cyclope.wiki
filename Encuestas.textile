@@ -1,42 +1,64 @@
 Aprende a crear  y administrar encuestas.
 
-* Desde el administrador de Cyclope entra en Complementos / Encuestas luego en +Agregar Encuestas.
+h1. Encuesta
+
+Desde el administrador de Cyclope entra en *Complementos* / *Encuestas* luego en *+ Agregar* encuestas.
 
 !images/cap-5/encuestas-1.png(Agregar Encuesta)!
 
-* Lo primero es darle nombre a nuestra encuesta y una breve descripción. 
+Lo primero es darle _nombre_ a nuestra encuesta y una breve _descripción_. 
 
 !images/cap-5/encuestas-2.png(Agregar Nombre)!
 
-* Agregamos las preguntas de nuestra encuesta, en este caso haremos tres. 
-Si quieres permitir múltiples respuestas, debes activar la casilla correspondiente. En el caso de nuestra encuesta es posible que las personas usen Firefox y también Chromium o varios sistemas operativos, por eso hemos activado la casilla en todas las preguntas.
+h2. Preguntas de la Encuesta
+
+Aquí mismo podemos crear las *Preguntas* de nuestra encuesta, en este caso haremos tres. 
+
+Si quieres permitir *múltiples respuestas*, debes activar la casilla correspondiente. 
+
+En el caso de nuestra encuesta es posible que las personas usen _Firefox_ y también _Chromium_ o varios sistemas operativos, por eso hemos activado la casilla en todas las preguntas.
 
 !images/cap-5/encuestas-3.png(Agregar Preguntas)!
 
-* Ya tenemos creada nuestra Encuesta y las preguntas, pero debemos agregar las respuestas a dichas preguntas. Regresamos al Inicio de Cyclope. 
+Ya tenemos creada nuestra *Encuesta* con sus *Preguntas*, ahora debemos agregar las posibles respuestas a dichas preguntas. 
+
+Regresamos al *Inicio* de _Cyclope_.
 
 !images/cap-5/encuestas-4.png(Retornar)!
 
-* De nuevo vamos a Contenidos / Encuestas, pero esta vez entramos en Cambiar / Preguntas. 
+h1. Respuestas
+
+De nuevo vamos a *Contenidos* / *Encuestas*, pero esta vez entramos en *Preguntas* / *Cambiar*. 
 
 !images/cap-5/encuestas-5.png(Preguntas)!
 
-* Al entrar aparecen las preguntas que acabamos de crear en la Encuesta. Debemos entrar en cada una y agregar las posibles respuestas de cada pregunta. 
+Al entrar aparecen las _Preguntas_ que acabamos de crear en la Encuesta. 
+
+Debemos entrar en cada una y agregar las posibles *respuestas* a cada pregunta.
 
 !images/cap-5/encuestas-6.png(Agregar posibles respuestas)!
 
-* Una vez realizado este paso con las diferentes preguntas ya tenemos totalmente creada la encuesta. Ahora debemos decidir dónde colocarla dentro del sitio web. Lo más sencillo es +Agregar un Item de Menú.
+Una vez realizado este paso con las diferentes preguntas ya tenemos totalmente creada la encuesta.
+
+Ahora debemos decidir dónde colocarla dentro del sitio web. 
+
+h1. Publicación
+
+Lo más sencillo para *publicar la Encuesta* es agregar un *Item de Menú* que nos permita acceder a ella.
 
 !images/cap-5/encuestas-7.png(Agregar item de menú)!
 
-* En este caso agregamos un Item en el menú principal. Si en la vista elegimos “Formulario de envío de encuesta” habilitamos la opción de voto, mientras que si eliges “vista detalla de la Encuesta” se muestran los resultados.
+En este caso agregamos un Item en el Menú principal. 
+
+Si en la vista elegimos *“Formulario de envío de encuesta”* habilitamos el formulario de voto,
+mientras que si elegimos la *“vista detalla de la Encuesta”* iremos a la página para visualizar los resultados.
 
 !images/cap-5/encuestas-8.png(Agregar item de menú principal)!
 
-* Y ya tenemos la encuesta lista para recibir votos.
+Y ya tenemos la encuesta lista para recibir votos.
 
 !images/cap-5/encuestas-9.png(Encuesta lista)!
 
-* Siempre que se envíe el formulario de votación se muestra el estado de la encuesta con los votos recibidos.
+Siempre que se envíe el formulario de votación se muestra la página para visualizar los votos recibidos.
 
 !images/cap-5/encuestas-10.png(Votos recibidos)!
