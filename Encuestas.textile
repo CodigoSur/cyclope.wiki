@@ -13,7 +13,7 @@ Si quieres permitir múltiples respuestas, debes activar la casilla correspondie
 
 !images/cap-5/encuestas-3.png(Agregar Preguntas)!
 
-* Ya tenemos creada nuestra Encuesta y las preguntas, pero debemos agregar las respuestas a dichas preguntas. Regresamos al Inicio de Cyclople. 
+* Ya tenemos creada nuestra Encuesta y las preguntas, pero debemos agregar las respuestas a dichas preguntas. Regresamos al Inicio de Cyclope. 
 
 !images/cap-5/encuestas-4.png(Retornar)!
 
