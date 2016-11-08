@@ -1,6 +1,6 @@
 *RSS* son las siglas de Really Simple Syndication y  es una forma muy sencilla para que puedas recibir, directamente en tu ordenador o en una página web online (a través de un lector RSS) información actualizada sobre tus páginas web favoritas, sin necesidad de que tengas que visitarlas una a una. Esta información se actualiza automáticamente, sin que tengas que hacer nada. Para recibir las noticias RSS la página deberá tener disponible el servicio RSS y deberás tener un lector Rss.
 
-En CyclopeCMS puedes utilizar rss de otros sitios web para poder mostrar información en tu sitio. Advertimos desde Código Sur que si el sitio web del cual tomas el servicio RSS en algún momento deja de funcionar, tu sitio web no estará disponible para que lo visiten “offline”. Sí utilizas este servicio es bajo tu responsabilidad.
+En CyclopeCMS puedes utilizar rss de otros sitios web para poder mostrar información en tu sitio.
 
 Para crear un RSS en Cyclope nos ubicamos en Complementos | RSS | Agregar
 
