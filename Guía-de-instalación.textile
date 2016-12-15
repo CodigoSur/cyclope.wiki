@@ -78,29 +78,15 @@ Puedes continuar aprendiendo siguiendo las demás guías en el área de document
 
 ***
 
-h2. Crear un sitio Demo
+h2. Iniciar un nuevo sitio
 
 Simplemente ejecutando el comando:
 
-@$ cyclopedemo miproyecto@
+@$ cyclopeproject cyclope_project@
 
-se creará un proyecto de demostración listo para usar. 
+se creará un proyecto de demostración listo para usar en la carpeta *cyclope_project* (o como quieras llamarle, nosotros siempre usamos _cyclope_project_). 
 
-Aconsejamos empezar siempre utilizar el sitio demo para familiarizarse con Cyclope, inclusive puedes crear
-tu sitio basado en el demo.
-
-
-h2. Crear un proyecto nuevo
-
-
-Ejecuta:
-
-@$ cyclopeproject miproyecto@
-
-
-Este proyecto está totalmente vacío así que desde aquí puedes diseñar el sitio desde cero. 
-
-Desaconsejamos este método salvo que seas un experto en Cyclope, es mucho más fácil empezar con el Demo.
+El sitio viene con un mínimo de información de *demo* para familiarizarse con Cyclope.
 
 
 ***
@@ -189,13 +175,13 @@ h6. Clon editable
 
 Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope_ a tu computador e instalarlo localmente:
 @~$ git clone https://github.com/CodigoSur/cyclope.git@
-@~(cyclope_workenv)$ pip install -e ~/cyclope@
+@~$ source cyclope_workenv/bin/activate@
+@~$ pip install -e ~/cyclope@
 _(Siempre pasándole el flag *-e* para que sea editable)_
 
 Luego podrás simplemente actualizar _Cyclope_ con git:
 @~/cyclope$ git pull@
 Y cuando uses este _ambiente virtual_ tendrás las últimas actualizaciones...
-@~(cyclope_workenv)$ python manage.py runserver@
 
 ***
 
