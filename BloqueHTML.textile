@@ -1,4 +1,4 @@
-_Esta documentación está incompleta: https://github.com/CodigoSur/cyclope/issues/58_
+bq. Esta documentación está incompleta: https://github.com/CodigoSur/cyclope/issues/58_
 
 CyclopeCMS permite incluir todo tipo de información en el sitio. Aparte de las páginas estáticas, los artículos o los contenidos multimedia, es común que necesitemos ingresar algún tipo de contenido HTML (lenguaje de programación para web). 
 
