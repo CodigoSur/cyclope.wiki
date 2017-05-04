@@ -1,3 +1,10 @@
+h1. Dependencias
+
+El instalador hace usos de un mínimo de programas que deben estar previamente instalados en tu computadora:
+* *Python* lenguaje de programación. estamos usando la versión *2.7*.
+* *Git* sistema de control de versiones distribuído. ("Guía de instalación":https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
+  Es requerido si quieres obtener la versión de desarrollo. 
+
 h1. Opción 1: Instalador (Linux)
 
 Para simplificar la instalación, mantenemos un programa instalador para sistemas Linux (Debian, Ubuntu y derivados)
@@ -17,17 +24,12 @@ El instalador crea un ambiente virtual _(virtualenv)_ en el directorio *cyclope_
 
 h4. Versión de desarrollo
 
-Para instalar la última versión de _CyclopeCMS_, simplemente le pasamos al instador el _flag_ *- -devel*
-@$ ./installer --devel@
+Para instalar la versión de desarrollo con el instalador, simplemente le pasamos al instador el _flag_ *- -devel* (o *-d*)
+@./installer -d@
 
-Puedes leer más acerca de esta versión de desarrollo "aquí":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-instalaci%C3%B3n/_edit#versi%C3%B3n-de-desarrollo-1.
-
-h4. Dependencias
-
-El instalador hace usos de un mínimo de programas que deben estar previamente instalados en tu computadora:
-* *Python* lenguaje de programación. estamos usando la versión *2.7*.
-* *Git* sistema de control de versiones distribuído. ("Guía de instalación":https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
-  Es requerido si quieres obtener la versión de desarrollo. 
+Por defecto el instalador utilizará el repositorio de Cyclope en GitHub.
+Para usar otro repositorio, se lo podemos especificar después del _flag_ *-d*
+@./installer -d https://github.com/Numerico/cyclope.git@
 
 h1. Opción 2: Instalación avanzada (Python)
 
@@ -67,12 +69,29 @@ h4. activar el entorno
 Para utilizar el virtualenv que creamos, lo activaremos en nuestra consola con el comando *source*
 @$ source cyclope_workenv/bin/activate@
 
-h3. (3) Instalar Cyclope
+h3. (3) Instalar la versión de desarrollo de Cyclope
 
-Con el entorno virtual activo, finalmente instalamos _CyclopeCMS_ con *pip* así:
-@$ pip install cyclope3@
+Estamos constantemente mejorando y actualizando _CyclopeCMS_.
+Lo hacemos una rama de desarrollo, *development* que manejamos con _Git_ a través de "GitHub":https://github.com/CodigoSur/cyclope.git
 
-¡Ya tienes _CyclopeCMS_ instalado! 
+h5. Editable
+
+Si vas a desarrollar modificaciones a _CyclopeCMS_, te aconsejamos que uses el _flag_ *-e* para hacerlo editable.
+Esto te evitará tener que reinstalar cada vez que quieras probar una nueva funcionalidad.
+
+
+Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope_ a tu computador e instalarlo localmente:
+@~$ git clone https://github.com/CodigoSur/cyclope.git@
+
+@~$ source cyclope_workenv/bin/activate@
+
+@~$ pip install -e ~/cyclope@
+
+_(Siempre pasándole el flag *-e* para que sea editable)_
+
+Luego podrás simplemente actualizar _Cyclope_ con git:
+@~/cyclope$ git pull@
+Y cuando uses este _ambiente virtual_ tendrás las últimas actualizaciones...
 
 Puedes continuar aprendiendo siguiendo las demás guías en el área de documentación.
 
@@ -142,55 +161,6 @@ Superuser created successfully.
 
 ***
 
-h2. Versión de desarrollo
-
-Estamos constantemente mejorando y actualizando _CyclopeCMS_.
-Lo hacemos una rama de desarrollo, *development* que manejamos con _Git_ a través de "GitHub":https://github.com/CodigoSur/cyclope.git.
-
-Para instalar la última versión puedes hacerlo directamente desde este repositorio.
-
-h4. Con el instalador
-
-Para instalar la versión de desarrollo con el instalador, como vimos más arriba, le pasamos el _flag_ *- -devel* (o *-d*)
-@./installer -d@
-
-Por defecto el instalador utilizará el repositorio de Cyclope en GitHub.
-Para usar otro repositorio, se lo podemos especificar después del _flag_ *-d*
-@./installer -d https://github.com/Numerico/cyclope.git@
-
-h4. Con Pip
-
-En ves de el comando de más arriba, para instalar la versión de desarrollo con *Pip* ejecutarías:
-@$ pip install git+https://github.com/CodigoSur/cyclope.git#egg=cyclope3@
-
-h5. Editable
-
-Si vas a desarrollar modificaciones a _CyclopeCMS_, te aconsejamos que uses el _flag_ *-e* para hacerlo editable.
-Esto te evitará tener que reinstalar cada vez que quieras probar una nueva funcionalidad.
-
-@$ pip install -e git+https://github.com/CodigoSur/cyclope.git#egg=cyclope3@
-Los cambios que hagas al código fuente de Cyclope se actualizarán automáticamente.
-
-h6. Clon editable
-
-Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope_ a tu computador e instalarlo localmente:
-@~$ git clone https://github.com/CodigoSur/cyclope.git@
-@~$ source cyclope_workenv/bin/activate@
-@~$ pip install -e ~/cyclope@
-_(Siempre pasándole el flag *-e* para que sea editable)_
-
-Luego podrás simplemente actualizar _Cyclope_ con git:
-@~/cyclope$ git pull@
-Y cuando uses este _ambiente virtual_ tendrás las últimas actualizaciones...
-
-***
-
-h2. Recordatorio
-
-Cada vez que desees volver a utilizar el proyecto de demostración, necesitarás ejecutar los siguientes pasos:
-
-bc. $ source cyclope_workenv/bin/activate
-(cyclope_workenv)$ cd miproyecto
-(cyclope_workenv)$ python manage.py runserver
+h2. Cheke ;)
 
 Por cualquier error o problema con estas instrucciones, por favor déjanos un comentario.
