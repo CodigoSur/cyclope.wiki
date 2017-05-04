@@ -74,12 +74,6 @@ h3. (3) Instalar la versión de desarrollo de Cyclope
 Estamos constantemente mejorando y actualizando _CyclopeCMS_.
 Lo hacemos una rama de desarrollo, *development* que manejamos con _Git_ a través de "GitHub":https://github.com/CodigoSur/cyclope.git
 
-h5. Editable
-
-Si vas a desarrollar modificaciones a _CyclopeCMS_, te aconsejamos que uses el _flag_ *-e* para hacerlo editable.
-Esto te evitará tener que reinstalar cada vez que quieras probar una nueva funcionalidad.
-
-
 Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope_ a tu computador e instalarlo localmente:
 @~$ git clone https://github.com/CodigoSur/cyclope.git@
 
@@ -87,13 +81,16 @@ Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clona
 
 @~$ pip install -e ~/cyclope@
 
-_(Siempre pasándole el flag *-e* para que sea editable)_
+Nótese que _~/cyclope_ debe ser _tu_ ruta a donde copiaste Cyclope.
+
+h5. Editable
+
+El _flag_ *-e* es para hacerlo editable.
+Esto te evitará tener que reinstalar cada vez que quieras probar una nueva funcionalidad.
 
 Luego podrás simplemente actualizar _Cyclope_ con git:
 @~/cyclope$ git pull@
 Y cuando uses este _ambiente virtual_ tendrás las últimas actualizaciones...
-
-Puedes continuar aprendiendo siguiendo las demás guías en el área de documentación.
 
 ***
 
