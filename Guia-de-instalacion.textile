@@ -1,0 +1,163 @@
+h1. Dependencias
+
+El instalador hace usos de un mínimo de programas que deben estar previamente instalados en tu computadora:
+* *Python* lenguaje de programación. estamos usando la versión *2.7*.
+* *Git* sistema de control de versiones distribuído. ("Guía de instalación":https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
+  Es requerido si quieres obtener la versión de desarrollo. 
+
+h1. Opción 1: Instalador (Linux)
+
+Para simplificar la instalación, mantenemos un programa instalador para sistemas Linux (Debian, Ubuntu y derivados)
+
+La copia más actualizada se encuentra en GitHub. "Descargar instalador.":https://raw.githubusercontent.com/CodigoSur/cyclope/development/installer
+
+Sólo tenemos que hacerlo ejecutable:
+@$ chmod +x installer@
+
+Y ejecutarlo:
+@$ ./installer@
+
+Puedes hacer todo en una sola línea de esta forma:
+@$ wget https://raw.githubusercontent.com/CodigoSur/cyclope/development/installer && chmod +x installer; ./installer@
+
+El instalador crea un ambiente virtual _(virtualenv)_ en el directorio *cyclope_workenv* e instala _CyclopeCMS_ y sus depenendencias dentro del mismo. ¡Eso es todo!
+
+h4. Versión de desarrollo
+
+Para instalar la versión de desarrollo con el instalador, simplemente le pasamos al instador el _flag_ *- -devel* (o *-d*)
+@./installer -d@
+
+Por defecto el instalador utilizará el repositorio de Cyclope en GitHub.
+Para usar otro repositorio, se lo podemos especificar después del _flag_ *-d*
+@./installer -d https://github.com/Numerico/cyclope.git@
+
+h1. Opción 2: Instalación avanzada (Python)
+
+En Linux y en otros sistemas operativos, también puedes instalar Cyclope a través del lenguaje de programación *Python*.
+
+h3. (1) Pip
+
+Lo primero es tener instalado *pip*. Pip es un _instalador de paquetes_ escritos en Python.
+Permite automatizar la instalación de miles de programas de código abierto repertoriados en *PyPi*, el _'Índice de paquetes de Python'_. 
+Por ejemplo, aquí puedes encontrar "Cyclope en PyPi":https://pypi.python.org/pypi/cyclope3.
+
+Pip viene instalado por defecto en las versiones más actuales de Python.
+Si no lo tienes instalado, sigue la "guía de instalacion de Pip":https://pip.pypa.io/en/stable/installing/.
+
+h3. (2) Virtualenv
+
+Entonces, crearemos un _entorno virtual_ o *virtualenv* para Cyclope.
+
+Un entorno virtual es una instalación aislada de librerías Python. 
+En éste se instalará _CyclopeCMS_ y todas las librerías aledañas de que éste necesita para funcionar.
+Esto se hace de forma aislada de otros programas, que podrían necesitar versiones distintas de estas librerías.
+
+h4. instalar Virtualenv
+
+Puedes instalar virtualenv usando *pip* así:
+@$ pip install virtualenv@
+
+Visita la "guía de instalacion de Virtualenv":https://virtualenv.pypa.io/en/stable/installation/ para más detalles.
+
+h4. crear el entorno virtual de Cyclope
+
+Crearemos entonces un entorno virtual nuevo para Cyclope con el comando:
+@$ virtualenv cyclope_workenv@
+
+h4. activar el entorno
+
+Para utilizar el virtualenv que creamos, lo activaremos en nuestra consola con el comando *source*
+@$ source cyclope_workenv/bin/activate@
+
+h3. (3) Instalar la versión de desarrollo de Cyclope
+
+Estamos constantemente mejorando y actualizando _CyclopeCMS_.
+Lo hacemos una rama de desarrollo, *development* que manejamos con _Git_ a través de "GitHub":https://github.com/CodigoSur/cyclope.git
+
+Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope_ a tu computador e instalarlo localmente:
+@~$ git clone https://github.com/CodigoSur/cyclope.git@
+
+@~$ source cyclope_workenv/bin/activate@
+
+@~$ pip install -e ~/cyclope@
+
+Nótese que _~/cyclope_ debe ser _tu_ ruta a donde copiaste Cyclope.
+
+h5. Editable
+
+El _flag_ *-e* es para hacerlo editable.
+Esto te evitará tener que reinstalar cada vez que quieras probar una nueva funcionalidad.
+
+Luego podrás simplemente actualizar _Cyclope_ con git:
+@~/cyclope$ git pull@
+Y cuando uses este _ambiente virtual_ tendrás las últimas actualizaciones...
+
+***
+
+h2. Iniciar un nuevo sitio
+
+Simplemente ejecutando el comando:
+
+@$ cyclopeproject cyclope_project@
+
+se creará un proyecto de demostración listo para usar en la carpeta *cyclope_project* (o como quieras llamarle, nosotros siempre usamos _cyclope_project_). 
+
+El sitio viene con un mínimo de información de *demo* para familiarizarse con Cyclope.
+
+
+***
+
+
+h2. Correr Cyclope
+
+Para correr cyclope, recuerda que tu entorno virtual de cyclope debe estar activado:
+
+@$ source cyclope_workenv/bin/activate@
+
+Luego simplemente
+
+@$ cd miproyecto@
+@$ python manage.py runserver@
+
+Esto lanza el servidor de desarrollo para cyclope.
+
+A esta altura deberías poder ver el sitio de demo navegando a la dirección:
+
+@http://localhost:8000/@
+
+Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas presionando las teclas _Ctrl+C_. 
+Para desactivar el entorno de pruebas, usarás el comando:
+
+@$ deactivate@
+
+
+***
+
+
+h2. Usuario administrador
+
+El sitio de administración estará disponible en la ubicación:
+
+@http://localhost:8000/admin@
+
+Puedes crear un usuario de administrador con el comando de _Django_ *createsuperuser*:
+
+Como siempre, primero debes activar el entorno virtual
+@$ source cyclope_workenv/bin/activate@
+
+Para luego llamar así al comando:
+@$ python manage.py createsuperuser@
+
+Podrás entonces ingresar el _nombre de usuario_, _correo electrónico_ y la _contraseña_ (dos veces)
+
+bc. Username (leave blank to use 'admin'): administrador
+E-mail address: admin@codigosur.org
+Password: 
+Password (again): 
+Superuser created successfully.
+
+***
+
+h2. Cheke ;)
+
+Por cualquier error o problema con estas instrucciones, por favor déjanos un comentario.
