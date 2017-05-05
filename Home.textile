@@ -2,6 +2,6 @@ Te damos la bienvenida a la Documentación de CyclopeCMS
 
 Aquí puedes encontrar:
 
-** [[Guia de instalacion]]
+** [[Guía de instalación]]
 ** [[Manual de Uso CyclopeCMS]]
 ** [[Crea tu Tema]]
