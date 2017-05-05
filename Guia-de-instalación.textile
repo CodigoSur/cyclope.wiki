@@ -120,6 +120,8 @@ Recuerda que lo activas en la consola con el comando *source*
 
 @$ source cyclope_workenv/bin/activate@
 
+h4. Crear nuevo sitio
+
 Una vez activado el entorno podras crear un nuevo sitio, simplemente ejecutando el comando:
 
 @$ cyclopeproject cyclope_project@
