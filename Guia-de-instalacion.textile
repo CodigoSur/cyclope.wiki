@@ -179,7 +179,7 @@ Para luego llamar así al comando:
 Podrás entonces ingresar el _nombre de usuario_, _correo electrónico_ y la _contraseña_ (dos veces)
 
 bc. Username (leave blank to use 'admin'): administrador
-E-mail address: admin@codigosur.org
+E-mail address: 
 Password: 
 Password (again): 
 Superuser created successfully.
