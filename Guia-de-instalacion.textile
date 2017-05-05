@@ -31,6 +31,11 @@ Por defecto el instalador utilizará el repositorio de Cyclope en GitHub.
 Para usar otro repositorio, se lo podemos especificar después del _flag_ *-d*
 @./installer -d https://github.com/Numerico/cyclope.git@
 
+h4. activar el entorno
+
+Para utilizar el virtualenv que creamos, lo activaremos en nuestra consola con el comando *source*
+@$ source cyclope_workenv/bin/activate@
+
 h1. Opción 2: Instalación avanzada (Python)
 
 En Linux y en otros sistemas operativos, también puedes instalar Cyclope a través del lenguaje de programación *Python*.
