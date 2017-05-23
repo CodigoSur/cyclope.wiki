@@ -1,5 +1,3 @@
-Crear un nuevo tema
-
 Crear un tema nuevo en CyclopeCMS es bastante fácil. Sin embargo, requerirá que personalices tanto el html como el css para lograr la apariencia deseada. CyclopeCMS asume que diseñarás tu mismx tu propio tema. 
 
 ### Paso 1
