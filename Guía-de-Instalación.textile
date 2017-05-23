@@ -9,10 +9,9 @@ h1. *&#8595;* Instalación en GNU/Linux.
 
 En cyclope existen dos versiones a instalar, una que es para "usuarios" y otra que es para "desarrolladores" en ambos casos los procesos de instalación varian un poco por lo cual hemos descripto ambos procesos por separado y uno detrás de otro, siendo así que:
 
-1. "Instalación para Usuario":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n/_edit#1-instalaci%C3%B3n-para-usuario-1
+1. "Instalación para Usuario":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#1-instalaci%C3%B3n-para-usuario
 
-2.  "Instalación para Desarrollo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n/_edit#2-instalaci%C3%B3n-para-desarrollo
-
+2.  "Instalación para Desarrollo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#2-instalaci%C3%B3n-para-desarrollo
 h2. *1.* Instalación para Usuario.
 
 Para simplificar la instalación, mantenemos un archivo como instalador para sistemas GNU/Linux (Debian, Ubuntu y derivados)
