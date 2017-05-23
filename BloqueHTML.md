@@ -16,6 +16,6 @@ Una vez ahí ingresaremos nuestro código html.
 
 ![bloqueshtml](images/BloqueHTML_3.png)
 
-Lo siguiente es decirle a CyclopeCMS dónde mostrar el BloqueHTML. Para configurarlo vamos a [Esquemas] y le indicamos en que región debe mostrar el bloque.
+Lo siguiente es decirle a CyclopeCMS dónde mostrar el BloqueHTML. Para configurarlo vamos a [[Esquemas]] y le indicamos en que región debe mostrar el bloque.
 
 Ahora nuestro bloque html ya estará disponible en nuestro sitio :)
