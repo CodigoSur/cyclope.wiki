@@ -108,11 +108,11 @@ h1. *&#8594;* Configuración inicial de Cyclope
 
 @$ source cyclope_workenv/bin/activate@
 
-Luego de aseguarte que este activo tú simplemente tendras que _cambiar de directorio_ con el comando @cd@ seguido del nombre del @nombre_de_tu_proyecto@ dependiendo de como le nombrastes anteriormente en la seccion de "Iniciar un nuevo sitio": https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-instalaci%C3%B3n#iniciar-un-nuevo-sitio 
+Luego de aseguarte que este activo tú simplemente tendras que _cambiar de directorio_ con el comando @cd@ seguido del nombre del @nombre_de_tu_proyecto@ dependiendo de como le nombrastes anteriormente en la seccion de "Iniciar un nuevo sitio":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-instalaci%C3%B3n#iniciar-un-nuevo-sitio 
 
 @$ cd miproyecto@
 
-Una vez estes dentro de esta carpeta o directorio tú vas a correr en tu terminal o bash el comando:
+Una vez estés dentro de esta carpeta o directorio tú vas a correr en tu terminal o bash el comando:
 
 @$ python manage.py runserver@
 
@@ -148,4 +148,4 @@ Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo e
 
 h1. *&#8594;* Dudas, Comentario o Bugs. 
 
-No dudes en buscar algún "Issue": https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue": https://github.com/CodigoSur/cyclope/issues.
+No dudes en buscar algún "Issue":https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue":https://github.com/CodigoSur/cyclope/issues.
