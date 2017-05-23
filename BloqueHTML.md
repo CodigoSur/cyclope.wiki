@@ -6,15 +6,15 @@ Para agregar el bloque html clic en agregar en Bloques html.
 
 ![bloqueshtml](images/BloqueHTML_1.png)
 
-Una vez ahí ingresaremos nuestro código html.
-
-![bloqueshtml](images/BloqueHTML_2.png)
-
 **Titulo**: Ingresamos el título del Bloque HTML.
 
 **Texto**: Pegaremos el código html que nos permitirar desplegar nuestro bloque.
 
 ![bloqueshtml](images/BloqueHTML_3.png)
+
+Una vez ahí ingresaremos nuestro código html.
+
+![bloqueshtml](images/BloqueHTML_2.png)
 
 Lo siguiente es decirle a CyclopeCMS dónde mostrar el un video. Para configurar vamos a Esquemas y le indicamos en que región debe mostrar el bloque, tipo, vista y contenido.   
 
