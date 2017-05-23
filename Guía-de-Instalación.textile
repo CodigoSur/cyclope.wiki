@@ -5,34 +5,35 @@ El instalador hace usos de un mínimo de programas que deben estar previamente i
 * *Python 2.7*. Es un lenguaje de programación interpretado y de  código legible. 
 
 ***
-h1. Instalación en GNU/Linux.
+h1. *&#8595;* Instalación en GNU/Linux.
 
 En cyclope existen dos versiones a instalar, una que es para "usuarios" y otra que es para "desarrolladores" en ambos casos los procesos de instalación varian un poco por lo cual hemos descripto ambos procesos por separado y uno detrás de otro, siendo así que:
 
-# Instalación para Usuario.
-# Instalación para Desarrollo.
+1. "Instalación para Usuario":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n/_edit#1-instalaci%C3%B3n-para-usuario-1
+
+2.  "Instalación para Desarrollo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n/_edit#2-instalaci%C3%B3n-para-desarrollo
 
 h2. *1.* Instalación para Usuario.
 
 Para simplificar la instalación, mantenemos un archivo como instalador para sistemas GNU/Linux (Debian, Ubuntu y derivados)
 
-1. Tendrás que abrir una terminal o bash en tu computadora. 
+# Tendrás que abrir una terminal o bash en tu computadora. 
 
-2. Tendrás que ingresar en modo #root eso con el comando:
+#_ Tendrás que ingresar en modo @root@ eso con el comando:
 @$ su@
 
-3. Ingresa tu contraseña de #root, de hacerlo bien pasaras de ver un signo de dolar o "$" a un signo de numeral o "#".
+#_ Ingresa tu contraseña de @root@, de hacerlo bien pasaras de ver un signo de dolar o @$@ a un signo de numeral o @#@.
 
-4. Copias la siguiente linea desde la palabra "wget" hasta "./installer".
+#_ Copias la siguiente linea desde la palabra @wget@ hasta @./installer@.
 @$ wget https://raw.githubusercontent.com/CodigoSur/cyclope/development/installer && chmod +x installer; ./installer@
 
-5. Pegalo en tú terminal o bash y dale Enter o Intro, y mira la magia del terminal ser.
+#_ Pegalo en tú terminal o bash y dale _Enter_ o _Intro_, y mira la magia del terminal ser.
 
-El instalador creara el ambiente virtual _(virtualenv)_ en el directorio *cyclope_workenv* e instala _CyclopeCMS_ y sus dependencias dentro del mismo. ¡Así de fácil! ¡Listo, esta instalado!
+El instalador creara el ambiente virtual *_(virtualenv)_* en el directorio *cyclope_workenv* e instala *_CyclopeCMS_* y sus dependencias dentro del mismo. _¡Así de fácil, esta Listo!_
 
-A continuación leerás sobre el proceso de instalación de la versión de desarrollo, tú saltate todo hasta donde dice "Iniciar un sitio nuevo", *¡Dale, tu puedes! ¡Sigamos adelante!*.
+A continuación leerás sobre el proceso de instalación de la versión de desarrollo, tú saltate todo hasta donde dice "Iniciar un sitio nuevo", _¡Dale, tú puedes! ¡Sigamos adelante!_
 
-h3. *(2)* Instalación para Desarrollo.
+h2. *2.* Instalación para Desarrollo.
 
 Primero y antes que nada tendrás que verificar y/o instalar una dependencia ademas de las que solicitamos al inicio de esta guía, ese es: 
 * *Pip 9.0.1* que es un sistema de gestión de paquetes de Python.
