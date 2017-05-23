@@ -2,9 +2,15 @@ h1. *&#129055;* Dependencias.
 
 El instalador hace usos de un mínimo de programas que deben estar previamente instalados en tu computadora, antes de iniciar a hacer uso de Cyclope, sera bueno que verifiques y/o instales las siguientes dependencias:
 
-* *Git 2.7*. Sistema de control de versiones distribuido.
+* *Git 2.7*. Sistema de control de versiones distribuido. Para verificarlo tendras que abrir tu terminal o bash y en ella hacer uso del comando:
+
+@$ git --version@
 
 !images/GuiaDeInstalacion/VerificarVersionDeGit_.png(Version de Git)!
+
+sino, lo tienes intalado utiliza:
+
+@$ sudo apt install git@
 
 * *Python 2.7*. Es un lenguaje de programación interpretado y de  código legible. 
 
