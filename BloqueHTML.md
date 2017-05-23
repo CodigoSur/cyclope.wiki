@@ -1,11 +1,10 @@
-bq. Esta documentación está incompleta: "https://github.com/CodigoSur/cyclope/issues/58":https://github.com/CodigoSur/cyclope/issues/58
-
 CyclopeCMS permite incluir todo tipo de información en el sitio. Aparte de las páginas estáticas, los artículos o los contenidos multimedia, es común que necesitemos ingresar algún tipo de contenido HTML (lenguaje de programación para web). 
 
 Por ejemplo, un video o un widget de una red social. Para eso lo primero que debemos hacer es copiar el código HTML desde la web del video o de la red social y crear un nuevo Bloque HTML. 
 
-Para agregar el bloque clic en agregar en Bloques html.
-img-Cap-4.3.1
+Para agregar el bloque html clic en agregar en Bloques html.
+
+
 
 Titulo: Ingresamos el título del Bloque HTML.
 
