@@ -7,6 +7,7 @@ Primero necesitamos modificar el archivo de configuración de nuestro proyecto p
 Debemos buscar las líneas:
 
 ``#CYCLOPE_LOCAL_THEMES_DIR = os.path.join(CYCLOPE_PROJECT_PATH, 'templates/cyclope/....../')``
+
 ``#CYCLOPE_LOCAL_THEMES_MEDIA_PREFIX = '/media/........../'``
 
 Y las descomentamos borrando el caracter “#” que figura al comienzo de cada línea.
