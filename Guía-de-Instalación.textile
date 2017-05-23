@@ -19,17 +19,17 @@ h2. *&#129078;* Instalación para Usuario.
 
 Para simplificar la instalación, mantenemos un archivo como instalador para sistemas GNU/Linux (Debian, Ubuntu y derivados)
 
-# Tendrás que abrir una terminal o bash en tu computadora. 
+*1.* Tendrás que abrir una terminal o bash en tu computadora. 
 
-#_ Tendrás que ingresar en modo @root@ eso con el comando:
+*2.* Tendrás que ingresar en modo @root@ eso con el comando:
 @$ su@
 
-#_ Ingresa tu contraseña de @root@, de hacerlo bien pasaras de ver un signo de dolar o @$@ a un signo de numeral o @#@.
+*3.* Ingresa tu contraseña de @root@, de hacerlo bien pasaras de ver un signo de dolar o @$@ a un signo de numeral o @#@.
 
-#_ Copias la siguiente linea desde la palabra @wget@ hasta @./installer@.
+*4.* Copias la siguiente linea desde la palabra @wget@ hasta @./installer@.
 @$ wget https://raw.githubusercontent.com/CodigoSur/cyclope/development/installer && chmod +x installer; ./installer@
 
-#_ Pegalo en tú terminal o bash y dale _Enter_ o _Intro_, y mira la magia del terminal ser.
+*5.* Pegalo en tú terminal o bash y dale _Enter_ o _Intro_, y mira la magia del terminal ser.
 
 El instalador creara el ambiente virtual *_(virtualenv)_* en el directorio *cyclope_workenv* e instala *_CyclopeCMS_* y sus dependencias dentro del mismo. _¡Así de fácil, esta Listo!_
 
