@@ -6,7 +6,7 @@ El instalador hace usos de un mínimo de programas que deben estar previamente i
 
 @$ git --version@
 
-!images/GuiaDeInstalacion/VerificarVersionDeGit_.png(Version de Git)!
+!images/GuiaDeInstalacion/VerificarVersionDeGit_.png(img: Version de git)!
 
 sino, lo tienes intalado utiliza:
 
