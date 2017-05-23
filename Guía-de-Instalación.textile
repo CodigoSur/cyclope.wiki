@@ -17,7 +17,7 @@ En cyclope existen dos versiones a instalar, una que es para "usuarios" y otra q
 
 ***
 
-h2. *1.* Instalación para Usuario.
+h2. *&#8595; 1.* Instalación para Usuario.
 
 Para simplificar la instalación, mantenemos un archivo como instalador para sistemas GNU/Linux (Debian, Ubuntu y derivados)
 
@@ -88,7 +88,7 @@ p{font-size:0.8em}. Nótese que _~/cyclope_ debe ser _tu_ ruta a donde copiaste 
 
 ***
 
-h2. Iniciar un nuevo sitio
+h1. *&#8594;* Iniciar un nuevo sitio.
 
 *Lo primero hacer siempre que quieras iniciar o trabajar en el sitio tendras que activar en la terminal o bash con el comando @source@ de la siguiente forma:
 
@@ -102,58 +102,49 @@ Luego de un pequeña espera ya tendras creado un proyecto de demostración listo
 
 ***
 
-h2. Comenzar a usar Cyclope
+h1. *&#8594;* Configuración inicial de Cyclope
 
-Para correr cyclope, recuerda que tu entorno virtual de cyclope debe estar activado:
+¡No olvides! que para correr cyclope, debes tener *activo* tu entorno virtual de cyclope, eso lo haces con el comando @source@ en tu terminal o bash:
 
 @$ source cyclope_workenv/bin/activate@
 
-Luego simplemente
+Luego de aseguarte que este activo tú simplemente tendras que _cambiar de directorio_ con el comando @cd@ seguido del nombre del @nombre_de_tu_proyecto@ dependiendo de como le nombrastes anteriormente en la seccion de "Iniciar un nuevo sitio": https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-instalaci%C3%B3n#iniciar-un-nuevo-sitio 
 
 @$ cd miproyecto@
+
+Una vez estes dentro de esta carpeta o directorio tú vas a correr en tu terminal o bash el comando:
+
 @$ python manage.py runserver@
 
-Esto lanza el servidor de desarrollo para cyclope.
+Esto lanzara el servidor de desarrollo para cyclope. 
+p{font-size:0.8em}. Nótese que la terminal donde estas trabajando esto tendras que quedar abierta a lo largo de toda tu sesión de trabajo con Cyclope cada vez que ingreses a trabajar en esta versión de prueba.
 
-A esta altura deberías poder ver el sitio de demo navegando a la dirección:
+Y bueno a esta altura deberías poder ver el sitio de demo navegando a la dirección, que encontraras en tu terminal o bash que deberia estar compuesta mas o menos de esta manera:
 
 @http://localhost:8000/@
 
-Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas presionando las teclas _Ctrl+C_. 
-Para desactivar el entorno de pruebas, usarás el comando:
-
-@$ deactivate@
-
+Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas presionando las teclas _Ctrl+C_ o escribiendo el comando @$ deactivate@ como tú prefieras. En este momento si es la primera vez que ingresaras a probar Cyclope de forma local tendras que configurar un primer usuario administrador, te enseñamos esto mas adelante. 
 
 ***
 
+h2. Primer Usuario en Cyclope "EL Administrador".
 
-h2. Usuario administrador
-
-El sitio de administración estará disponible en la ubicación:
+Primero tendras que ingresar al sitio de administración al cual podras ingresar agrando la palabra @admin@ al final de la url de tu servidor local, deberia terminar leyendoso algo como lo siguiente dependiendo del enlance que te entregara anteriormente la terminal o bash:
 
 @http://localhost:8000/admin@
 
-Puedes crear un usuario de administrador con el comando de _Django_ *createsuperuser*:
-
-Como siempre, primero debes activar el entorno virtual
+Para crear a este primer usuario _administrador_ usaremos un comando de _Django_ conocido @createsuperuser@, esto es muy sencillo antes que nada no olvides verificar que el entorno virtual este *activo* eso siempre con el comando:
 
 @$ source cyclope_workenv/bin/activate@
 
-Para luego llamar así al comando:
+Luego, haras uso del comando @createsuperuser@, con el siguiente comando:
 
 @$ python manage.py createsuperuser@
 
-Podrás entonces ingresar el _nombre de usuario_, _correo electrónico_ y la _contraseña_ (dos veces)
-
-bc. Username (leave blank to use 'admin'): administrador
-E-mail address: 
-Password: 
-Password (again): 
-Superuser created successfully.
+Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo electrónico_ y la _contraseña_ (dos veces), una vez finalizado podras ingrasar al CMS Cyclope y comenzar a trabajar en tú sitio local sin ningun problema.
 
 ***
 
-h2. Cheke ;)
+h2. Dudas, Comentario o Bugs. 
 
-Por cualquier error o problema con estas instrucciones, por favor déjanos un comentario.
+No dudes en buscar algun "Issue": https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue": https://github.com/CodigoSur/cyclope/issues.
