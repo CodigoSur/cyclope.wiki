@@ -127,7 +127,7 @@ Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas 
 
 ***
 
-h2. Primer Usuario en Cyclope "EL Administrador".
+h1. *&#8594;* Primer Usuario en Cyclope "EL Administrador".
 
 Primero tendras que ingresar al sitio de administración al cual podras ingresar agrando la palabra @admin@ al final de la url de tu servidor local, deberia terminar leyendoso algo como lo siguiente dependiendo del enlance que te entregara anteriormente la terminal o bash:
 
@@ -145,6 +145,6 @@ Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo e
 
 ***
 
-h2. Dudas, Comentario o Bugs. 
+h1. *&#8594;* Dudas, Comentario o Bugs. 
 
 No dudes en buscar algun "Issue": https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue": https://github.com/CodigoSur/cyclope/issues.
