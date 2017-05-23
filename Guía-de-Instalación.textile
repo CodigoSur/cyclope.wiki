@@ -88,29 +88,29 @@ p{font-size:0.8em}. Nótese que _~/cyclope_ debe ser _tu_ ruta a donde copiaste 
 
 h1. *&#129054;* Iniciar un nuevo sitio.
 
-*Lo primero hacer siempre que quieras iniciar o trabajar en el sitio tendras que activar en la terminal o bash con el comando @source@ de la siguiente forma:
+*1.* Lo primero hacer siempre que quieras iniciar o trabajar en el sitio tendras que activar en la terminal o bash con el comando @source@ de la siguiente forma:
 
 @$ source cyclope_workenv/bin/activate@
 
-* Una vez activado el entorno podras crear un nuevo sitio, simplemente ejecutando el comando:
+*2.* Una vez activado el entorno podras crear un nuevo sitio, simplemente ejecutando el comando:
 
 @$ cyclopeproject nombre_de_tu_proyecto@
 
-Luego de un pequeña espera ya tendras creado un proyecto de demostración listo para usar en la carpeta *nombre_de_tu_proyecto* (o como quieras llamarle el sitio) dentro de esta carpeta se encuentra un mínimo de información como *demo* para que familiarizarse con Cyclope se mucho mas sencillo.
+*3.* Luego de un pequeña espera ya tendras creado un proyecto de demostración listo para usar en la carpeta *nombre_de_tu_proyecto* (o como quieras llamarle el sitio) dentro de esta carpeta se encuentra un mínimo de información como *demo* para que familiarizarse con Cyclope se mucho mas sencillo.
 
 ***
 
 h1. *&#129054;* Configuración inicial de Cyclope
 
-¡No olvides! que para correr cyclope, debes tener *activo* tu entorno virtual de cyclope, eso lo haces con el comando @source@ en tu terminal o bash:
+_¡No olvides!_ que para correr cyclope, debes tener *activo* tu entorno virtual de cyclope, eso lo haces con el comando @source@ en tu terminal o bash:
 
 @$ source cyclope_workenv/bin/activate@
 
-Luego de aseguarte que este activo tú simplemente tendras que _cambiar de directorio_ con el comando @cd@ seguido del nombre del @nombre_de_tu_proyecto@ dependiendo de como le nombrastes anteriormente en la seccion de "Iniciar un nuevo sitio":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-instalaci%C3%B3n#iniciar-un-nuevo-sitio 
+*1.* Ahora tendras que _cambiar de directorio_ con el comando @cd@ seguido del nombre del @nombre_de_tu_proyecto@ dependiendo de como le nombrastes anteriormente en la seccion de "Iniciar un nuevo sitio":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-instalaci%C3%B3n#iniciar-un-nuevo-sitio 
 
 @$ cd miproyecto@
 
-Una vez estés dentro de esta carpeta o directorio tú vas a correr en tu terminal o bash el comando:
+*2.* Una vez estés dentro de esta carpeta o directorio tú vas a correr en tu terminal o bash el comando:
 
 @$ python manage.py runserver@
 
@@ -118,25 +118,25 @@ Esto lanzara el servidor de desarrollo para cyclope.
 
 p{font-size:0.8em}. Nótese que la terminal donde estas trabajando esto tendras que quedar abierta a lo largo de toda tu sesión de trabajo con Cyclope cada vez que ingreses a trabajar en esta versión de prueba.
 
-Y bueno a esta altura deberías poder ver el sitio de demo navegando a la dirección, que encontraras en tu terminal o bash que deberia estar compuesta mas o menos de esta manera:
+*3.* Y bueno a esta altura deberías poder ver el sitio de demo navegando a la dirección, que encontraras en tu terminal o bash que deberia estar compuesta mas o menos de esta manera:
 
 @http://localhost:8000/@
 
-Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas presionando las teclas _Ctrl+C_ o escribiendo el comando @$ deactivate@ como tú prefieras. En este momento si es la primera vez que ingresaras a probar Cyclope de forma local tendras que configurar un primer usuario administrador, te enseñamos esto mas adelante. 
+*&#129052;* Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas presionando las teclas _Ctrl+C_ o escribiendo el comando @$ deactivate@ como tú prefieras. En este momento si es la primera vez que ingresaras a probar Cyclope de forma local tendras que configurar un primer usuario administrador, te enseñamos esto mas adelante. 
 
 ***
 
 h1. *&#129054;* Primer Usuario en Cyclope.
 
-Primero tendrás que ingresar al sitio de administración al cual podrás ingresar agrando la palabra @admin@ al final de la url de tu servidor local, debería terminar leyendo algo como lo siguiente dependiendo del enlace que te entregara anteriormente la terminal o bash:
+*1.* Primero tendrás que ingresar al sitio de administración al cual podrás ingresar agrando la palabra @admin@ al final de la url de tu servidor local, debería terminar leyendo algo como lo siguiente dependiendo del enlace que te entregara anteriormente la terminal o bash:
 
 @http://localhost:8000/admin@
 
-Para crear a este primer usuario _administrador_ usaremos un comando de _Django_ conocido @createsuperuser@, esto es muy sencillo antes que nada no olvides verificar que el entorno virtual este *activo* eso siempre con el comando:
+*2.* Para crear a este primer usuario _administrador_ usaremos un comando de _Django_ conocido @createsuperuser@, esto es muy sencillo antes que nada no olvides verificar que el entorno virtual este *activo* eso siempre con el comando:
 
 @$ source cyclope_workenv/bin/activate@
 
-Luego, haras uso del comando @createsuperuser@, con el siguiente comando:
+*3.* Luego, haras uso del comando @createsuperuser@, con el siguiente comando:
 
 @$ python manage.py createsuperuser@
 
