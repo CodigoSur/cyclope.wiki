@@ -4,30 +4,17 @@ Por ejemplo, un video o un widget de una red social. Para eso lo primero que deb
 
 Para agregar el bloque html clic en agregar en Bloques html.
 
+IMAGEN
+
+**Titulo**: Ingresamos el título del Bloque HTML.
+
+**Texto**: Pegaremos el código html que nos permitirar desplegar nuestro bloque.
+
+IMAGEN
 
 
-Titulo: Ingresamos el título del Bloque HTML.
+Lo siguiente es decirle a CyclopeCMS dónde mostrar el un video. Para configurar vamos a Esquemas y le indicamos en que región debe mostrar el bloque, tipo, vista y contenido.   
 
-Texto: Pegaremos el código html que nos permitirar desplegar nuestro bloque.
+IMAGEN
 
-img-Cap-4.3.2
-
-
-Lo siguiente es decirle a CyclopeCMS dónde mostrar el un video.  Para configurar vamos a la sección de Esquemas. 
-
-img-Cap-4.3.3
-
-Hacer click en el botón del más de la región.
-
-Le indicamos en que región debe mostrar el bloque, tipo, vista y contenido.   
-
-Img-Cap-4.3.4
-
-Visualicemos nuestro bloque:
-
-img-Cap-4.3.5
-
-
-Video-tutorial
-Recomendamos como siempre verlo en “Pantalla Completa” y en 720 de resolución.
-URL para ver el video-tutorial: http://youtu.be/3N_nel-3n4U
+Listo, nuestro bloquehtml ya estará disponible en nuestro sitio :)
