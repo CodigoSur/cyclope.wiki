@@ -21,7 +21,7 @@ Luego entra CyclopeCMS y en Dashboard > Diseño seleccionar el nuevo tema.
 
 Enjoy :)
 
-Algunas cosas importantes:
+## Algunas cosas importantes:
 
 * La carpeta 'custom' contiene el html del Tema: Si quieres cambiar la grilla o cualquier elemento HTML debes modificar los templates del Tema. Si quieres agregar nuevos templates y layouts puedes hacerlo desde el archivo `__init__.py` del tema.
 
