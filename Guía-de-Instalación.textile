@@ -7,7 +7,7 @@ El instalador hace usos de un mínimo de programas que deben estar previamente i
 
 ***
 
-h1. *&#8595;* Instalación en GNU/Linux.
+h1. *&#129055;* Instalación en GNU/Linux.
 
 En cyclope existen dos versiones a instalar, una que es para "usuarios" y otra que es para "desarrolladores" en ambos casos los procesos de instalación varian un poco por lo cual hemos descripto ambos procesos por separado y uno detrás de otro, siendo así que:
 * "Instalación para Usuario":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#1-instalaci%C3%B3n-para-usuario
@@ -86,7 +86,7 @@ p{font-size:0.8em}. Nótese que _~/cyclope_ debe ser _tu_ ruta a donde copiaste 
 
 ***
 
-h1. *&#8594;* Iniciar un nuevo sitio.
+h1. *&#129054;* Iniciar un nuevo sitio.
 
 *Lo primero hacer siempre que quieras iniciar o trabajar en el sitio tendras que activar en la terminal o bash con el comando @source@ de la siguiente forma:
 
@@ -100,7 +100,7 @@ Luego de un pequeña espera ya tendras creado un proyecto de demostración listo
 
 ***
 
-h1. *&#8594;* Configuración inicial de Cyclope
+h1. *&#129054;* Configuración inicial de Cyclope
 
 ¡No olvides! que para correr cyclope, debes tener *activo* tu entorno virtual de cyclope, eso lo haces con el comando @source@ en tu terminal o bash:
 
@@ -126,7 +126,7 @@ Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas 
 
 ***
 
-h1. *&#8594;* Primer Usuario en Cyclope.
+h1. *&#129054;* Primer Usuario en Cyclope.
 
 Primero tendrás que ingresar al sitio de administración al cual podrás ingresar agrando la palabra @admin@ al final de la url de tu servidor local, debería terminar leyendo algo como lo siguiente dependiendo del enlace que te entregara anteriormente la terminal o bash:
 
@@ -144,7 +144,7 @@ Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo e
 
 ***
 
-h1. *&#8594;* Dudas, Comentarios o Bugs. 
+h1. *&#128935;* Dudas, Comentarios o Bugs. 
 
 No dudes en buscar algún "Issue":https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue":https://github.com/CodigoSur/cyclope/issues. 
 
