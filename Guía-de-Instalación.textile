@@ -17,7 +17,7 @@ En cyclope existen dos versiones a instalar, una que es para "usuarios" y otra q
 
 ***
 
-h2. *&#8595; 1.* Instalación para Usuario.
+h2. *1.* Instalación para Usuario.
 
 Para simplificar la instalación, mantenemos un archivo como instalador para sistemas GNU/Linux (Debian, Ubuntu y derivados)
 
@@ -37,7 +37,7 @@ El instalador creara el ambiente virtual *_(virtualenv)_* en el directorio *cycl
 
 A continuación leerás sobre el proceso de instalación de la versión de desarrollo, ahora puedes ir e "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#iniciar-un-nuevo-sitio. _¡Dale, tú puedes! ¡Sigamos adelante!_
 
-h2. *&#8595; 2.* Instalación para Desarrollo.
+h2. *2.* Instalación para Desarrollo.
 
 Primero y antes que nada tendrás que verificar y/o instalar una dependencia ademas de las que solicitamos al inicio de esta guía, esa es: 
 * *Pip 9.0.1* que es un sistema de gestión de paquetes de Python.
@@ -76,7 +76,7 @@ Crearemos entonces un entorno virtual nuevo para Cyclope con el comando:
 
 @$ virtualenv cyclope_workenv@
 
-h4. La ultima versión siempre.
+h4. *&#11118;* La ultima versión siempre.
 
 Luego podrás simplemente actualizar _Cyclope_ con git haciendo uso de la linea de comando:
 
@@ -150,4 +150,4 @@ h1. *&#8594;* Dudas, Comentarios o Bugs.
 
 No dudes en buscar algún "Issue":https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue":https://github.com/CodigoSur/cyclope/issues. 
 
-*¡Todo el equipo de desarrollo de Cyclope te lo agradeceremos!*
+*¡Todo el equipo de desarrollo de Cyclope te lo agradeceremos! &#128516; *
