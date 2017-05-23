@@ -9,8 +9,8 @@ h1. Instalación en GNU/Linux.
 
 En cyclope existen dos versiones a instalar, una que es para "usuarios" y otra que es para "desarrolladores" en ambos casos los procesos de instalación varian un poco por lo cual hemos descripto ambos procesos por separado y uno detrás de otro, siendo así que:
 
-*1. Instalación para Usuario.*
-*2. Instalación para Desarrollo.*
+# Instalación para Usuario.
+# Instalación para Desarrollo.
 
 h2. *1.* Instalación para Usuario.
 
