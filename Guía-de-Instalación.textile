@@ -1,4 +1,4 @@
-h1. Dependencias. 
+h1. *&#8595;* Dependencias. 
 
 El instalador hace usos de un mínimo de programas que deben estar previamente instalados en tu computadora, antes de iniciar a hacer uso de Cyclope, sera bueno que verifiques y/o instales las siguientes dependencias:
 * *Git 2.7*. Sistema de control de versiones distribuido.
