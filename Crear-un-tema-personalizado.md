@@ -36,7 +36,7 @@ Enjoy :)
 
 Algunas cosas importantes:
 
-La carpeta 'custom' contiene el html del Tema
-La carpeta 'custom_themes' contiene el css vacío del Tema
+* La carpeta 'custom' contiene el html del Tema
+* La carpeta 'custom_themes' contiene el css vacío del Tema
 
-Si cambias el nombre de las carpetas custom, asegúrate de cambiar también la ruta del css en el base.html
+Si cambias el nombre de las carpetas "custom", asegúrate de cambiar también la ruta del css en el base.html
