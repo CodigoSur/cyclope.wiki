@@ -6,13 +6,13 @@ Para agregar el bloque html clic en agregar en Bloques html.
 
 ![bloqueshtml](images/BloqueHTML_1.png)
 
-Una vez ahí ingresaremos nuestro código html.
-
-![bloqueshtml](images/BloqueHTML_2.png)
-
 **Titulo**: Ingresamos el título del Bloque HTML.
 
 **Texto**: Pegaremos el código html que nos permitirar desplegar nuestro bloque.
+
+![bloqueshtml](images/BloqueHTML_2.png)
+
+Una vez ahí ingresaremos nuestro código html.
 
 ![bloqueshtml](images/BloqueHTML_3.png)
 
