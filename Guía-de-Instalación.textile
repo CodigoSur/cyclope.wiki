@@ -145,7 +145,6 @@ Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo e
 ***
 
 h1. *&#128935;* Dudas, Comentarios o Bugs. 
-
 No dudes en buscar algún "Issue":https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue":https://github.com/CodigoSur/cyclope/issues. 
 
 *¡Todo el equipo de desarrollo de Cyclope te lo agradeceremos!* *&#128516;*
