@@ -17,7 +17,7 @@ Grabamos y cerramos el archivo.
 
 Los temas serán guardados en nuestro proyecto según la ruta (path) que definimos en el paso anterior. Por lo tanto la idea es clonar el tema base para a partir de ahí modificarlo según nuestros requerimientos.
 
-1. Descarga el tema custom_theme de aquí.
+1. Descarga el tema custom_theme de [aquí](https://github.com/mezcalit/cyclope_custom_theme/archive/master.zip).
 1. Dentro del sitio de tu proyecto ('tudominio.org/cyclope_project') copia el archivo settings.py y las carpetas 'templates' y 'static' con todo su contenido.
 
 ### Paso 3
