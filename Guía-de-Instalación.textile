@@ -1,16 +1,18 @@
-h2. Dependencias.
+h1. Dependencias. 
 
 El instalador hace usos de un mínimo de programas que deben estar previamente instalados en tu computadora, antes de iniciar a hacer uso de Cyclope, sera bueno que verifiques y/o instales las siguientes dependencias:
 * *Git 2.13*. Sistema de control de versiones distribuido.
 * *Python 2.7*. Es un lenguaje de programación interpretado y de  código legible. 
 
-h2. Instalación en GNU/Linux.
+***
+h1. Instalación en GNU/Linux.
 
 En cyclope existen dos versiones a instalar, una que es para "usuarios" y otra que es para "desarrolladores" en ambos casos los procesos de instalación varian un poco por lo cual hemos descripto ambos procesos por separado y uno detrás de otro, siendo así que:
-* *(1)* Instalación para usuario.
-* *(2)* Instalación para desarrollo.
 
-h3. *(1)* Instalación para Usuario.
+*1. Instalación para Usuario.*
+*2. Instalación para Desarrollo.*
+
+h2. *1.* Instalación para Usuario.
 
 Para simplificar la instalación, mantenemos un archivo como instalador para sistemas GNU/Linux (Debian, Ubuntu y derivados)
 
