@@ -16,6 +16,6 @@ Una vez ahí ingresaremos nuestro código html.
 
 ![bloqueshtml](images/BloqueHTML_3.png)
 
-Lo siguiente es decirle a CyclopeCMS dónde mostrar el un video. Para configurar vamos a Esquemas y le indicamos en que región debe mostrar el bloque, tipo, vista y contenido.   
+Lo siguiente es decirle a CyclopeCMS dónde mostrar el BloqueHTML. Para configurarlo vamos a [Esquemas] y le indicamos en que región debe mostrar el bloque.
 
-Listo, nuestro bloque html ya estará disponible en nuestro sitio :)
+Ahora nuestro bloque html ya estará disponible en nuestro sitio :)
