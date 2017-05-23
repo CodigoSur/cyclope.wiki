@@ -23,7 +23,8 @@ Enjoy :)
 
 Algunas cosas importantes:
 
-* La carpeta 'custom' contiene el html del Tema
-* La carpeta 'custom_themes' contiene el css vacío del Tema
+* La carpeta 'custom' contiene el html del Tema: Si quieres cambiar la grilla o cualquier elemento HTML debes modificar los templates del Tema. Si quieres agregar nuevos templates y layouts puedes hacerlo desde el archivo `__init__.py` del tema.
+
+* La carpeta 'custom_themes' contiene el css vacío del Tema llamado `cyclope.css`. Puedes escribir tu CSS o pisar los estilos de Bootstrap para lograr la apariencia deseada.
 
 Si cambias el nombre de las carpetas "custom", asegúrate de cambiar también la ruta del css en el base.html
