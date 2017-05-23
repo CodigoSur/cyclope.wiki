@@ -142,10 +142,12 @@ Luego, haras uso del comando @createsuperuser@, con el siguiente comando:
 
 @$ python manage.py createsuperuser@
 
-Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo electrónico_ y la _contraseña_ (dos veces), una vez finalizado podras ingrasar al CMS Cyclope y comenzar a trabajar en tú sitio local sin ningun problema.
+Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo electrónico_ y la _contraseña_ (dos veces), una vez finalizado podras ingresar al CMS Cyclope y comenzar a trabajar en tú sitio local sin ningún problema.
 
 ***
 
-h1. *&#8594;* Dudas, Comentario o Bugs. 
+h1. *&#8594;* Dudas, Comentarios o Bugs. 
 
-No dudes en buscar algún "Issue":https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue":https://github.com/CodigoSur/cyclope/issues.
+No dudes en buscar algún "Issue":https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue":https://github.com/CodigoSur/cyclope/issues. 
+
+*¡Todo el equipo de desarrollo de Cyclope te lo agradeceremos!*
