@@ -117,6 +117,7 @@ Una vez estes dentro de esta carpeta o directorio tú vas a correr en tu termina
 @$ python manage.py runserver@
 
 Esto lanzara el servidor de desarrollo para cyclope. 
+
 p{font-size:0.8em}. Nótese que la terminal donde estas trabajando esto tendras que quedar abierta a lo largo de toda tu sesión de trabajo con Cyclope cada vez que ingreses a trabajar en esta versión de prueba.
 
 Y bueno a esta altura deberías poder ver el sitio de demo navegando a la dirección, que encontraras en tu terminal o bash que deberia estar compuesta mas o menos de esta manera:
@@ -127,9 +128,9 @@ Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas 
 
 ***
 
-h1. *&#8594;* Primer Usuario en Cyclope "EL Administrador".
+h1. *&#8594;* Primer Usuario en Cyclope.
 
-Primero tendras que ingresar al sitio de administración al cual podras ingresar agrando la palabra @admin@ al final de la url de tu servidor local, deberia terminar leyendoso algo como lo siguiente dependiendo del enlance que te entregara anteriormente la terminal o bash:
+Primero tendrás que ingresar al sitio de administración al cual podrás ingresar agrando la palabra @admin@ al final de la url de tu servidor local, debería terminar leyendo algo como lo siguiente dependiendo del enlace que te entregara anteriormente la terminal o bash:
 
 @http://localhost:8000/admin@
 
@@ -147,4 +148,4 @@ Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo e
 
 h1. *&#8594;* Dudas, Comentario o Bugs. 
 
-No dudes en buscar algun "Issue": https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue": https://github.com/CodigoSur/cyclope/issues.
+No dudes en buscar algún "Issue": https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue": https://github.com/CodigoSur/cyclope/issues.
