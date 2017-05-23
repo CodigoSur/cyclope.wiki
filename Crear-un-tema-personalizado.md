@@ -5,17 +5,17 @@ Crear un tema nuevo en CyclopeCMS es bastante fácil. Sin embargo, requerirá qu
 Los temas serán guardados en nuestro proyecto según la ruta (path) que definimos en el paso anterior. Por lo tanto la idea es clonar el tema base para a partir de ahí modificarlo según nuestros requerimientos.
 
 1. Descarga el tema custom_theme de [aquí](https://github.com/CodigoSur/cyclope_custom_theme/archive/master.zip).
-1. Dentro del sitio de tu proyecto ('tudominio.org/cyclope_project') copia el archivo settings.py y las carpetas 'templates' y 'static' con todo su contenido.
+1. Dentro del sitio de tu proyecto ('tudominio.org/cyclope_project') copia el archivo `settings.py` y las carpetas `templates` y `static` con todo su contenido.
 
 ### Paso 2
 
 Ahora puedes agregar tu tema al repositorio Git. Es importante que forcemos el 'git add' de 'static', ya que está ignorado y de lo contrario no funcionará.
 
-``git add -f static/custom_themes``
+`git add -f static/custom_themes`
 
-``git add -f templates``
+`git add -f templates`
 
-``git commit -m "agregado el tema"``
+`git commit -m "agregado el tema"`
 
 Luego entra CyclopeCMS y en Dashboard > Diseño seleccionar el nuevo tema.
 
