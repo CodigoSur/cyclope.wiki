@@ -25,7 +25,9 @@ Los temas serán guardados en nuestro proyecto según la ruta (path) que definim
 Ahora puedes agregar tu tema al repositorio Git. Es importante que forcemos el 'git add' de 'static', ya que está ignorado y de lo contrario no funcionará.
 
 ``git add -f static/custom_themes``
+
 ``git add -f templates``
+
 ``git commit -m "agregado el tema"``
 
 Luego entra CyclopeCMS y en Dashboard > Diseño seleccionar el nuevo tema.
