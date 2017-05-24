@@ -62,7 +62,7 @@ El instalador creara el ambiente virtual *_(virtualenv)_* en el directorio *cycl
 
 A continuación leerás sobre el proceso de instalación de la versión de desarrollo, ahora puedes ir e "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#iniciar-un-nuevo-sitio. _¡Dale, tú puedes! ¡Sigamos adelante!_
 
-h2. *&#129078;* Instalación para Desarrollo.
+h2. *&#129078;* Instalación para Desarrolladores.
 
 Primero y antes que nada tendrás que verificar y/o instalar una dependencia ademas de las que solicitamos al inicio de esta guía, esa es: 
 * *Pip 9.0.1* que es un sistema de gestión de paquetes de Python.
