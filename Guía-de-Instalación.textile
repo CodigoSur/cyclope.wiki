@@ -204,7 +204,7 @@ h1. *&#129054;* Creando perfil de administración.
 
 @http://localhost:8000/admin@
 
-!images/GuiaDeInstalacion/8000Admin.png(img: url admin)!
+!images/GuiaDeInstalacion/URLadmin.png(img: url admin)!
 
 Al darle _Enter_ o _Intro_ veras algo como esto: 
 
