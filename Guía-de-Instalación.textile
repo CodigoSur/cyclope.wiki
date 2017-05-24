@@ -88,7 +88,7 @@ Entonces, ahora crearemos un _entorno virtual_ o *virtualenv* para Cyclope. Un e
 Esto permitira aislar este proceso de otros programas, que podrían necesitar versiones distintas de estas librerías.
 instalar Virtualenv
 
-h4. 1. Instalando Virtualenv.
+h4. *1.* Instalando Virtualenv.
 
 Puedes instalar virtualenv usando @pip@ haciendo uso del siguiente comando:
 
@@ -96,9 +96,9 @@ Puedes instalar virtualenv usando @pip@ haciendo uso del siguiente comando:
 
 !images/GuiaDeInstalacion/InstallVirtualenv.png(img: Instalacion de Virtualenv)!
 
-h4. 2. Creando el entorno virtual.
+h4. *2.* Creando el entorno virtual.
 
-*1.* Crearemos entonces un entorno virtual nuevo para Cyclope con el comando:
+* Crearemos entonces un entorno virtual nuevo para Cyclope con el comando:
 
 @$ virtualenv cyclope_workenv@
 
@@ -106,19 +106,19 @@ h4. 2. Creando el entorno virtual.
 
 Pero ya que estas interesado en el desarrollo de Cyclope y por lo tanto estamos constantemente mejorando y actualizando _CyclopeCMS_ este movimiento lo aglomeramos en una rama *development o desarrollo* que manejamos con _Git_ a través de "GitHub":https://github.com/CodigoSur/cyclope.git
 
-*2.* Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope CMS_ a tu computador e instalarlo localmente, para ello utilizaras habra que hacer uso del comando:
+* 2 Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope CMS_ a tu computador e instalarlo localmente, para ello utilizaras habra que hacer uso del comando:
 
 @~$ git clone https://github.com/CodigoSur/cyclope.git@
 
 !images/GuiaDeInstalacion/GitCloneCyclope.png(img: Git clone)!
 
-*3.* Luego hay que no olvides activar el _entorno virtual_ o *virtualenv* ello con el comando:
+* Luego hay que no olvides activar el _entorno virtual_ o *virtualenv* ello con el comando:
 
 @~$ source cyclope_workenv/bin/activate@
 
 !images/GuiaDeInstalacion/Cyclope_workenv.png(img: Cyclope workenv)!
 
-*4.* Ahora, buscando un poco mas de comodidad agregaremos un _flag_ con @-e@ para hacer editable y te evitará de tener que reinstalar cada vez que quieras probar una nueva funcionalidad. Para ello introduce el comando:
+* Ahora, buscando un poco mas de comodidad agregaremos un _flag_ con @-e@ para hacer editable y te evitará de tener que reinstalar cada vez que quieras probar una nueva funcionalidad. Para ello introduce el comando:
 
 @~$ pip install -e ~/cyclope@
 
