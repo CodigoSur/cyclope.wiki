@@ -21,7 +21,7 @@ Boletín Mensual (colección)
 *Paso 2*
 Crear una categoría relacionada a esa colección por ejemplo “Boletín #1”. Para esto debes ir al menú Inicio y ahí dar click sobre Categoria. 
 
-!images/Boletin/Categoría1.png(img: vista de colección)!
+!images/Boletin/Categoria1.png(img: vista de colección)!
 
 *Paso 3*
 Ir a Configuración Global e ingresar en Configuración del Sitio.
