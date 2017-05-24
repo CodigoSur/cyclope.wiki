@@ -32,7 +32,7 @@ Boletín Mensual (colección)
 * Boletín #2
 * Boletín #3
 
-Recuerda Guardar todos los cambios, el botón está al final de cada opción. 
+Recuerda *Guardar*, el botón está en la parte inferior de cada página. 
 
 h4. *Paso 3*
 
