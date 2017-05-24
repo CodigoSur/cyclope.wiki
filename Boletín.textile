@@ -31,13 +31,14 @@ h4. *Paso 3*
 
 Ir a Configuración Global e ingresar en "Configuración del Sitio":https://github.com/CodigoSur/cyclope/wiki/Configuraci%C3%B3n-del-sitio. 
 
-!images/Boletin/confsitio.png(img: vista de configuración del sitio)!
+!images/Boletin/confsitio.png(img:vista de configuración del sitio)!
 
 En la opción que dice Colección de Boletines seleccionar la colección creada para ese fin, en este caso sería "Boletín mensual". Acá le estoy diciendo a la configuración de mi sitio que la Colección (Boletín Mensual) es la predeterminada para anidar el contenido que va en cada boletín.   
 
-!images/Boletin/confisitio4.png(img: vista de la opción Coleccion de boletines)!
+!images/Boletin/confisitio4.png(img:vista de la opción Coleccion de boletines)!
 
 h4. Paso 4
+
 Ingresar a Complementos Boletín y hacer clic en agregar. 
 img-Cap-5.1.5
 Ud nunca debe crear más de un boletín.
