@@ -38,7 +38,7 @@ En cyclope existen dos versiones a instalar, una que es para "personas usuarias"
 
 ***
 
-h2. *&#187;;* Instalación para Personas Usuarias.
+h2. Instalación para Personas Usuarias.
 
 Para simplificar la instalación, mantenemos un archivo como instalador para sistemas GNU/Linux (Debian, Ubuntu y derivados)
 
@@ -63,7 +63,7 @@ A continuación leerás sobre el proceso de instalación de la versión de desar
 
 ***
 
-h2. *&#187;* Instalación para Desarrolladores.
+h2. Instalación para Desarrolladores.
 
 Primero y antes que nada tendrás que verificar y/o instalar una dependencia ademas de las que solicitamos al inicio de esta guía, esa es:
  
