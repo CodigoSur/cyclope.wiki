@@ -8,14 +8,9 @@ h3. *Pasos para configurar un boletín en un sitio web desde cero*
 
 h4. *Paso 1*
 
-Crear la colección Newsletter/Boletín aceptando todos los tipos de contenido que subirá en dicha colección, puede ser: artículos, imágenes, documentos, audios, videos, etc. Dentro de está colección estarán contenidos todos los demás boletines, por ejemplo: 
+Crear la colección Newsletter/Boletín aceptando todos los tipos de contenido que subirá en dicha colección, puede ser: artículos, imágenes, documentos, audios, videos, etc. Dentro de está colección estarán contenidos todos los demás boletines.
 
 !images/Boletin/coleccion1.png(img: vista de colección)!
-
-Boletín Mensual (colección)
-* Boletín #1 (categorías)
-* Boletín #2
-* Boletín #3
 
 !images/Boletin/coleccion2.png(img: vista de colección)!
 
@@ -30,6 +25,14 @@ Crear una categoría relacionada a esa colección por ejemplo “Boletín #1”.
 Se despliga el siguiente formulario. Es necesario crear una nueva categoría por cada número de boletín. 
 
 !images/Boletin/Categoria3.png(img: vista de colección)!
+
+Los dos pasos anteriores nos dan como resultado una estructura:
+Boletín Mensual (colección)
+* Boletín #1 (categorías)
+* Boletín #2
+* Boletín #3
+
+Recuerda Guardar todos los cambios, el botón está al final de cada opción. 
 
 h4. *Paso 3*
 
