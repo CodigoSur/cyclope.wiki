@@ -230,7 +230,7 @@ Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo e
 
 * Si ingresastes correctamente, pues entonces ya esta... viste estaba fácil. Ahora puedes continuar aprendiendo mas sobre Cyclope CMS en el "manual de uso":https://github.com/CodigoSur/cyclope/wiki/Manual-de-Uso-CyclopeCMS 
 
-¡BIENVENIDO A CYCLOPE CMS! *&#128516;*
+*&#128516;* *¡YA PUEDES HACER USO DE CYCLOPE CMS!* *&#128516;*
 
 !images/GuiaDeInstalacion/AdminPage.png(img: Pagina de Admin)!
 
