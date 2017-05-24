@@ -1,8 +1,10 @@
 Crear un tema nuevo en CyclopeCMS es bastante fácil. Sin embargo, requerirá que personalices tanto el html como el css para lograr la apariencia deseada. CyclopeCMS asume que diseñarás tu mismx tu propio tema. 
 
+Para esto hemos realizado un Custom Theme o Tema Personalizado que nos servirá de base para arrancar a diseñar nuestro propio tema. 
+
 ### Paso 1
 
-Los temas serán guardados en nuestro proyecto según la ruta (path) que definimos en el paso anterior. Por lo tanto la idea es clonar el tema base para a partir de ahí modificarlo según nuestros requerimientos.
+La idea es clonar el tema base para a partir de ahí modificarlo según nuestros requerimientos.
 
 1. Descarga el tema custom_theme de [aquí](https://github.com/CodigoSur/cyclope_custom_theme/archive/master.zip).
 1. Dentro del sitio de tu proyecto ('tudominio.org/cyclope_project') copia el archivo `settings.py` y las carpetas `templates` y `static` con todo su contenido.
