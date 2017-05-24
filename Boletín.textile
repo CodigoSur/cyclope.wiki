@@ -51,7 +51,7 @@ Se nos desplegará el siguiente formulario:
 2. Region center: 0 
 3. Region lateral: 0 
 
-!images/Boletin/boletin3.png(img: vista de colección)!
+!images/Boletin/contenidos.png(img: vista de colección)!
 
 Aquí se nos indica la configuración actual de las regiones que podremos modificar más abajo.
 
@@ -63,7 +63,10 @@ Recuerde: cuando usted quiera enviar un boletín debe regresar a este formulario
 
 * *Vista*: Puedes escoger entre dos tipos de vista
 1. Mostrar resúmenes del contenido enlazados al sitio web: en está opción solo envía un resumen de la información de los artículos incluidos en el boletín. 
+!images/Boletin/resumen.png(img: vista de colección)!
+
 2. Mostrar el contenido completo:despliega toda la información de los artículos contenidos en el boletín. 
+!images/Boletin/contedeple.png(img: vista de colección)!
 
 * *Imagen del boletín*:  Es la imagen para el cabezal de tu boletín.
 
@@ -79,6 +82,8 @@ Recuerde: cuando usted quiera enviar un boletín debe regresar a este formulario
 *Opciones del Esquema*: Definimos que tipo de esquema utilizar para enviar nuestro boletín, debes elegir newsletter.
 
 Regiones: Hay 4 regiones disponibles que puedes utilizar según tu preferencia.
+
+!images/Boletin/boletinesquema.png(img: vista de colección)!
 
 Dependiendo de la configuración elegida podremos seleccionar la cantidad de contenido a mostrar en cada una de las regiones seleccionadas.
 	
@@ -96,8 +101,6 @@ Por ejemplo, si usamos Superior, Central, Lateral, podríamos definir que:
 1: Superior muestra 1 contenido
 2: Central muestra 4 contenidos
 3: Lateral muestra 3 contenidos
-
-!images/Boletin/boletinesquema.png(img: vista de colección)!
 
 Probablemente, lo primero que suceda al definir esto, es que los contenidos categorizados aparezcan de forma mezclada en las regiones y no cómo realmente queremos que se vean. 
 
