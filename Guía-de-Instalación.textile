@@ -4,7 +4,7 @@ El instalador hace usos de un mínimo de programas que deben estar previamente i
 
 Primero tendrás que buscar la terminal o bash en tú computador.
 
-!images/GuiaDeInstalación/AbrirTerminal.png(img: Terminal / Bash)!
+!images/GuiaDeInstalacionAbrirTerminal.png(img: Terminal / Bash)!
 
 Generalmente en toda distribucion linux podemos hacer uso del comando @--version@ este se coloca despues del nombre del programa que necesitamos. Veamos como se realiza con las dependencias necesarias para Cyclope:
 
