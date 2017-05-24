@@ -1,6 +1,6 @@
 h1. *&#129055;* Dependencias. 
 
-El instalador hace usos de un mínimo de programas que deben estar previamente instalados en tu computadora, antes de iniciar a hacer uso de Cyclope, sera bueno que verifiques y/o instales las siguientes dependencias:
+El instalador hace uso de un mínimo de programas que deben estar previamente instalados en tu computadora, antes de iniciar a hacer uso de Cyclope, sera bueno que verifiques y/o instales las siguientes dependencias:
 
 Primero tendrás que buscar la terminal o bash en tú computador.
 
