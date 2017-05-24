@@ -1,6 +1,6 @@
 h1. *&#129055;* Dependencias. 
 
-El instalador hace usos de un mínimo de programas que deben estar previamente instalados en tu computadora, antes de iniciar a hacer uso de Cyclope, sera bueno que verifiques y/o instales las siguientes dependencias:
+El instalador hace uso de un mínimo de programas que deben estar previamente instalados en tu computadora, antes de iniciar a hacer uso de Cyclope, sera bueno que verifiques y/o instales las siguientes dependencias:
 
 Primero tendrás que buscar la terminal o bash en tú computador.
 
@@ -186,7 +186,7 @@ p{font-size:0.8em}. Nótese que la terminal donde estas trabajando esto tendras 
 
 *3.* Y bueno a esta altura deberías poder ver el sitio de demo navegando a la dirección, que encontraras en tu terminal o bash que deberia estar compuesta mas o menos de esta manera:
 
-_http://localhost:8000/_
+@http://localhost:8000/_@
 
 !images/GuiaDeInstalacion/HostLocalCyclope.png(img: localhost cyclope)!
 
@@ -200,26 +200,39 @@ En este momento como es la primera vez que ingresaras a probar Cyclope de forma 
 
 h1. *&#129054;* Creando perfil de administración.
 
-*1.* Primero tendrás que ingresar al sitio de administración al cual podrás ingresar agrando la palabra @admin@ al final de la url de tu servidor local, debería terminar leyendo algo como lo siguiente dependiendo del enlace que te entregara anteriormente la terminal o bash:
+*1.* Siendo la primera vez que ingresaras al _Cyclope CMS_ sera necesario que un primer perfil de presona usuaria esto lo podrás hacer agregando la palabra @admin@ al final de la url de tu servidor local que se genero, debería terminar leyendo algo como lo siguiente dependiendo del enlace que te entrego anteriormente la terminal o bash:
 
 @http://localhost:8000/admin@
 
-*2.* Para crear a este primer usuario _administrador_ usaremos un comando de _Django_ conocido @createsuperuser@, esto es muy sencillo antes que nada no olvides verificar que el entorno virtual este *activo* eso siempre con el comando:
+!images/GuiaDeInstalacion/URLadmin.png(img: url admin)!
+
+Al darle _Enter_ o _Intro_ veras algo como esto: 
+
+!images/GuiaDeInstalacion/portalAdmin.png(img: ventana admin)!
+
+* *Nota:* No olvides verificar que el entorno virtual este *activo* eso siempre con el comando:
 
 @$ source cyclope_workenv/bin/activate@
 
-*3.* Luego, haras uso del comando @createsuperuser@, con el siguiente comando:
+!images/GuiaDeInstalacion/Cyclope_workenv.png(img: Cyclope workenv)!
+
+*2.* Luego, haras uso del comando @createsuperuser@, con el siguiente comando:
 
 @$ python manage.py createsuperuser@
 
+!images/GuiaDeInstalacion/createsuperuser.png(img: Creando superuser)!
+
 Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo electrónico_ y la _contraseña_ (dos veces), una vez finalizado podras ingresar al CMS Cyclope y comenzar a trabajar en tú sitio local sin ningún problema.
 
-***
+* *Nota:* Estos datos que ingresastes anteriormente seran las credenciales que utilizaras en el _login_ de _Cyclope CMS_ que te mostramos anteriormente. De esta forma:
 
-h1. *&#128935;* Terminando procesos. 
+!images/GuiaDeInstalacion/LoginCyclope.png(img: Login Cyclope)!
 
-*&#129052;* *Nota:* Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas presionando las teclas _Ctrl+C_ , _Ctrl+Z_ y luego digitando el comando @$ deactivate@. 
+Si ingresastes correctamente, pues entonces ya esta... viste estaba fácil. Ahora puedes continuar aprendiendo mas sobre Cyclope CMS en el "manual de uso":https://github.com/CodigoSur/cyclope/wiki/Manual-de-Uso-CyclopeCMS 
 
+*&#128516;* *¡YA PUEDES HACER USO DE CYCLOPE CMS!* *&#128516;*
+
+!images/GuiaDeInstalacion/AdminPage.png(img: Pagina de Admin)!
 
 ***
 
