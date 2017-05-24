@@ -106,7 +106,7 @@ h4. *2.* Creando el entorno virtual.
 
 Pero ya que estas interesado en el desarrollo de Cyclope y por lo tanto estamos constantemente mejorando y actualizando _CyclopeCMS_ este movimiento lo aglomeramos en una rama *development o desarrollo* que manejamos con _Git_ a través de "GitHub":https://github.com/CodigoSur/cyclope.git
 
-* 2 Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope CMS_ a tu computador e instalarlo localmente, para ello utilizaras habra que hacer uso del comando:
+* Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope CMS_ a tu computador e instalarlo localmente, para ello utilizaras habra que hacer uso del comando:
 
 @~$ git clone https://github.com/CodigoSur/cyclope.git@
 
