@@ -21,11 +21,13 @@ Boletín Mensual (colección)
 
 h4. *Paso 2*
 
-Crear una categoría relacionada a esa colección por ejemplo “Boletín #1”.Dar click sobre Categoria. 
+Crear una categoría relacionada a esa colección por ejemplo “Boletín #1”.Dar click sobre Agregar categoria. 
 
 !images/Boletin/Categoria1.png(img: vista de colección)!
 
-Luego agregas una categoría nueva, este paso debes hacerlo para cada boletín nuevo que generes.
+Se despliga el siguiente formulario. Es necesario crear una nueva categoría por cada número de boletín. 
+
+!images/Boletin/Categoria3.png(img: vista de colección)!
 
 h4. *Paso 3*
 
