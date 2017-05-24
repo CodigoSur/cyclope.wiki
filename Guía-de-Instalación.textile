@@ -228,7 +228,7 @@ Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo e
 
 !images/GuiaDeInstalacion/LoginCyclope.png(img: Login Cyclope)!
 
-* Si ingresastes correctamente, pues entonces ya esta... viste estaba fácil. Ahora puedes continuar aprendiendo mas sobre Cyclope CMS en el "manual de uso":https://github.com/CodigoSur/cyclope/wiki/Manual-de-Uso-CyclopeCMS 
+Si ingresastes correctamente, pues entonces ya esta... viste estaba fácil. Ahora puedes continuar aprendiendo mas sobre Cyclope CMS en el "manual de uso":https://github.com/CodigoSur/cyclope/wiki/Manual-de-Uso-CyclopeCMS 
 
 *&#128516;* *¡YA PUEDES HACER USO DE CYCLOPE CMS!* *&#128516;*
 
