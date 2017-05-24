@@ -33,8 +33,9 @@ En caso de no tenerlo instalado puedes usar el comando:
 h1. *&#187;* Instalación.
 
 En cyclope existen dos versiones a instalar, una que es para "personas usuarias" y otra que es para "desarrolladores" en ambos casos los procesos de instalación varian un poco por lo cual hemos descripto ambos procesos por separado y uno detrás de otro, siendo así que:
-* "Instalación para Personas Usuarias":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-instalaci%C3%B3n-para-personas-usuarias
+* "Instalación para Personas Usuarias":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-instalaci%C3%B3n#instalaci%C3%B3n-para-personas-usuarias.
 * "Instalación para Desarrolladores":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#instalaci%C3%B3n-para-desarrolladores.
+
 ***
 
 h2. Instalación para Personas Usuarias.
