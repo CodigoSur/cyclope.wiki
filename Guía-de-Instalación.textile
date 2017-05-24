@@ -6,7 +6,7 @@ Primero tendrás que buscar la terminal o bash en tú computador.
 
 !images/GuiaDeInstalacion/AbrirTerminal.png(img: Terminal / Bash)!
 
-Generalmente en toda distribucion linux podemos hacer suo del comando @--version@ este se coloca despues del nombre del programa que necesitamos. Veamos como se realiza con las dependencias necesarias para Cyclope:
+Generalmente en toda distribucion linux podemos hacer uso del comando @--version@ este se coloca despues del nombre del programa que necesitamos. Veamos como se realiza con las dependencias necesarias para Cyclope:
 
 * *Git 2.7*. Sistema de control de versiones distribuido. Para verificarlo tendras que abrir tu terminal o bash y en ella hacer uso del comando:
 
@@ -32,13 +32,13 @@ En caso de no tenerlo instalado puedes usar el comando:
 
 h1. *&#129055;* Instalación.
 
-En cyclope existen dos versiones a instalar, una que es para "usuarios" y otra que es para "desarrolladores" en ambos casos los procesos de instalación varian un poco por lo cual hemos descripto ambos procesos por separado y uno detrás de otro, siendo así que:
-* "Instalación para Usuario":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-instalaci%C3%B3n-para-usuario
-* "Instalación para Desarrollo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-instalaci%C3%B3n-para-desarrollo
+En cyclope existen dos versiones a instalar, una que es para "personas usuarias" y otra que es para "desarrolladores" en ambos casos los procesos de instalación varian un poco por lo cual hemos descripto ambos procesos por separado y uno detrás de otro, siendo así que:
+* "Instalación para Personas Usuarias":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-instalaci%C3%B3n-para-usuario
+* "Instalación para Desarrolladores":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-instalaci%C3%B3n-para-desarrollo
 
 ***
 
-h2. *&#129078;* Instalación para Usuario.
+h2. *&#129078;* Instalación para Personas Usuarias.
 
 Para simplificar la instalación, mantenemos un archivo como instalador para sistemas GNU/Linux (Debian, Ubuntu y derivados)
 
