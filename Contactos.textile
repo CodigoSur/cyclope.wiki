@@ -1,11 +1,15 @@
 El Plugin Contacto te permite guardar un directorio con la información de usuarios o personas que desees tener en tu sitio.
 
-Para crear contactos siga el siguiente algoritmo
+Para crear contactos siga los siguientes pasos 
 
-1. Ir a Contacts
-Para guardar sus contactos seleccione en el menú de administrador “Contacts” esto le llevara al menú de contactos y podra seleccionar “Add contact”
+1.h4 *Paso 1* 
+
+Ir a Complementos e ingresar a la pestaña de Contactos
 
  !images/Boletin/contactos0.png(img: vista de colección)!
+
+Para guardar sus contactos seleccione en el menú de administrador “Contactos” esto le llevara al menú de contactos y podra seleccionar “Agregar contactos”
+
 
 2. Seleccionar Crear Contacto
 
