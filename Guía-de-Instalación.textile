@@ -49,7 +49,7 @@ Para simplificar la instalación, mantenemos un archivo como instalador para sis
 
 *3.* Pegalo en tú terminal o bash y dale _Enter_ o _Intro_, y mira la magia del terminal ser.
 
-!images/GuiaDeInstalacion/wget.png(img: Inicio wget)!
+!images/GuiaDeInstalacion/wget0.png(img: Inicio wget)!
 
 Cuando finalice veras algo similar a esto:
 
