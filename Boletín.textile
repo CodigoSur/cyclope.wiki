@@ -16,7 +16,7 @@ Boletín Mensual (colección)
 * Boletín #2
 * Boletín #3
 
-!images/Boletin/coleccion1.1.png(img: vista de colección)!
+!images/Boletin/coleccion1.1.png(img: vista de colección para agregar categorías)!
 
 *Paso 2*
 Crear una categoría relacionada a esa colección por ejemplo “Boletín #1”. Para esto debes ir al menú Inicio y ahí dar click sobre Categoria. 
