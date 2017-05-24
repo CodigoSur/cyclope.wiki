@@ -50,12 +50,13 @@ Para simplificar la instalación, mantenemos un archivo como instalador para sis
 *3.* Pegalo en tú terminal o bash y dale _Enter_ o _Intro_, y mira la magia del terminal ser.
 
 !images/GuiaDeInstalacion/wget0.png(img: Inicio wget)!
+No te preocupes si ves un montón de texto y en especial si ves que no se mueve en algun momento, no es nada malo es bastante normal y es que @wget@ esta bajando paquetes, instalando y resolviendo todo lo necesario para que crear el  ambiente virtual *_(virtualenv)_* en el directorio *cyclope_workenv* e instala *_CyclopeCMS_* y sus dependencias dentro de la misma acción.
 
 Cuando finalice veras algo similar a esto:
 
 !images/GuiaDeInstalacion/wget1.png(img: Final wget)!
 
-No te preocupes si ves un montón de texto y en especial si ves que no se mueve en algun momento, no es nada malo es bastante normal y es que @wget@ esta bajando paquetes, instalando y resolviendo todo lo necesario para que crear el  ambiente virtual *_(virtualenv)_* en el directorio *cyclope_workenv* e instala *_CyclopeCMS_* y sus dependencias dentro de la misma acción. _¡Así de fácil, esta Listo!_
+ Si lo que ves es parecido a lo anterior dejanos contarte que lo haz logrado, ya tienes instalado Cyclope ahora solo faltan unas cuantas configuraciones muy sencillas, te distes cuenta de lo fácil que fue _¡Muy bien!_
  
 A continuación leerás sobre el proceso de instalación de la versión de desarrollo, ahora puedes ir e "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-iniciar-un-nuevo-sitio . _¡Dale, tú puedes! ¡Sigamos adelante!_
 
