@@ -25,6 +25,8 @@ Crear una categoría relacionada a esa colección por ejemplo “Boletín #1”.
 
 !images/Boletin/Categoria1.png(img: vista de colección)!
 
+!images/Boletin/Categoria2.png(img: vista de colección)!
+
 Se despliga el siguiente formulario. Es necesario crear una nueva categoría por cada número de boletín. 
 
 !images/Boletin/Categoria3.png(img: vista de colección)!
