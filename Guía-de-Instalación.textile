@@ -194,7 +194,7 @@ Podras dar *clic izquierdo* o *ctrl+clic izquierdo* para abrir este local host e
 
 !images/GuiaDeInstalacion/NavegadorCyclope.png(img: navegador cyclope)!
 
-En este momento como es la primera vez que ingresaras a probar Cyclope de forma local tendras que configurar un primer usuario administrador, te enseñamos esto mas adelante. ¡Muy bien, porque este sera el ultimo paso!  "Creando perfil de administración":
+En este momento como es la primera vez que ingresaras a probar Cyclope de forma local tendras que configurar un primer usuario administrador, te enseñamos esto mas adelante. ¡Muy bien, porque este sera el ultimo paso!  "Creando perfil de administración":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-creando-perfil-de-administraci%C3%B3n.
 
 ***
 
