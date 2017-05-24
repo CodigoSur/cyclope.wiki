@@ -33,8 +33,8 @@ En caso de no tenerlo instalado puedes usar el comando:
 h1. *&#129055;* Instalación.
 
 En cyclope existen dos versiones a instalar, una que es para "personas usuarias" y otra que es para "desarrolladores" en ambos casos los procesos de instalación varian un poco por lo cual hemos descripto ambos procesos por separado y uno detrás de otro, siendo así que:
-* "Instalación para Personas Usuarias":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-instalaci%C3%B3n-para-usuario
-* "Instalación para Desarrolladores":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-instalaci%C3%B3n-para-desarrollo
+* "Instalación para Personas Usuarias":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-instalaci%C3%B3n-para-personas-usuarias
+* "Instalación para Desarrolladores":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-instalaci%C3%B3n-para-desarrolladores
 
 ***
 
@@ -60,7 +60,7 @@ Para simplificar la instalación, mantenemos un archivo como instalador para sis
 
 El instalador creara el ambiente virtual *_(virtualenv)_* en el directorio *cyclope_workenv* e instala *_CyclopeCMS_* y sus dependencias dentro del mismo. _¡Así de fácil, esta Listo!_
 
-A continuación leerás sobre el proceso de instalación de la versión de desarrollo, ahora puedes ir e "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#iniciar-un-nuevo-sitio. _¡Dale, tú puedes! ¡Sigamos adelante!_
+A continuación leerás sobre el proceso de instalación de la versión de desarrollo, ahora puedes ir e "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-iniciar-un-nuevo-sitio . _¡Dale, tú puedes! ¡Sigamos adelante!_
 
 h2. *&#129078;* Instalación para Desarrolladores.
 
