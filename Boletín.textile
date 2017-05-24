@@ -19,12 +19,12 @@ Boletín Mensual (colección)
 Crear una categoría relacionada a esa colección por ejemplo “Boletín #1”. Para esto debes ir al menú Inicio y ahí dar click sobre Categoria. 
 
 
-Paso 3
-Ingresar en Configuración Global 
-Img-Cap-5.1.3
+*Paso 3*
+Ir a Configuración Global e ingresar en Configuración del Sitio.
 
-En la opción que dice Colección de Boletines seleccionar la colección creada para ese fin y guardar los cambios. En nuestro caso “Newsletter”
-img-Cap-5.1.4
+
+En la opción que dice Colección de Boletines seleccionar la colección creada para ese fin, en este caso sería "Boletín mensual", y guardar los cambios.
+
 
 Paso 4
 Ingresar a Complementos Boletín y hacer clic en agregar. 
@@ -36,7 +36,9 @@ Ud nunca debe crear más de un boletín.
 
 
 
+Al terminar de configurar la plantilla del boletín en Complemento + Boletín/Newsletter puede escoger las siguientes opciones: 
 
+Vista previa   Enviar Prueba Enviar Correo
 
 Añadir boletín 
 Aquí agregaremos cada boletín que deseamos enviar cambiando solo la categoría por cada boletín.
