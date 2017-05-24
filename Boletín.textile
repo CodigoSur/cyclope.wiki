@@ -8,7 +8,7 @@ h3. *Pasos para configurar un boletín en un sitio web desde cero*
 
 h4. *Paso 1*
 
-Crear la colección Newsletter/Boletín aceptando todos los tipos de contenido que subirá en dicha colección, puede ser: artículos, imágenes, ocumentos, audios, videos, etc. Dentro de está colección estarán contenidos todos los demás boletines, por ejemplo: 
+Crear la colección Newsletter/Boletín aceptando todos los tipos de contenido que subirá en dicha colección, puede ser: artículos, imágenes, documentos, audios, videos, etc. Dentro de está colección estarán contenidos todos los demás boletines, por ejemplo: 
 
 !images/Boletin/coleccion1.png(img: vista de colección)!
 
@@ -21,7 +21,7 @@ Boletín Mensual (colección)
 
 h4. *Paso 2*
 
-Crear una categoría relacionada a esa colección por ejemplo “Boletín #1”. Para esto debes ir al menú Inicio y ahí dar click sobre Categoria. 
+Crear una categoría relacionada a esa colección por ejemplo “Boletín #1”.Dar click sobre Categoria. 
 
 !images/Boletin/Categoria1.png(img: vista de colección)!
 
@@ -33,7 +33,7 @@ Ir a Configuración Global e ingresar en "Configuración del Sitio":https://gith
 
 !images/Boletin/confsitio.png(img: vista de colección)!
 
-En la opción que dice Colección de Boletines seleccionar la colección creada para ese fin, en este caso sería "Boletín mensual". Acá le estoy diciendo a la configuración de mi sitio que la Colección (Boletín Mensual) es la predeterminada para anidar el contenido que va en cada boletín.   
+En la opción que dice Colección de Boletines seleccionar la colección creada para ese fin, en este caso sería "Boletín mensual". Acá programamos la configuración de mi sitio que la Colección (Boletín Mensual) es la predeterminada para anidar el contenido que va en cada boletín.   
 
 !images/Boletin/confisitio4.png(img: vista de colección)!
 
@@ -43,63 +43,43 @@ Ahora es necesario crear la plantilla del boletín, esto significa la forma en c
 
 !images/Boletin/boletin.png(img: vista de colección)!
 
-Al agregar un nuevo boletín, es importante mencionar que *no debe de hacer más de un boletín*, le aparecera las siguiente página que debe completar con los datos requeridos.
-
-!images/Boletin/boletin1.png(img: vista de colección)!
-!images/Boletin/boletin2.png(img: vista de colección)!
-
-
-
-
-Al terminar de configurar la plantilla del boletín puede escoger las siguientes opciones: 
-
-Vista previa   Enviar Prueba  Enviar Correo
-
-Añadir boletín 
-Aquí agregaremos cada boletín que deseamos enviar cambiando solo la categoría por cada boletín.
-
 Se nos desplegará el siguiente formulario:
-img-Cap-5.1.6
 
-Contenidos en este boletín (Ver y ordenar elementos): Sirve para ordenar los contenidos de nuestro boletín, con drag and drop. También nos ayuda a separar los contenidos para las distintas regiones por ejemplo si en región top queremos solo una noticia debemos ordenarla primero.
+* Contenidos en este boletín (Ver y ordenar elementos): Sirve para ordenar los contenidos de nuestro boletín, con drag and drop. También nos ayuda a separar los contenidos para las distintas regiones por ejemplo si en región top queremos solo una noticia debemos ordenarla primero.
+
+!images/Boletin/boletin3.png(img: vista de colección)!
 
 1. Region top: 0 
 2. Region center: 0 
 3. Region lateral: 0 
+
 Aquí se nos indica la configuración actual de las regiones que podremos modificar más abajo.
 
-Nombre: Es el nombre de tu boletín por ejemplo ” Boletín Septiembre”, también es el asunto del boletín.
+* Nombre: Es el nombre de tu boletín por ejemplo ” Boletín Septiembre”, también es el asunto del boletín.
 
-Categoría de los contenidos: Esta es la categoría que agrupa los contenidos que serán enviados con cada boletín. Recuerda que para crear un nuevo boletín solo debes crear la categoría y seleccionarla en esta opción.
+* Categoría de los contenidos: Esta es la categoría que agrupa los contenidos que serán enviados con cada boletín. Recuerda que para crear un nuevo boletín solo debes crear la categoría y seleccionarla en esta opción.
 
-Vista: Puedes escoger entre dos tipos de vista
-Mostrar resúmenes del contenido enlazados al sitio web
-Mostrar el contenido completo
+Recuerde: cuando usted quiera enviar un boletín debe regresar a este formulario y cambiar sólo la *Categoría de los contenidos. 
 
-img-Cap-5.1.7
 
-Ejemplo Mostrar resúmenes del contenido enlazados al sitio web
-img-Cap-5.1.8 falta
+!images/Boletin/boletin1.png(img: vista de colección)!
 
-Ejemplo Mostrar el contenido completo.
-Img-Cap-5.1.9 falta
+* Vista: Puedes escoger entre dos tipos de vista
+# Mostrar resúmenes del contenido enlazados al sitio web: en está opción solo envía un resumen de la información de los artículos incluidos en el boletín. 
+# Mostrar el contenido completo:despliega toda la información de los artículos contenidos en el boletín. 
 
-Imagen del boletín:  Es la imagen para el cabezal de tu boletín.
-Img-Cap-5.1.10
+* Imagen del boletín:  Es la imagen para el cabezal de tu boletín.
 
-Mostrar el nombre del Boletín: Aquí debe estar activa esta opción para que muestre el nombre del boletín. Te recomendamos lo puedas dejar activo.
-Img-Cap-5.1.11
+* Mostrar el nombre del Boletín: Aquí debe estar activa esta opción para que muestre el nombre del boletín. Te recomendamos dejarlo activo.
 
-Mostrar tabla de contenidos (sumario):  Permite mostrar un resumen de tus contenido que se mostrara en la parte inicial.
-Img-Cap-5.1.12
+* Mostrar tabla de contenidos (sumario):  Permite mostrar un resumen de tus contenido que se mostrara en la parte inicial.
 
-Encabezado: Este texto aparecerá sobre la imagen del cabezal. Se puede dejar en blanco. En este caso ingresamos “Nuestro primer boletín”
-Img-Cap-5.1.13
+* Encabezado: Este texto aparecerá sobre la imagen del cabezal. Se puede dejar en blanco. En este caso ingresamos “Nuestro primer boletín”
 
-Opciones del Esquema: Definimos que tipo de esquema utilizar para enviar nuestro boletín, debes elegir newsletter.
+
+* Opciones del Esquema: Definimos que tipo de esquema utilizar para enviar nuestro boletín, debes elegir newsletter.
 
 Regiones: Hay 4 regiones disponibles que puedes utilizar según tu preferencia.
-img-Cap-5.1.14
 
 Dependiendo de la configuración elegida podremos seleccionar la cantidad de contenido a mostrar en cada una de las regiones seleccionadas.
 	
@@ -122,6 +102,7 @@ Probablemente, lo primero que suceda al definir esto, es que los contenidos cate
 
 Para ordenar los contenidos, debemos remitirnos a Ver y Ordenar elementos y poner en primer lugar el contenido superior, en segundo lugar el contenido central, y en tercer lugar el contenido lateral. Esta logica aplica para cualquiera de las opciones de regiones disponibles. 
 
+!images/Boletin/boletin2.png(img: vista de colección)!
 
 Información extra
 img-Cap-5.1.10
