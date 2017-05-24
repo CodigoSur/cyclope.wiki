@@ -15,15 +15,17 @@ h4. *Paso 2
 
 Seleccionar Crear Contacto
 
+!images/Boletin/contactos1.png(img: vista de colección)!
+
 Esto lo llevara a un formulario donde podrá crear el perfil del usuario que quiere agregar 
 
-!images/Boletin/contactos1.png(img: vista de colección)!
+!images/Boletin/contactos2.png(img: vista de colección)!
 
 
 A. La parte superior brinda un espacio para incluir la información básica del contacto
 
 
-!images/Boletin/contactos2.png(img: vista de colección)!
+!images/Boletin/contactos3.png(img: vista de colección)!
 
 
 B. Luego puede elegir la categorización de este contacto, para saber mas sobre categorizaciones vaya a la sección X
