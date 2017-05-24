@@ -39,18 +39,21 @@ En la opción que dice Colección de Boletines seleccionar la colección creada 
 
 h4. Paso 4
 
-Ingresar a Complementos Boletín y hacer clic en agregar. 
-img-Cap-5.1.5
-Ud nunca debe crear más de un boletín.
+Ahora es necesario crear la plantilla del boletín, esto significa la forma en cómo las personas van ver en sus correos nuestro boletín al momento de recibirlo, para esto debemos ir a Complementos. Ahí se encuentra la opción de Boletín, hacer clic en agregar. 
+
+!images/Boletin/boletin.png(img: vista de colección)!
+
+Al agregar un nuevo boletín, es importante mencionar que *no debe de hacer más de un boletín*, le aparecera las siguiente página que debe completar con los datos requeridos.
+
+!images/Boletin/boletin1.png(img: vista de colección)!
+!images/Boletin/boletin2.png(img: vista de colección)!
 
 
 
 
+Al terminar de configurar la plantilla del boletín puede escoger las siguientes opciones: 
 
-
-Al terminar de configurar la plantilla del boletín en Complemento + Boletín/Newsletter puede escoger las siguientes opciones: 
-
-Vista previa   Enviar Prueba Enviar Correo
+Vista previa   Enviar Prueba  Enviar Correo
 
 Añadir boletín 
 Aquí agregaremos cada boletín que deseamos enviar cambiando solo la categoría por cada boletín.
