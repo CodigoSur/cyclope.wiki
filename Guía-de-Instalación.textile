@@ -126,7 +126,7 @@ Pero ya que estas interesado en el desarrollo de Cyclope y por lo tanto estamos 
 
 p{font-size:0.8em}. Nótese que _~/cyclope_ debe ser _tú_ ruta a donde copiaste Cyclope.
 
-Y bueno ya estas, has finalizado de instalar la version de _Cyclope CMS_ para desarrolladores ya podras iniciar a trabajar desde aca. ¡Hey! por cierto, ¡Gracias por tú deseo de desarrollar sobre _Cyclope CMS_!; ahora para familiarizarte con Cyclope puedes "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-iniciar-un-nuevo-sitio .
+Y bueno ya estas, has finalizado de instalar la version de _Cyclope CMS_ para desarrolladores ya podras iniciar a trabajar desde aca. ¡Hey! por cierto, ¡Gracias por tú deseo de desarrollar sobre _Cyclope CMS_!; ahora para familiarizarte con Cyclope puedes "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-iniciar-un-nuevo-sitio.
 
 ***
 
