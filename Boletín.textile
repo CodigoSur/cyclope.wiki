@@ -4,9 +4,9 @@ CyclopeCMS permite generar una plantilla con los contenidos de nuestro Boletín 
 
 Para la distribución se debe contar con una lista de correo que gestione la entrega de los correos. En Código Sur usamos "GNU/Mailman":http://www.list.org/index.html , un sistema de listas de correo software libre. Pero también pueden utilizarse otras listas, como Google Groups o eListas, que son gratuitas.
 
-hn.3*Pasos para configurar un boletín en un sitio web desde cero*
+hn3*Pasos para configurar un boletín en un sitio web desde cero*
 
-hn.4*Paso 1*
+hn4*Paso 1*
 Crear la colección Newsletter/Boletín aceptando todos los tipos de contenido que subirá en dicha colección, puede ser: artículos, imágenes, ocumentos, audios, videos, etc. Dentro de está colección estarán contenidos todos los demás boletines, por ejemplo: 
 
 !images/Boletin/coleccion1.png(img: vista de colección)!
