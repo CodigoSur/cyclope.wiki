@@ -194,11 +194,11 @@ Podras dar *clic izquierdo* o *ctrl+clic izquierdo* para abrir este local host e
 
 !images/GuiaDeInstalacion/NavegadorCyclope.png(img: navegador cyclope)!
 
-En este momento como es la primera vez que ingresaras a probar Cyclope de forma local tendras que configurar un primer usuario administrador, te enseñamos esto mas adelante. ¡Muy bien, porque este sera el ultimo paso!  "Creando perfil del administrador":
+En este momento como es la primera vez que ingresaras a probar Cyclope de forma local tendras que configurar un primer usuario administrador, te enseñamos esto mas adelante. ¡Muy bien, porque este sera el ultimo paso!  "Creando perfil de administración":
 
 ***
 
-h1. *&#129054;* Creando perfil del administrador.
+h1. *&#129054;* Creando perfil de administración.
 
 *1.* Primero tendrás que ingresar al sitio de administración al cual podrás ingresar agrando la palabra @admin@ al final de la url de tu servidor local, debería terminar leyendo algo como lo siguiente dependiendo del enlace que te entregara anteriormente la terminal o bash:
 
