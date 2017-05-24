@@ -61,6 +61,8 @@ Si lo que ves es parecido a lo anterior dejanos contarte que lo haz logrado, ya 
  
 A continuación leerás sobre el proceso de instalación de la versión de desarrollo, ahora puedes ir e "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-iniciar-un-nuevo-sitio . _¡Dale, tú puedes! ¡Sigamos adelante!_
 
+***
+
 h2. *&#129078;* Instalación para Desarrolladores.
 
 Primero y antes que nada tendrás que verificar y/o instalar una dependencia ademas de las que solicitamos al inicio de esta guía, esa es:
@@ -70,75 +72,91 @@ Primero y antes que nada tendrás que verificar y/o instalar una dependencia ade
 
 !images/GuiaDeInstalacion/VerificarpipVersion_.png(img: Version de pip)!
 
-En caso de no tenerlo instalado puedes usar el comando:
+En caso de no tenerlo habra que actualizarlo con el siguiente comando puedes usar el comando:
 
-@$ sudo apt install pip@
+@$ pip install -U pip@
+
+!images/GuiaDeInstalacion/ActualizacionPip.png(img: Actualizacion de pip)!
 
 Ahora, una vez verificado iniciaremos con el primer paso para instalar Cyclope para desarrolladores. _¡Será fácil, te lo prometemos!_.
 
-h3. 1. Instalar la versión de desarrolles Cyclope
 
-h3. 2. Preparar el Virtualenv
+h3. Preparar el Virtualenv.
 
-Entonces, crearemos un _entorno virtual_ o *virtualenv* para Cyclope. Un entorno virtual es una instalación aislada de librerías Python. 
+Entonces, ahora crearemos un _entorno virtual_ o *virtualenv* para Cyclope. Un entorno virtual es una instalación aislada de librerías Python en éste se instalará _CyclopeCMS_ y todas las librerías aledañas que se necesita para que funcione.
 
-En éste se instalará _CyclopeCMS_ y todas las librerías aledañas de que éste necesita para funcionar. Esto se hace de forma aislada de otros programas, que podrían necesitar versiones distintas de estas librerías.
+Esto permitira aislar este proceso de otros programas, que podrían necesitar versiones distintas de estas librerías.
+instalar Virtualenv
 
-h4. Instalar Virtualenv.
+h4. 1. Instalando Virtualenv.
 
-Puedes instalar virtualenv usando @pip@ así:
+Puedes instalar virtualenv usando @pip@ haciendo uso del siguiente comando:
 
-@$ pip install virtualenv@
+@$ sudo pip install virtualenv@
 
-p{font-size:0.8em}. Visita la "guía de instalacion de Virtualenv":https://virtualenv.pypa.io/en/stable/installation/ para más detalles.
+!images/GuiaDeInstalacion/InstallVirtualenv.png(img: Instalacion de Virtualenv)!
 
-h4. Creando el entorno virtual de Cyclope.
+h4. 2. Creando el entorno virtual.
 
-Crearemos entonces un entorno virtual nuevo para Cyclope con el comando:
+*1.* Crearemos entonces un entorno virtual nuevo para Cyclope con el comando:
 
 @$ virtualenv cyclope_workenv@
 
+!images/GuiaDeInstalacion/VirtualenvCyclope.png(img: Creando Entorno Virtual)!
 
-Estamos constantemente mejorando y actualizando _CyclopeCMS_ y esto lo hacemos en una rama *development o desarrolladores* que manejamos con _Git_ a través de "GitHub":https://github.com/CodigoSur/cyclope.git
+Pero ya que estas interesado en el desarrollo de Cyclope y por lo tanto estamos constantemente mejorando y actualizando _CyclopeCMS_ este movimiento lo aglomeramos en una rama *development o desarrollo* que manejamos con _Git_ a través de "GitHub":https://github.com/CodigoSur/cyclope.git
 
-Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope_ a tu computador e instalarlo localmente, para ello utilizaras el comando:
+*2.* Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope CMS_ a tu computador e instalarlo localmente, para ello utilizaras habra que hacer uso del comando:
 
 @~$ git clone https://github.com/CodigoSur/cyclope.git@
 
 !images/GuiaDeInstalacion/GitCloneCyclope.png(img: Git clone)!
 
-Luego hay que no olvidar activar el _entorno virtual_ o *virtualenv* ello con el comando:
+*3.* Luego hay que no olvides activar el _entorno virtual_ o *virtualenv* ello con el comando:
 
 @~$ source cyclope_workenv/bin/activate@
 
+!images/GuiaDeInstalacion/Cyclope_workenv.png(img: Cyclope workenv)!
+
+*4.* Ahora, buscando un poco mas de comodidad agregaremos un _flag_ con @-e@ para hacer editable y te evitará de tener que reinstalar cada vez que quieras probar una nueva funcionalidad. Para ello introduce el comando:
+
 @~$ pip install -e ~/cyclope@
 
-p{font-size:0.8em}. Nótese que _~/cyclope_ debe ser _tu_ ruta a donde copiaste Cyclope.
+!images/GuiaDeInstalacion/FlagCyclope.png(img: Flag para Cyclope)!
 
+p{font-size:0.8em}. Nótese que _~/cyclope_ debe ser _tú_ ruta a donde copiaste Cyclope.
 
-h4. *&#11118;* La ultima versión siempre.
-
-Luego podrás simplemente actualizar _Cyclope_ con git haciendo uso de la linea de comando:
-
-@~/cyclope$ git pull@
-
-Y cuando uses este _ambiente virtual_ tendrás las últimas actualizaciones...
-
-p{font-size:0.8em}. Nótese que _~/cyclope_ debe ser _tu_ ruta a donde copiaste Cyclope.
+Y bueno ya estas, has finalizado de instalar la version de _Cyclope CMS_ para desarrolladores ya podras iniciar a trabajar desde aca. ¡Hey! por cierto, ¡Gracias por tú deseo de desarrollar sobre _Cyclope CMS_!; ahora para familiarizarte con Cyclope puedes "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-iniciar-un-nuevo-sitio .
 
 ***
 
 h1. *&#129054;* Iniciar un nuevo sitio.
 
-*1.* Lo primero hacer siempre que quieras iniciar o trabajar en el sitio tendras que activar en la terminal o bash con el comando @source@ de la siguiente forma:
+*1.* Lo primero hacer siempre que que te hagas a la costumbre de que cuando quiera iniciar y/o trabajar en algún sitio tendras que activar en la terminal o bash con el comando @source@  el entorno que creamos para Cyclope con el siguiente comando:
 
 @$ source cyclope_workenv/bin/activate@
 
-*2.* Una vez activado el entorno podras crear un nuevo sitio, simplemente ejecutando el comando:
+!images/GuiaDeInstalacion/Cyclope_workenv.png(img: Cyclope workenv)!
+
+* Es recomendable que para crear un sitio de prueba o testeo ingreses a la carpeta _cyclope_ esto no es obligatorio pero es una buena opción para que no te pierdas, eso lo puedes lograr con el comando @cd@ o _change directory_ luego puedes hacer uso del comando @ls@ o _enlistar_ para visualizar que estas dentro de la carpeta correcta ambos comando son de uso universal en sistemas GNU/Linux.
+
+@$ cd cyclope@
+
+@$ ls@
+
+!images/GuiaDeInstalacion/cd_ls_cyclope.png(img: comando cd ls)!
+
+*2.* Una vez activado el entorno podras crear un nuevo sitio, simplemente ejecutas el comando:
 
 @$ cyclopeproject nombre_de_tu_proyecto@
 
+!images/GuiaDeInstalacion/CreandoProyecto.png(img: creandoProyecto)!
+
 *3.* Luego de un pequeña espera ya tendras creado un proyecto de demostración listo para usar en la carpeta *nombre_de_tu_proyecto* (o como quieras llamarle el sitio) dentro de esta carpeta se encuentra un mínimo de información como *demo* para que familiarizarse con Cyclope se mucho mas sencillo.
+
+!images/GuiaDeInstalacion/DemoCyclope.png(img: demo cyclope)!
+
+Bien ahora vamos a realizar una configuracion sencialla de _Cyclope CMS_ para que ya este listo para que conoscas de todas las caracteristicas de Cyclope. ¡Sera muy sencillo! ¡Ya veras! vamos a la "Configuracion inicial":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-instalaci%C3%B3n#-configuraci%C3%B3n-inicial-de-cyclope.
 
 ***
 
@@ -148,13 +166,19 @@ _¡No olvides!_ que para correr cyclope, debes tener *activo* tu entorno virtual
 
 @$ source cyclope_workenv/bin/activate@
 
+!images/GuiaDeInstalacion/Cyclope_workenv.png(img: Cyclope workenv)!
+
 *1.* Ahora tendras que _cambiar de directorio_ con el comando @cd@ seguido del nombre del @nombre_de_tu_proyecto@ dependiendo de como le nombrastes anteriormente en la seccion de "Iniciar un nuevo sitio":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-instalaci%C3%B3n#iniciar-un-nuevo-sitio 
 
 @$ cd miproyecto@
 
+!images/GuiaDeInstalacion/cdMiProyecto.png(img: cd mi proyecto)!
+
 *2.* Una vez estés dentro de esta carpeta o directorio tú vas a correr en tu terminal o bash el comando:
 
 @$ python manage.py runserver@
+
+!images/GuiaDeInstalacion/RunServerCyclope.png(img: runserver cyclope)!
 
 Esto lanzara el servidor de desarrollo para cyclope. 
 
@@ -162,13 +186,19 @@ p{font-size:0.8em}. Nótese que la terminal donde estas trabajando esto tendras 
 
 *3.* Y bueno a esta altura deberías poder ver el sitio de demo navegando a la dirección, que encontraras en tu terminal o bash que deberia estar compuesta mas o menos de esta manera:
 
-@http://localhost:8000/@
+_http://localhost:8000/_
 
-*&#129052;* Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas presionando las teclas _Ctrl+C_ o escribiendo el comando @$ deactivate@ como tú prefieras. En este momento si es la primera vez que ingresaras a probar Cyclope de forma local tendras que configurar un primer usuario administrador, te enseñamos esto mas adelante. 
+!images/GuiaDeInstalacion/HostLocalCyclope.png(img: localhost cyclope)!
+
+Podras dar *clic izquierdo* o *ctrl+clic izquierdo* para abrir este local host en cyclope tu navegador por defecto en este caso estamos haciendo uso de Mozilla Firefox pero puedes usar cualquier otro navegador web, no tienes de que preocuparte. 
+
+!images/GuiaDeInstalacion/NavegadorCyclope.png(img: navegador cyclope)!
+
+En este momento como es la primera vez que ingresaras a probar Cyclope de forma local tendras que configurar un primer usuario administrador, te enseñamos esto mas adelante. ¡Muy bien, porque este sera el ultimo paso!  "Creando perfil del administrador":
 
 ***
 
-h1. *&#129054;* Primer Usuario en Cyclope.
+h1. *&#129054;* Creando perfil del administrador.
 
 *1.* Primero tendrás que ingresar al sitio de administración al cual podrás ingresar agrando la palabra @admin@ al final de la url de tu servidor local, debería terminar leyendo algo como lo siguiente dependiendo del enlace que te entregara anteriormente la terminal o bash:
 
@@ -183,6 +213,13 @@ h1. *&#129054;* Primer Usuario en Cyclope.
 @$ python manage.py createsuperuser@
 
 Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo electrónico_ y la _contraseña_ (dos veces), una vez finalizado podras ingresar al CMS Cyclope y comenzar a trabajar en tú sitio local sin ningún problema.
+
+***
+
+h1. *&#128935;* Terminando procesos. 
+
+*&#129052;* *Nota:* Cuando termines de trabajar, puedes terminar el proceso del servidor de pruebas presionando las teclas _Ctrl+C_ , _Ctrl+Z_ y luego digitando el comando @$ deactivate@. 
+
 
 ***
 
