@@ -45,39 +45,37 @@ Ahora es necesario crear la plantilla del boletín, esto significa la forma en c
 
 Se nos desplegará el siguiente formulario:
 
-* Contenidos en este boletín (Ver y ordenar elementos): Sirve para ordenar los contenidos de nuestro boletín, con drag and drop. También nos ayuda a separar los contenidos para las distintas regiones por ejemplo si en región top queremos solo una noticia debemos ordenarla primero.
-
-!images/Boletin/boletin3.png(img: vista de colección)!
+* *Contenidos en este boletín* (Ver y ordenar elementos): Sirve para ordenar los contenidos de nuestro boletín, con drag and drop. También nos ayuda a separar los contenidos para las distintas regiones por ejemplo si en región top queremos solo una noticia debemos ordenarla primero.
 
 1. Region top: 0 
 2. Region center: 0 
 3. Region lateral: 0 
 
+!images/Boletin/boletin3.png(img: vista de colección)!
+
 Aquí se nos indica la configuración actual de las regiones que podremos modificar más abajo.
 
-* Nombre: Es el nombre de tu boletín por ejemplo ” Boletín Septiembre”, también es el asunto del boletín.
+* *Nombre*: Es el nombre de tu boletín por ejemplo ” Boletín Septiembre”, también es el asunto del boletín.
 
-* Categoría de los contenidos: Esta es la categoría que agrupa los contenidos que serán enviados con cada boletín. Recuerda que para crear un nuevo boletín solo debes crear la categoría y seleccionarla en esta opción.
+* *Categoría de los contenidos*: Esta es la categoría que agrupa los contenidos que serán enviados con cada boletín. Recuerda que para crear un nuevo boletín solo debes crear la categoría y seleccionarla en esta opción.
 
 Recuerde: cuando usted quiera enviar un boletín debe regresar a este formulario y cambiar sólo la *Categoría de los contenidos. 
 
-
-!images/Boletin/boletin1.png(img: vista de colección)!
-
-* Vista: Puedes escoger entre dos tipos de vista
+* *Vista*: Puedes escoger entre dos tipos de vista
 # Mostrar resúmenes del contenido enlazados al sitio web: en está opción solo envía un resumen de la información de los artículos incluidos en el boletín. 
 # Mostrar el contenido completo:despliega toda la información de los artículos contenidos en el boletín. 
 
-* Imagen del boletín:  Es la imagen para el cabezal de tu boletín.
+* *Imagen del boletín*:  Es la imagen para el cabezal de tu boletín.
 
-* Mostrar el nombre del Boletín: Aquí debe estar activa esta opción para que muestre el nombre del boletín. Te recomendamos dejarlo activo.
+* *Mostrar el nombre del Boletín*: Aquí debe estar activa esta opción para que muestre el nombre del boletín. Te recomendamos dejarlo activo.
 
-* Mostrar tabla de contenidos (sumario):  Permite mostrar un resumen de tus contenido que se mostrara en la parte inicial.
+* *Mostrar tabla de contenidos (sumario)*:  Permite mostrar un resumen de tus contenido que se mostrara en la parte inicial.
 
-* Encabezado: Este texto aparecerá sobre la imagen del cabezal. Se puede dejar en blanco. En este caso ingresamos “Nuestro primer boletín”
+* *Encabezado*: Este texto aparecerá sobre la imagen del cabezal. Se puede dejar en blanco. En este caso ingresamos “Nuestro primer boletín”
 
+!images/Boletin/boletin4.png(img: vista de colección)!
 
-* Opciones del Esquema: Definimos que tipo de esquema utilizar para enviar nuestro boletín, debes elegir newsletter.
+* *Opciones del Esquema*: Definimos que tipo de esquema utilizar para enviar nuestro boletín, debes elegir newsletter.
 
 Regiones: Hay 4 regiones disponibles que puedes utilizar según tu preferencia.
 
