@@ -9,7 +9,9 @@ Para configurar un boletín en un sitio web desde cero se deben realizar los sig
 *Paso 1*
 Crear la colección Newsletter/Boletín aceptando todos los tipos de contenido que subirá en dicha colección, puede ser: artículos, imágenes, ocumentos, audios, videos, etc. Dentro de está colección estarán contenidos todos los demás boletines, por ejemplo: 
 
+
 !images/Boletin/colección1.png(img: vista de colección)!
+
 
 Boletín Mensual (colección)
 * Boletín #1 (categorías)
