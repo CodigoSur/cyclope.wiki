@@ -1,6 +1,6 @@
 El Plugin Contacto te permite guardar un directorio con la información de usuarios o personas que desees tener en tu sitio.
 
-selección_136.jpg
+!images/Boletin/contactos1.png(img: vista de colección)!
 
 Para crear contactos siga el siguiente algoritmo
 
