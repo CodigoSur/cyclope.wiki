@@ -44,22 +44,19 @@ Para simplificar la instalación, mantenemos un archivo como instalador para sis
 
 *1.* Debes seguir con tu terminal o bash abierto en tú computadora. 
 
-*2.* Tendrás que ingresar en modo @root@ eso con el comando:
-@$ su@
-
-*3.* Ingresa tu contraseña de @root@, de hacerlo bien pasaras de ver un signo de dolar o @$@ a un signo de numeral o @#@.
-
-!images/GuiaDeInstalacion/UsuarioARoot.png(img: Root)!
-
-*4.* Copias la siguiente linea desde la palabra @wget@ hasta @./installer@.
+*2.* Copias la siguiente linea desde la palabra @wget@ hasta @./installer@.
 @$ wget https://raw.githubusercontent.com/CodigoSur/cyclope/development/installer && chmod +x installer; ./installer@
 
-!images/GuiaDeInstalacion/wget.png(img: wget)!
+*3.* Pegalo en tú terminal o bash y dale _Enter_ o _Intro_, y mira la magia del terminal ser.
 
-*5.* Pegalo en tú terminal o bash y dale _Enter_ o _Intro_, y mira la magia del terminal ser.
+!images/GuiaDeInstalacion/wget.png(img: Inicio wget)!
 
-El instalador creara el ambiente virtual *_(virtualenv)_* en el directorio *cyclope_workenv* e instala *_CyclopeCMS_* y sus dependencias dentro del mismo. _¡Así de fácil, esta Listo!_
+Cuando finalice veras algo similar a esto:
 
+!images/GuiaDeInstalacion/wget1.png(img: Final wget)!
+
+No te preocupes si ves un montón de texto y en especial si ves que no se mueve en algun momento, no es nada malo es bastante normal y es que @wget@ esta bajando paquetes, instalando y resolviendo todo lo necesario para que crear el  ambiente virtual *_(virtualenv)_* en el directorio *cyclope_workenv* e instala *_CyclopeCMS_* y sus dependencias dentro de la misma acción. _¡Así de fácil, esta Listo!_
+ 
 A continuación leerás sobre el proceso de instalación de la versión de desarrollo, ahora puedes ir e "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-iniciar-un-nuevo-sitio . _¡Dale, tú puedes! ¡Sigamos adelante!_
 
 h2. *&#129078;* Instalación para Desarrolladores.
@@ -69,7 +66,7 @@ Primero y antes que nada tendrás que verificar y/o instalar una dependencia ade
 
 h3. 1. Instalar la versión de desarrollo de Cyclope
 
-Estamos constantemente mejorando y actualizando _CyclopeCMS_ y esto lo hacemos en una rama *development o desarrollo* que manejamos con _Git_ a través de "GitHub":https://github.com/CodigoSur/cyclope.git
+Estamos constantemente mejorando y actualizando _CyclopeCMS_ y esto lo hacemos en una rama *development o desarrolladores* que manejamos con _Git_ a través de "GitHub":https://github.com/CodigoSur/cyclope.git
 
 Si vas a actualizar frecuentemente la versión de desarrollo, te conviene *clonar* _Cyclope_ a tu computador e instalarlo localmente:
 
