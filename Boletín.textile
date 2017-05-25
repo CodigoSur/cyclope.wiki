@@ -8,24 +8,35 @@ h3. *Pasos para configurar un boletín en un sitio web desde cero*
 
 h4. *Paso 1*
 
-Crear la colección Newsletter/Boletín aceptando todos los tipos de contenido que subirá en dicha colección, puede ser: artículos, imágenes, documentos, audios, videos, etc. Dentro de está colección estarán contenidos todos los demás boletines, por ejemplo: 
+Crear la colección Boletín en Agregar Colección. 
 
 !images/Boletin/coleccion1.png(img: vista de colección)!
 
+Se despliegua el siguiente formulario.Se selecciona con Ctrl+ todos los tipos de contenido que subirá en dicha colección, puede ser: artículos, imágenes, documentos, audios, videos, etc. Dentro de está colección estarán contenidos todos los demás boletines.
+
+!images/Boletin/coleccion3.png(img: vista de colección)!
+
+Se Guarda la colección, para ir a crear una categoría. 
+
+h4. *Paso 2*
+
+Para crear una categoría relacionada a la Colección "Boletín" dar click sobre Agregar categoría. 
+
+!images/Boletin/Categoria1.png(img: vista de colección)!
+
+!images/Boletin/Categoria2.png(img: vista de colección)!
+
+Se despliga el siguiente formulario. Es necesario recordar que cada nuevo número de boletín será una nueva categoría. 
+
+!images/Boletin/Categoria3.png(img: vista de colección)!
+
+Los dos pasos anteriores nos dan como resultado una estructura:
 Boletín Mensual (colección)
 * Boletín #1 (categorías)
 * Boletín #2
 * Boletín #3
 
-!images/Boletin/coleccion2.png(img: vista de colección)!
-
-h4. *Paso 2*
-
-Crear una categoría relacionada a esa colección por ejemplo “Boletín #1”.Dar click sobre Categoria. 
-
-!images/Boletin/Categoria1.png(img: vista de colección)!
-
-Luego agregas una categoría nueva, este paso debes hacerlo para cada boletín nuevo que generes.
+Recuerda *Guardar*, el botón está en la parte inferior de cada página. 
 
 h4. *Paso 3*
 
@@ -51,19 +62,23 @@ Se nos desplegará el siguiente formulario:
 2. Region center: 0 
 3. Region lateral: 0 
 
-!images/Boletin/boletin3.png(img: vista de colección)!
+!images/Boletin/contenidos.png(img: vista de colección)!
 
 Aquí se nos indica la configuración actual de las regiones que podremos modificar más abajo.
 
 * *Nombre*: Es el nombre de tu boletín por ejemplo ” Boletín Septiembre”, también es el asunto del boletín.
 
-* *Categoría de los contenidos*: Esta es la categoría que agrupa los contenidos que serán enviados con cada boletín. Recuerda que para crear un nuevo boletín solo debes crear la categoría y seleccionarla en esta opción.
+* *Categoría de los contenidos*: Esta es la categoría que agrupa los contenidos que serán enviados con cada boletín. Para crear un nuevo boletín solo debes crear la categoría y seleccionarla en esta opción.
 
-Recuerde: cuando usted quiera enviar un boletín debe regresar a este formulario y cambiar sólo la *Categoría de los contenidos. 
+Cuando usted quiera enviar un boletín nuevo debe regresar a este formulario y cambiar sólo la *Categoría de los contenidos y enviarlo. 
 
 * *Vista*: Puedes escoger entre dos tipos de vista
-# Mostrar resúmenes del contenido enlazados al sitio web: en está opción solo envía un resumen de la información de los artículos incluidos en el boletín. 
-# Mostrar el contenido completo:despliega toda la información de los artículos contenidos en el boletín. 
+
+*1.* Mostrar resúmenes del contenido enlazados al sitio web: en está opción solo envía un resumen de la información de los artículos incluidos en el boletín y los enlaza al sitio web. 
+!images/Boletin/resumen.png(img: vista de colección)!
+
+*2.* Mostrar el contenido completo:despliega toda la información de los artículos contenidos en el boletín. 
+!images/Boletin/contedeple.png(img: vista de colección)!
 
 * *Imagen del boletín*:  Es la imagen para el cabezal de tu boletín.
 
@@ -75,9 +90,11 @@ Recuerde: cuando usted quiera enviar un boletín debe regresar a este formulario
 
 !images/Boletin/boletin4.png(img: vista de colección)!
 
-* *Opciones del Esquema*: Definimos que tipo de esquema utilizar para enviar nuestro boletín, debes elegir newsletter.
+*Opciones del Esquema*: Definimos que tipo de esquema utilizar para enviar nuestro boletín, debes elegir newsletter.
 
 Regiones: Hay 4 regiones disponibles que puedes utilizar según tu preferencia.
+
+!images/Boletin/boletinesquema.png(img: vista de colección)!
 
 Dependiendo de la configuración elegida podremos seleccionar la cantidad de contenido a mostrar en cada una de las regiones seleccionadas.
 	
@@ -86,7 +103,7 @@ Dependiendo de la configuración elegida podremos seleccionar la cantidad de con
 3. Central y Lateral
 4. Superior, Central, Lateral
 
-Cómo ordenar los contenidos en las regiones
+**Cómo ordenar los contenidos en las regiones**
 
 Dependiendo las regiones que utilicemos en nuestro boletín, y cómo deseamos que se muestre, vamos a poner la cantidad de contenidos para cada región. 
 
@@ -100,39 +117,37 @@ Probablemente, lo primero que suceda al definir esto, es que los contenidos cate
 
 Para ordenar los contenidos, debemos remitirnos a Ver y Ordenar elementos y poner en primer lugar el contenido superior, en segundo lugar el contenido central, y en tercer lugar el contenido lateral. Esta logica aplica para cualquiera de las opciones de regiones disponibles. 
 
-!images/Boletin/boletin2.png(img: vista de colección)!
+*Información extra*
 
-Información extra
-img-Cap-5.1.10
+!images/Boletin/boletin5.png(img: vista de colección)!
 
-Esquema: Esquema usado para construir el boletín. Siempre deberá ser Newsletter, salvo que tu hayas construido un esquema custom.
+* *Esquema*: Esquema usado para construir el boletín. Siempre deberá ser Newsletter, salvo que tu hayas construido un esquema custom.
 
-Nombre del remitente: Nombre de quién envía el boletín. Por ejemplo el nombre de la organización.
+* *Nombre del remitente*: Nombre de quién envía el boletín. Por ejemplo el nombre de la organización.
 
-E-mail del remitente: e-mail que será usado para enviar el boletín.
+* *E-mail del remitente*: e-mail que será usado para enviar el boletín.
 
-Destinatarios de prueba: Separa con una coma la lista de emails que recibirán el correo de prueba. Importante hacer una prueba antes de enviar el boletín.
+* *Destinatarios de prueba*: Separa con una coma la lista de emails que recibirán el correo de prueba. Importante hacer una prueba antes de enviar el boletín.
 
-Destinatarios: Aquí debes poner la dirección de tu lista de distribución.
+* *Destinatarios*: Aquí debes poner la dirección de tu lista de distribución.
 
-URL Administración de la lista: Aquí va la url de la página de administración de tu lista. Ejemplo: https://listas.codigosur.net/admin/bla  
+* *URL Administración de la lista*: Aquí va la url de la página de administración de tu lista. Ejemplo: https://listas.codigosur.net/admin/bla  
 
 Finalmente, para guardar el boletín Ud. dispone de tres opciones. En la parte inferior de la pantalla encontrará tres botones con funciones semejantes:
-    Grabar y continuar editando Guarda el contenido sin cerrar el formulario.
-    Grabar y añadir otro Guarda el contenido y abre un nuevo formulario vacío.
-    Guardar Guarda el contenido y vuelve a la sección artículos para modificar.
+
+!images/Boletin/opcionguardar2.png(img: vista de colección)!
+
+    *Grabar y continuar editando: guarda el contenido sin cerrar el formulario.
+    *Grabar y añadir otro: guarda el contenido y abre un nuevo formulario vacío.
+    *Guardar: guarda el contenido y vuelve a la sección artículos para modificar.
 
 Debe hacer click en alguno de los tres para guardar el contenido cargado en el formulario.
 
-Img-Cap-4.1.12
 
-Opciones de envío
-Vista preliminar
-Permite ver una pre-visualización del tu boletín. 
-Imagen del boletín falta
-Enviar prueba
-Permite enviar una prueba por correo electrónico a las direcciones definidas en el campo de Destinatarios de Prueba.
-Enviar correo
-Envía el correo a la lista de distribución configurada.
-Administrar la lista
-Acceso directo a la administración de la lista que haya configurado en URL de administración. 
+*Opciones de envío*
+
+!images/Boletin/opcionver.png(img: vista de colección)!
+
+* Vista preliminar: permite ver una pre-visualización del tu boletín. 
+* Enviar prueba:permite enviar una prueba por correo electrónico a las direcciones definidas en el campo de Destinatarios de Prueba.
+* Enviar correo: nvía el correo a la lista de distribución configurada.En el caso de Mailman se envía el correo hasta que el administrador de la listra de distribución de contactos acepta que sea enviado. 

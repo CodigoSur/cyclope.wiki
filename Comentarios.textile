@@ -1,0 +1,50 @@
+Los comentarios permiten que tengamos retroalimentación de nuestras visitas a la página web y del contenido que estamos generando. Para habilitar esta opción primero debemos acceder a __Configuración Global__ > "Configuración del Sitio":https://github.com/CodigoSur/cyclope/wiki/Configuraci%C3%B3n-del-sitio.
+
+!images/Boletin/confsitio.png(img: configuración de sitio)!
+
+Click en configuración del sitio despliega las siguientes opciones:
+
+!images/Boletin/comentario.png(img: configuración de comentarios en config. de sitio)!
+
+*Permitir comentarios:* Define la configuración global para todos los contenidos que permiten comentarios. Esta configuración puede sobre-escribirse de forma individual para cada contenido creado. 
+
+*Moderar comentarios:* Define si quieres que los comentarios del sitio estén moderados. Es recomendable para evitar el spam, aunque puede ser perjudicial en sitios que requieren publicación del comentario de forma inmediata. 
+
+*Habilitar notificaciones por email cuando lleguen comentarios:* Notifica vía correo electrónico al grupo de [[Permisos]] _Editores_ si hay nuevos comentarios en los contenidos del sitio. 
+
+Hasta este punto, hemos configurado el sitio para que el contenido pueda ser comentado.Puedes sobre-escribir la configuración de los comentarios de forma individual en cada contenido. Para el caso de "Artículos":https://github.com/CodigoSur/cyclope/wiki/Art%C3%ADculos encuentras las siguientes opciones. 
+
+!images/Boletin/comentario1.png(img: configuración de comentarios en artculos)!
+
+
+**Para administrar los comentarios** 
+
+Ir a __Contenido__ > Comentarios. Click sobre *cambiar* para ver todos los comentarios contenidos en el sistema. 
+
+!images/Boletin/comentario2.png(img: configuración de comentarios en articulos)!
+
+Despligue de todos los comentarios contenidos.
+
+!images/Boletin/comentario3.png(img: comentarios subidos)!
+
+Al dar click sobre un comentario se desplegará la siguiente información. Es mejor no modificar el contenido de cada comentario. 
+
+!images/Boletin/comentario4.png(img: comentarios subidos)!
+!images/Boletin/comentario5.png(img: comentarios subidos)!
+!images/Boletin/comentario6.png(img: comentarios subidos)!
+
+*Es público* está por defecto activada. Si no quiere publicar un comentario no seleccione ésta opción. 
+
+*Está eliminado* se utiliza para de la página pero no se borra del sistema. 
+
+*Borrar* si quiere borrar definitivamente el comentario del sistema debe dar click en esta opción. 
+
+h4. *Video-tutorial*
+
+Link al video: "https://youtu.be/DEdkaIfRIQU?t=444":https://youtu.be/DEdkaIfRIQU?t=444
+
+
+
+
+
+

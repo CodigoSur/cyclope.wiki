@@ -1,6 +1,6 @@
-h1. *&#129055;* Dependencias. 
+h1. *&#187;* Dependencias. 
 
-El instalador hace usos de un mínimo de programas que deben estar previamente instalados en tu computadora, antes de iniciar a hacer uso de Cyclope, sera bueno que verifiques y/o instales las siguientes dependencias:
+El instalador hace uso de un mínimo de programas que deben estar previamente instalados en tu computadora, antes de iniciar a hacer uso de Cyclope, sera bueno que verifiques y/o instales las siguientes dependencias:
 
 Primero tendrás que buscar la terminal o bash en tú computador.
 
@@ -30,15 +30,15 @@ En caso de no tenerlo instalado puedes usar el comando:
 
 ***
 
-h1. *&#129055;* Instalación.
+h1. *&#187;* Instalación.
 
 En cyclope existen dos versiones a instalar, una que es para "personas usuarias" y otra que es para "desarrolladores" en ambos casos los procesos de instalación varian un poco por lo cual hemos descripto ambos procesos por separado y uno detrás de otro, siendo así que:
-* "Instalación para Personas Usuarias":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-instalaci%C3%B3n-para-personas-usuarias
-* "Instalación para Desarrolladores":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-instalaci%C3%B3n-para-desarrolladores
+* "Instalación para Personas Usuarias":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-instalaci%C3%B3n#instalaci%C3%B3n-para-personas-usuarias.
+* "Instalación para Desarrolladores":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#instalaci%C3%B3n-para-desarrolladores.
 
 ***
 
-h2. *&#129078;* Instalación para Personas Usuarias.
+h2. Instalación para Personas Usuarias.
 
 Para simplificar la instalación, mantenemos un archivo como instalador para sistemas GNU/Linux (Debian, Ubuntu y derivados)
 
@@ -63,7 +63,7 @@ A continuación leerás sobre el proceso de instalación de la versión de desar
 
 ***
 
-h2. *&#129078;* Instalación para Desarrolladores.
+h2. Instalación para Desarrolladores.
 
 Primero y antes que nada tendrás que verificar y/o instalar una dependencia ademas de las que solicitamos al inicio de esta guía, esa es:
  
@@ -126,11 +126,11 @@ Pero ya que estas interesado en el desarrollo de Cyclope y por lo tanto estamos 
 
 p{font-size:0.8em}. Nótese que _~/cyclope_ debe ser _tú_ ruta a donde copiaste Cyclope.
 
-Y bueno ya estas, has finalizado de instalar la version de _Cyclope CMS_ para desarrolladores ya podras iniciar a trabajar desde aca. ¡Hey! por cierto, ¡Gracias por tú deseo de desarrollar sobre _Cyclope CMS_!; ahora para familiarizarte con Cyclope puedes "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-iniciar-un-nuevo-sitio .
+Y bueno ya estas, has finalizado de instalar la version de _Cyclope CMS_ para desarrolladores ya podras iniciar a trabajar desde aca. ¡Hey! por cierto, ¡Gracias por tú deseo de desarrollar sobre _Cyclope CMS_!; ahora para familiarizarte con Cyclope puedes "Iniciar un sitio nuevo":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-iniciar-un-nuevo-sitio.
 
 ***
 
-h1. *&#129054;* Iniciar un nuevo sitio.
+h1. *&#187;* Iniciar un nuevo sitio.
 
 *1.* Lo primero hacer siempre que que te hagas a la costumbre de que cuando quiera iniciar y/o trabajar en algún sitio tendras que activar en la terminal o bash con el comando @source@  el entorno que creamos para Cyclope con el siguiente comando:
 
@@ -160,7 +160,7 @@ Bien ahora vamos a realizar una configuracion sencialla de _Cyclope CMS_ para qu
 
 ***
 
-h1. *&#129054;* Configuración inicial de Cyclope
+h1. *&#187;* Configuración inicial de Cyclope
 
 _¡No olvides!_ que para correr cyclope, debes tener *activo* tu entorno virtual de cyclope, eso lo haces con el comando @source@ en tu terminal o bash:
 
@@ -194,11 +194,11 @@ Podras dar *clic izquierdo* o *ctrl+clic izquierdo* para abrir este local host e
 
 !images/GuiaDeInstalacion/NavegadorCyclope.png(img: navegador cyclope)!
 
-En este momento como es la primera vez que ingresaras a probar Cyclope de forma local tendras que configurar un primer usuario administrador, te enseñamos esto mas adelante. ¡Muy bien, porque este sera el ultimo paso!  "Creando perfil de administración":
+En este momento como es la primera vez que ingresaras a probar Cyclope de forma local tendras que configurar un primer usuario administrador, te enseñamos esto mas adelante. ¡Muy bien, porque este sera el ultimo paso!  "Creando perfil de administración":https://github.com/CodigoSur/cyclope/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#-creando-perfil-de-administraci%C3%B3n.
 
 ***
 
-h1. *&#129054;* Creando perfil de administración.
+h1. *&#187;* Creando perfil de administración.
 
 *1.* Siendo la primera vez que ingresaras al _Cyclope CMS_ sera necesario que un primer perfil de presona usuaria esto lo podrás hacer agregando la palabra @admin@ al final de la url de tu servidor local que se genero, debería terminar leyendo algo como lo siguiente dependiendo del enlace que te entrego anteriormente la terminal o bash:
 
@@ -228,15 +228,15 @@ Una vez realizado esto seras capas de ingresar el _nombre de usuario_, _correo e
 
 !images/GuiaDeInstalacion/LoginCyclope.png(img: Login Cyclope)!
 
-* Si ingresastes correctamente, pues entonces ya esta... viste estaba fácil. Ahora puedes continuar aprendiendo mas sobre Cyclope CMS en el "manual de uso":https://github.com/CodigoSur/cyclope/wiki/Manual-de-Uso-CyclopeCMS 
+Si ingresastes correctamente, pues entonces ya esta... viste estaba fácil. Ahora puedes continuar aprendiendo mas sobre Cyclope CMS en el "manual de uso":https://github.com/CodigoSur/cyclope/wiki/Manual-de-Uso-CyclopeCMS 
 
-¡BIENVENIDO A CYCLOPE CMS! *&#128516;*
+*&#128516;* *¡YA PUEDES HACER USO DE CYCLOPE CMS!* *&#128516;*
 
 !images/GuiaDeInstalacion/AdminPage.png(img: Pagina de Admin)!
 
 ***
 
-h1. *&#128935;* Dudas, Comentarios o Bugs. 
+h1. *&#171;* Dudas, Comentarios o Bugs. 
 
 No dudes en buscar algún "Issue":https://github.com/CodigoSur/cyclope/issues  y/o abrir uno para que podamos estudiarlo y buscarle una solución. Visitanos y deja tu "Issue":https://github.com/CodigoSur/cyclope/issues. 
 
