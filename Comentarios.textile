@@ -27,12 +27,15 @@ Podra ver todo los comentarios de los diferentes contenidos.
 
 !images/Boletin/comentario3.png(img: comentarios subidos)!
 
-Al dar click sobre un comentario se desplegará la siguiente información. 
+Al dar click sobre un comentario se desplegará la siguiente información que no se debe modificar.
+La parte que se puede cambiar es *comentario*, sin embargo es mejor si respetamos lo expresado por las usuarias/os de nuestra página.  
 
-!images/Boletin/comentario3.png(img: comentarios subidos)!
 !images/Boletin/comentario4.png(img: comentarios subidos)!
 !images/Boletin/comentario5.png(img: comentarios subidos)!
 !images/Boletin/comentario6.png(img: comentarios subidos)!
 
+Los comentarios pueden eliminarse dando click en la opción __Está eliminado__
+
+Si no desea  eliminar el comentario pero quiere que no aparezca en la página no seleccione __Es público_ 
 
 
