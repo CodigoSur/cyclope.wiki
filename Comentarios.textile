@@ -19,9 +19,11 @@ Hasta este punto, hemos configurado el sitio para que el contenido pueda ser com
 
 **Para administrar los comentarios** 
 
-Ir a __Contenido__ > Comentarios. Click sobre cambiar para ver todos los comentarios contenidos en el sistema. 
+Ir a __Contenido__ > Comentarios. Click sobre *cambiar* para ver todos los comentarios contenidos en el sistema. 
 
 !images/Boletin/comentario2.png(img: configuración de comentarios en articulos)!
+
+Despligue de todos los comentarios contenidos.
 
 !images/Boletin/comentario3.png(img: comentarios subidos)!
 
