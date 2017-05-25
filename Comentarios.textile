@@ -2,7 +2,7 @@ Los comentarios permiten que tengamos retroalimentación de nuestras visitas a l
 
 !images/Boletin/confsitio.png(img: configuración de sitio)!
 
-Obtenemos las siguientes opciones para comentarios: 
+Click en configuración del sitio despliega las siguientes opciones:
 
 !images/Boletin/comentario.png(img: configuración de comentarios en config. de sitio)!
 
@@ -41,7 +41,7 @@ Al dar click sobre un comentario se desplegará la siguiente información. Es me
 
 h4. *Video-tutorial*
 
-Link al video: https://youtu.be/DEdkaIfRIQU?t=444
+Link al video: "https://youtu.be/DEdkaIfRIQU?t=444":https://youtu.be/DEdkaIfRIQU?t=444
 
 
 
