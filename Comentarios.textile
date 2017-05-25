@@ -2,7 +2,7 @@ Los comentarios permiten que tengamos retroalimentación de nuestras visitas a l
 
 !images/Boletin/confsitio.png(img: configuración de sitio)!
 
-Se despliegan las siguientes opciones:
+Click en configuración del sitio despliega las siguientes opciones:
 
 !images/Boletin/comentario.png(img: configuración de comentarios en config. de sitio)!
 
