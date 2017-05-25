@@ -68,15 +68,16 @@ Aquí se nos indica la configuración actual de las regiones que podremos modifi
 
 * *Nombre*: Es el nombre de tu boletín por ejemplo ” Boletín Septiembre”, también es el asunto del boletín.
 
-* *Categoría de los contenidos*: Esta es la categoría que agrupa los contenidos que serán enviados con cada boletín. Recuerda que para crear un nuevo boletín solo debes crear la categoría y seleccionarla en esta opción.
+* *Categoría de los contenidos*: Esta es la categoría que agrupa los contenidos que serán enviados con cada boletín. Para crear un nuevo boletín solo debes crear la categoría y seleccionarla en esta opción.
 
-Recuerde: cuando usted quiera enviar un boletín debe regresar a este formulario y cambiar sólo la *Categoría de los contenidos. 
+Cuando usted quiera enviar un boletín nuevo debe regresar a este formulario y cambiar sólo la *Categoría de los contenidos y enviarlo. 
 
 * *Vista*: Puedes escoger entre dos tipos de vista
-1. Mostrar resúmenes del contenido enlazados al sitio web: en está opción solo envía un resumen de la información de los artículos incluidos en el boletín. 
+
+*1.* Mostrar resúmenes del contenido enlazados al sitio web: en está opción solo envía un resumen de la información de los artículos incluidos en el boletín y los enlaza al sitio web. 
 !images/Boletin/resumen.png(img: vista de colección)!
 
-2. Mostrar el contenido completo:despliega toda la información de los artículos contenidos en el boletín. 
+*2.* Mostrar el contenido completo:despliega toda la información de los artículos contenidos en el boletín. 
 !images/Boletin/contedeple.png(img: vista de colección)!
 
 * *Imagen del boletín*:  Es la imagen para el cabezal de tu boletín.
@@ -88,7 +89,6 @@ Recuerde: cuando usted quiera enviar un boletín debe regresar a este formulario
 * *Encabezado*: Este texto aparecerá sobre la imagen del cabezal. Se puede dejar en blanco. En este caso ingresamos “Nuestro primer boletín”
 
 !images/Boletin/boletin4.png(img: vista de colección)!
-
 
 *Opciones del Esquema*: Definimos que tipo de esquema utilizar para enviar nuestro boletín, debes elegir newsletter.
 
