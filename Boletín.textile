@@ -1,8 +1,10 @@
 En CyclopeCMS un Boletín es una "Colección":https://github.com/CodigoSur/cyclope/wiki/Colecciones la cual está compuesta por sus respectivas "Categorías":https://github.com/CodigoSur/cyclope/wiki/Categor%C3%ADas, donde cada categoría es un número del Boletín. 
 
-CyclopeCMS permite generar una plantilla con los contenidos de nuestro Boletín en formato HTML, a la vieja usanza (con tablas y usando CSS) para lograr compatibilidad con las cientos de diferentes formas de mostrar el contenido HTML de cada webmail y cliente de correo. La configuración de la plantilla se realiza una sola vez. 
+CyclopeCMS permite generar una plantilla con los contenidos de nuestro Boletín en formato HTML, a la vieja usanza (con tablas y usando CSS) para <pre><code></code></pre>lograr compatibilidad con las cientos de diferentes formas de mostrar el contenido HTML de cada webmail y cliente de correo. La configuración de la plantilla se realiza una sola vez. 
 
 Para la distribución se debe contar con una lista de correo que gestione la entrega de los correos. En Código Sur usamos "GNU/Mailman":http://www.list.org/index.html , un sistema de listas de correo software libre. Pero también pueden utilizarse otras listas, como Google Groups o eListas, que son gratuitas.
+***
+
 
 h3. *Pasos para configurar un boletín en un sitio web desde cero*
 
@@ -151,3 +153,4 @@ Debe hacer click en alguno de los tres para guardar el contenido cargado en el f
 * Vista preliminar: permite ver una pre-visualización del tu boletín. 
 * Enviar prueba:permite enviar una prueba por correo electrónico a las direcciones definidas en el campo de Destinatarios de Prueba.
 * Enviar correo: nvía el correo a la lista de distribución configurada.En el caso de Mailman se envía el correo hasta que el administrador de la listra de distribución de contactos acepta que sea enviado. 
+***
