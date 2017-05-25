@@ -25,8 +25,14 @@ Ir a __Contenido__ > Comentarios. Click sobre cambiar.
 
 Podra ver todo los comentarios de los diferentes contenidos. 
 
-!images/Boletin/comentario2.png(img: comentarios subidos)!
+!images/Boletin/comentario3.png(img: comentarios subidos)!
 
-Seleccionar un comentario para verlo y poder administarlo. 
+Al dar click sobre un comentario se desplegará la siguiente información. 
+
+!images/Boletin/comentario3.png(img: comentarios subidos)!
+!images/Boletin/comentario4.png(img: comentarios subidos)!
+!images/Boletin/comentario5.png(img: comentarios subidos)!
+!images/Boletin/comentario6.png(img: comentarios subidos)!
+
 
 
