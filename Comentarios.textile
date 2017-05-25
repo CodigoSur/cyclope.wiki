@@ -12,8 +12,21 @@ Obtenemos las siguientes opciones para comentarios:
 
 *Habilitar notificaciones por email cuando lleguen comentarios:* Notifica vía correo electrónico al grupo de [[Permisos]] _Editores_ si hay nuevos comentarios en los contenidos del sitio. 
 
-En este punto, hemos configurado nuestra sitio para que el contenido pueda ser comentado. Recuerda quepuedes sobre-escribir la configuración de los comentarios de forma individual en cada contenido. Por ejemplo, en el caso de "Artículos":https://github.com/CodigoSur/cyclope/wiki/Art%C3%ADculos.
+En este punto, hemos configurado nuestra sitio para que el contenido pueda ser comentado.Puedes sobre-escribir la configuración de los comentarios de forma individual en cada contenido. Para el caso de "Artículos":https://github.com/CodigoSur/cyclope/wiki/Art%C3%ADculos encuentras las siguientes opciones. 
 
 !images/Boletin/comentario1.png(img: configuración de comentarios en artculos)!
+
+
+**Para administrar los comentaris** 
+
+Ir a __Contenido__ > Comentarios. Click sobre cambiar. 
+
+!images/Boletin/comentario2.png(img: configuración de comentarios en articulos)!
+
+Podra ver todo los comentarios de los diferentes contenidos. 
+
+!images/Boletin/comentario2.png(img: comentarios subidos)!
+
+Seleccionar un comentario para verlo y poder administarlo. 
 
 
