@@ -32,13 +32,13 @@ Esto lo llevara a un formulario donde podrá crear el perfil del usuario que qui
 
  !images/Boletin/contactos4.png(img: vista de colección)!
 
-C. Contenidos relacionados
+*C.* Contenidos relacionados
 
 En esta sección puede relacionar contenidos extra tales como artículos, imágenes, páginas, etc. que desee estén tomadas en cuenta en la información del usuario.
 
 !images/Boletin/contactos5.png(img: vista de colección)!
 
-D. Direcciones del contacto
+*D.* Direcciones del contacto
 
 En esta sección puede agregar las direcciones físicas del contacto, tales como su dirección de trabajo, de casa, etc. incluyendo país, región, ciudad, código postal, número de teléfono etc.
 
