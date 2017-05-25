@@ -1,10 +1,10 @@
-;Los comentarios permiten que tengamos retroalimentación de nuestras visitas a la página web y del contenido que estamos generando. Para habilitar esta opción primero debemos acceder a __Configuración Global__ > Configuración del Sitio":https://github.com/CodigoSur/cyclope/wiki/Configuraci%C3%B3n-del-sitio . 
+;Los comentarios permiten que tengamos retroalimentación de nuestras visitas a la página web y del contenido que estamos generando. Para habilitar esta opción primero debemos acceder a __Configuración Global__ > "Configuración del Sitio":https://github.com/CodigoSur/cyclope/wiki/Configuraci%C3%B3n-del-sitio . 
 
-!images/Boletin/confsitio.png(img: configuración de sitio)!
+!images/Boletin/confsitio.png(img:configuración de sitio)!
 
 Obtenemos las siguientes opciones para comentarios: 
 
-!images/Boletin/comentario.png(img: configuración de comentarios en config. de sitio)!
+!images/Boletin/comentario.png(img:configuración de comentarios en config. de sitio)!
 
 *Permitir comentarios:* Define la configuración global para todos los contenidos que permiten comentarios. Esta configuración puede sobre-escribirse de forma individual para cada contenido creado. 
 
