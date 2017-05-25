@@ -4,7 +4,7 @@ En CyclopeCMS puedes utilizar rss de otros sitios web para poder mostrar informa
 
 Para crear un RSS en Cyclope nos ubicamos en Complementos | RSS | Agregar
 
-!images/cap-5/sindicacion-1.png(Sindicación)!
+!images/cap-5/layouts.1.1.png(img: hola)!
 
 Ahora nos despliega el siguiente formulario
 
