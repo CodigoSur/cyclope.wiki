@@ -50,13 +50,14 @@ Por ejemplo, la imagen anterior muestra como agregar un pais y asignarlo a un co
 Mostrar contactos
 
 Tiene dos opciones para mostrar el contenido de un contacto:
+
 1. Vista detallada del contacto seleccionado
 
-selección_144.png
+!images/Boletin/contactos7.png(img: vista de colección)!
 
 Una vez asignado dentro de la vista del menu o el layout la plantilla mostrara la información del contacto de la siguiente manera
 
-Seleccion_147.
+!images/Boletin/contactos8.png(img: vista de colección)!
 
 2. Lista de resúmenes de contactos
 Si selecciona este tipo de vista entonces se listaran todos los contactos que están disponibles en la base de datos de su sitio con la información básica (apartado 2.A) del contacto
