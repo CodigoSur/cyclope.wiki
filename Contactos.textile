@@ -8,10 +8,10 @@ Ir a Complementos e ingresar a la pestaña de Contactos
 
  !images/Boletin/contactos0.png(img: vista de colección)!
 
-Para guardar sus contactos seleccione en el menú de administrador “Contactos” esto le llevara al menú de contactos y podra seleccionar “Agregar contactos”
+Click sobre “Contactos” esto le llevara al menú y seleccione “Agregar contactos”
 
 
-h4. *Paso 2 
+h4. *Paso 2* 
 
 Seleccionar Crear Contacto
 
@@ -22,20 +22,19 @@ Esto lo llevara a un formulario donde podrá crear el perfil del usuario que qui
 !images/Boletin/contactos2.png(img: vista de colección)!
 
 
-A. La parte superior brinda un espacio para incluir la información básica del contacto
+*A.* La parte superior brinda un espacio para incluir la información básica del contacto
 
 
 !images/Boletin/contactos3.png(img: vista de colección)!
 
 
-B. Luego puede elegir la categorización de este contacto, para saber mas sobre categorizaciones vaya a la sección X
-
+*B.* Luego puede elegir la categorización de este contacto, para saber mas sobre categorizaciones vaya a la sección [Categorías]. 
 
  !images/Boletin/contactos4.png(img: vista de colección)!
 
 C. Contenidos relacionados
 
-En esta seccion puede relacionar contenidos extra tales como artículos, imágenes, páginas, etc. que desee que estén tomadas en cuenta en a información del usuario.
+En esta sección puede relacionar contenidos extra tales como artículos, imágenes, páginas, etc. que desee estén tomadas en cuenta en la información del usuario.
 
 !images/Boletin/contactos5.png(img: vista de colección)!
 
@@ -47,15 +46,15 @@ En esta sección puede agregar las direcciones físicas del contacto, tales como
 
 Por ejemplo, la imagen anterior muestra como agregar un pais y asignarlo a un contacto. Luego los paises, regiones y ciudades que se hayan creado quedaran disponibles para ser asignados a otros usuarios tambien.
 
-Mostrar contactos
+*Mostrar contactos en página principal*
 
-Para mostrar el contenido de un contacto se muestra la vista detallada del contacto seleccionado
+Para mostrar el contenido de un contacto se utiliza la vista detallada del contacto seleccionado
 
 !images/Boletin/contactos7.png(img: vista de colección)!
 
 
 !images/Boletin/contactos8.png(img: vista de colección)!
 
-Una vez asignado dentro de la vista del menu o el layout la plantilla mostrara la información del contacto de la siguiente manera
+Una vez asignado dentro de la vista del menú o el layout la plantilla mostrará la información del contacto de la siguiente manera
 
 !images/Boletin/contactos9.png(img: vista de colección)!
