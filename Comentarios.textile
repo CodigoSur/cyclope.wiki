@@ -34,11 +34,17 @@ La parte que se puede cambiar es *comentario*, sin embargo es mejor si respetamo
 !images/Boletin/comentario5.png(img: comentarios subidos)!
 !images/Boletin/comentario6.png(img: comentarios subidos)!
 
- __Es público__ está por defecto activada. Si no quiere publicar un comentario no seleccione ésta opción. 
+*Es público* está por defecto activada. Si no quiere publicar un comentario no seleccione ésta opción. 
 
-__Está eliminado__ se utiliza para de la página pero no se borra del sistema. 
+*Está eliminado* se utiliza para de la página pero no se borra del sistema. 
 
-__Borrar__ si quiere borrar definitivamente el comentario del sistema debe dar click en esta opción. 
+*Borrar* si quiere borrar definitivamente el comentario del sistema debe dar click en esta opción. 
+
+h4. *Video-tutorial*
+
+Link al video: https://youtu.be/DEdkaIfRIQU?t=444
+
+
 
 
 
