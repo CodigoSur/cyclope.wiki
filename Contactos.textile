@@ -22,7 +22,7 @@ Se desplegará el formulario donde podrá crear el perfil del usuario que quiere
 !images/Boletin/contactos3.png(img: vista de colección)!
 
 
-*B.* Luego puede elegir la categorización de este contacto, para saber mas sobre categorizaciones vaya a la sección [Categorías]. 
+*B.* Luego puede elegir la categorización de este contacto, para saber mas sobre categorizaciones vaya a la sección "Categorías":https://github.com/CodigoSur/cyclope/wiki/Categor%C3%ADas. 
 
  !images/Boletin/contactos4.png(img: vista de colección)!
 
