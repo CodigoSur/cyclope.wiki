@@ -34,8 +34,12 @@ La parte que se puede cambiar es *comentario*, sin embargo es mejor si respetamo
 !images/Boletin/comentario5.png(img: comentarios subidos)!
 !images/Boletin/comentario6.png(img: comentarios subidos)!
 
-Los comentarios pueden eliminarse dando click en la opción __Está eliminado__
+ __Es público__ está por defecto activada. Si no quiere publicar un comentario no seleccione ésta opción. 
 
-Si no desea  eliminar el comentario pero quiere que no aparezca en la página no seleccione __Es público_ 
+__Está eliminado__ se utiliza para de la página pero no se borra del sistema. 
+
+__Borrar__ si quiere borrar definitivamente el comentario del sistema debe dar click en esta opción. 
+
+
 
 
