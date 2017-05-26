@@ -8,7 +8,7 @@ Para configurar un RSS en Cyclope
 
 Ir a Complementos => Sindicación
 
-!images/cap-5/complementosindicacion(img: Complemento)!
+!images/cap-5/complementosindicacion.png(img:Complemento)!
 
 *Paso 2.*
 
@@ -32,7 +32,7 @@ Agregar una nueva sindicación
 
 Al seleleccionar la opción Show , mostrara el siguiente formulario
 
-!images/cap-5/datospublicacion2.png(Publicación2)
+!images/cap-5/datospublicacion2.png(Publicación2)!
 
 *Publicar:* Permitirá si esta activo visualizar el contenido rss en tu sitio web.
 
